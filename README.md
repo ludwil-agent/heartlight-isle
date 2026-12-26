@@ -50,7 +50,7 @@ The engine's specification, stored verbatim in the code (`TRANSFORM_PROMPT`) and
 
 ## Tech
 
-`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (42 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link, plus Disney characters and the photo transformation engine reading a synthetic portrait's skin/hair/outfit colors; `?test=1&mode=2d` covers the 2D fallback, 37 checks).
+`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (43 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link, plus Disney characters and the photo transformation engine reading a synthetic portrait's skin/hair/outfit colors; `?test=1&mode=2d` covers the 2D fallback, 37 checks).
 
 ## License & brand
 

@@ -30,3 +30,10 @@
 ## Próximos passos (com ok do Wilson)
 - Publicar nas vitrines (AI Lounge, Product Hunt, Indie Hackers, Dev.to, Reddit, X, Peerlist, LinkedIn).
 - Ideias futuras: temas de ilha (praia, neve, outono), música do casal por link do YouTube na tela final, modo aniversário de namoro/casamento, carta com voz gravada.
+
+## 2026-12-26 — Personagens humanos suaves, sem quadradinhos 💗
+- Wilson não gostou dos personagens anteriores ("muito quadradinhos, muito feio") e pediu forma humana de verdade, estrutura e curvas certinhas, o mais perto possível das referências de estilo dele, com um grau honesto em % de proximidade; se não chegasse perto, recuar para 64 bits assumido.
+- Reconstrução completa dos personagens 3D: tronco em perfil lathe suave (cintura, busto/peitoral, quadris), membros em tubos curvos afunilados com joelhos, cotovelos, mãos com dedos, rosto esculpido (olhos enormes com íris/pupila/brilhos/cílios, sobrancelhas, nariz, lábios, blush, orelhas e argolas), cabelo volumoso ondulado em mechas afuniladas em camadas (cascata longa nela, topete ondulado nele), roupas com caimento e textura de tricô (vestido creme ombro a ombro / suéter vinho com gola e punhos xadrez, colares e relógio), materiais suaves, luz quente cinematográfica que acompanha o personagem, piscar de olhos e andar natural com balanço de quadril, joelhos e cotovelos. Nenhuma caixa nos personagens (teste novo garante). Versão 2D (prévia do criador, herói e fallback) refeita nas mesmas curvas.
+- Grau honesto entregue ao Wilson: cerca de 60% da referência — estilo, cores, roupas, cabelo e olhos grandes bem próximos; o que falta para 100% é a renderização de filme (pele/cabelo fotorrealistas de animação e identidade do rosto), que só uma IA de imagem/modelagem profissional entrega. Não precisou recuar para 64 bits.
+- Mantido: motor de foto (cores + ♀/♂), ilha, missões, carta, link+QR, EN/PT/ES, PolyForm+NOTICE, fallback 2D, vitrine sem publicar.
+- Testes: `?test=1` 43/43 (inclui "human chars, no boxes") e `?test=1&mode=2d` 37/37; capturas conferidas dos dois personagens de perto (`docs/characters.png`), do jogo e da home.
