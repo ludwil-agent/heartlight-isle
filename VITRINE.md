@@ -6,28 +6,28 @@ Declarar IA onde a plataforma pedir ("Made with AI" / "Some AI assisted").
 
 ## AI Lounge (post)
 Title: Heartlight Isle 💡💗 — I turned a love story into a tiny island game you send by link
-Body: Hi everyone! I build little romantic apps inspired by my own life, and this is the newest: **Heartlight Isle**. You send your photos, tell your story, dress 3D characters that look like the couple — and the one you love explores a sunset island in 3D, finds the memories under a growing constellation, collects hearts, solves the lanterns’ order, and reads your letter at the top of the lighthouse. The whole story travels inside the gift link (or a QR code for a card). Free, in the browser, EN/PT/ES. Play the demo (Alex & Maya) or make one for someone: https://ludwil-agent.github.io/heartlight-isle/ — feedback very welcome, especially: does the ending land emotionally? What would you add?
+Body: Hi everyone! I build little romantic apps inspired by my own life, and this is the newest: **Heartlight Isle**. You send your photos, tell your story, upload a photo and watch it become a Disney-style 3D character — and the one you love explores a sunset island in 3D, finds the memories under a growing constellation, collects hearts, solves the lanterns’ order, and reads your letter at the top of the lighthouse. The whole story travels inside the gift link (or a QR code for a card). Free, in the browser, EN/PT/ES. Play the demo (Alex & Maya) or make one for someone: https://ludwil-agent.github.io/heartlight-isle/ — feedback very welcome, especially: does the ending land emotionally? What would you add?
 
 ## Product Hunt (agendar)
 Name: Heartlight Isle
 Tagline: Turn your love story into a tiny island game 💡💗
 Description: Send your photos, tell your story, and the one you love explores a sunset 3D island, finds your memories, and reads your letter at the lighthouse. Gift link + QR code, free, no account. EN/PT/ES.
 Topics: Games, Romance, Gifts, Artificial Intelligence
-Maker comment: Hi Product Hunt! I'm Wilson, a creator from São Paulo. I make romantic little apps inspired by my own engagement. Heartlight Isle lets anyone turn their couple story into a playable gift: 3D characters dressed from a photo reference, memories hidden on an island, and a letter waiting at the lighthouse. The whole story fits inside one link. I'd love your feedback — and if you make one for someone, tell me how it went 💌
+Maker comment: Hi Product Hunt! I'm Wilson, a creator from São Paulo. I make romantic little apps inspired by my own engagement. Heartlight Isle lets anyone turn their couple story into a playable gift: Disney-style 3D characters dressed by a photo transformation engine that reads your photo's colors, memories hidden on an island, and a letter waiting at the lighthouse. The whole story fits inside one link. I'd love your feedback — and if you make one for someone, tell me how it went 💌
 
 ## Indie Hackers (página do produto)
 Heartlight Isle — turn your love story into a tiny island game. Free browser game-as-a-gift: photos, memories, 3D characters, a constellation, lighthouse letter, shareable link + QR. Built solo, EN/PT/ES, noncommercial open code.
 
 ## Dev.to (artigo)
 Title: I built Heartlight Isle — a love story you can play, sent by link 💡💗
-Body sketch: why (romantic apps from my own life), how it works (creator → island → lighthouse letter), tech (Three.js 3D island in code, 2D fallback, story encoded in URL hash, QR in browser, WebAudio music), honest limits (characters hand-dressed from photo reference, photo links get long), link + ask for feedback.
+Body sketch: why (romantic apps from my own life), how it works (creator → island → lighthouse letter), tech (Three.js 3D island in code, 2D fallback, story encoded in URL hash, QR in browser, WebAudio music), honest limits (transformation engine reads photo colors in-browser, similar in style not identical, photo links get long), link + ask for feedback.
 
 ## Reddit r/SideProject
 Title: I built a game where your love story becomes a 3D island with a letter at the lighthouse
 Body: Short story + demo link + what feedback I want (ending emotion, mobile controls). No spam, answer every comment.
 
 ## X (@wilsonjaduquest, Made with AI)
-Your love story, as a tiny island game 💡💗 Photos become memories, 3D characters look like you two, and your letter waits at the lighthouse. Send it by link or QR: https://ludwil-agent.github.io/heartlight-isle/
+Your love story, as a tiny island game 💡💗 Photos become memories, Disney-style 3D characters from your photo, and your letter waits at the lighthouse. Send it by link or QR: https://ludwil-agent.github.io/heartlight-isle/
 
 ## Peerlist (projeto)
 Heartlight Isle — turn your love story into a tiny island game. Link + gallery images + tags: game, romance, gift, 3d.

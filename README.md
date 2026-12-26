@@ -12,7 +12,7 @@ Send your photos, tell your story, and the one you love explores a sunset island
 ## How it works
 
 1. **The couple** — names and the day the story began (the ending shows your days together).
-2. **3D characters** — upload a photo as reference and dress each character: skin tone, hair style and color, outfit. In the game they walk the island in 3D with animated steps, built from your choices inspired by the photo — no paid image AI, nothing uploaded anywhere.
+2. **Disney-style 3D characters** — confirm female or male, upload a photo, and the **transformation engine** reads its skin, hair and outfit colors in your browser, dressing a Disney-style 3D character right beside your photo: big expressive eyes with sparkles and lashes, rosy cheeks, voluminous wavy hair, detailed outfits (off-shoulder sweater dress with gold hoops / sweater over a plaid collar with necklaces and a watch). Fine-tune skin, hair, eye color and outfit anytime. Nothing is uploaded anywhere.
 3. **Memories** — up to 8 milestones, each with photo, date and story, hidden at glowing spots on the island.
 4. **The lighthouse letter** — the final treasure, delivered when the island is complete. Choose the ending: the letter, a proposal 💍, or vows renewed 💞.
 
@@ -21,7 +21,7 @@ The whole story travels **inside the gift link** (photos are compressed in the b
 ## The game
 
 - Explorable 3D island (Three.js, original scene in code): sunset that deepens into a starry dusk as you progress, animated sea, lighthouse with a rotating beam, blossom trees, fireflies and falling petals
-- Adult, romantic characters with walk animation; your partner waits by the lighthouse, waving
+- Adult, romantic Disney-style characters with walk animation; your partner waits by the lighthouse, waving
 - Move with WASD / arrow keys or the touch joystick; interact with `E` or the 💗 button
 - Quests with a little challenge: find every memory 📸 (each lights a star in your heart-shaped constellation ✨), collect 5 hearts 💗, light the 3 lanterns 🏮 in the fireflies’ order (the clue stone 🌙 → ⭐ → 💗 helps)
 - A lookout telescope 🔭 to revisit found memories, petal rain on big moments, and a chosen ending: letter, proposal or renewed vows
@@ -30,15 +30,27 @@ The whole story travels **inside the gift link** (photos are compressed in the b
 - English 🇺🇸 by default, Português 🇧🇷 and Español 🇪🇸 one tap away
 - A fictional demo couple (Alex & Maya) is ready to play instantly
 
+## The transformation prompt
+
+The engine's specification, stored verbatim in the code (`TRANSFORM_PROMPT`) and shown in the creator:
+
+> Transform the attached character into a high-quality 3D Disney-style character while STRICTLY preserving the original face identity.
+> Maintain the same facial structure, bone proportions, eye shape, nose size, lip shape, jawline, cheekbones, skin tone, facial symmetry, and unique facial details from the original image.
+> No face redesign, no beautification, no generic Disney face — the character must be instantly recognizable as the same person, only translated into a Disney/Pixar 3D style.
+> Style inspired by modern Disney & Pixar animation — soft rounded geometry, expressive eyes (same shape and distance), smooth cinematic skin shading, subtle stylization without distortion.
+> Rendered in cinematic 3D, global illumination, soft studio lighting, shallow depth of field, ultra-clean textures, premium feature-film quality (Pixar / Disney level).
+> Background: neutral studio or soft pastel gradient.
+> Ultra-high resolution, sharp focus, professional animation-movie render.
+
 ## Honest limits
 
 - Photos make the link longer; very photo-heavy stories can exceed what some chat apps accept — the app warns you, and removing a photo or two fixes it. The QR code is generated in the browser for links up to a safe size.
-- 3D characters are hand-dressed from your choices inspired by the reference photo — they evoke the person in a stylized 3D look; they are not an AI-generated portrait.
+- The transformation engine today runs **free in the browser**: it reads the photo's colors and dresses the Disney-style character — similar in style and colors, not an identical AI portrait. The owner's exact transformation prompt is stored in the code and shown in the creator; with the owner's own image-AI key (optional field, off by default, nothing sent anywhere today) that prompt can run for real in a future version.
 - Everything runs locally in the browser; whoever has the link can play that island, so send it only to your person. 💌
 
 ## Tech
 
-`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (32 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link; `?test=1&mode=2d` covers the 2D fallback, 29 checks).
+`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (42 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link, plus Disney characters and the photo transformation engine reading a synthetic portrait's skin/hair/outfit colors; `?test=1&mode=2d` covers the 2D fallback, 37 checks).
 
 ## License & brand
 
