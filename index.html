@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heartlight Isle — turn your love story into a tiny island game</title>
+<meta name="description" content="Create a romantic pixel island game from your love story: photos, memories, a lighthouse and a letter. Send it by link or QR code. Free, in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+:root{--plum:#2b1836;--plum2:#3d2350;--rose:#ff7aa2;--rose2:#ff4f86;--peach:#ffb86b;--cream:#fff6ec;--sea:#2ec4b6;--grass:#7bc96f;--ink:#33203f;--mut:#7a6488}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;background:linear-gradient(180deg,#ffd9a0 0%,#ffb3c8 34%,#8fd8d2 72%,#2ec4b6 100%);color:var(--ink);min-height:100vh}
+.pix{font-family:'Press Start 2P',monospace}
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(43,24,54,.88);color:var(--cream);backdrop-filter:blur(6px)}
+.logo{font-size:15px;letter-spacing:1px}.logo b{color:var(--rose)}
+header .sp{flex:1}
+.langbtn{background:transparent;border:2px solid rgba(255,246,236,.35);color:var(--cream);border-radius:999px;padding:5px 11px;font-weight:800;cursor:pointer;font-size:14px}
+.langbtn.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.wrap{max-width:1060px;margin:0 auto;padding:18px 14px 70px}
+.screen{display:none}.screen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.hero{text-align:center;padding:26px 10px 8px}
+.hero h1{font-size:clamp(24px,5.4vw,44px);line-height:1.35;color:var(--plum);text-shadow:3px 3px 0 rgba(255,255,255,.55)}
+.hero h1 .r{color:var(--rose2)}
+.hero p.sub{font-size:clamp(16px,2.6vw,21px);font-weight:800;color:#5b3a6e;max-width:680px;margin:16px auto 6px}
+#heroCanvas{display:block;margin:14px auto 4px;width:min(920px,100%);border:5px solid var(--plum);border-radius:18px;image-rendering:pixelated;box-shadow:0 18px 40px rgba(43,24,54,.35);background:#8fd8d2}
+.btn{display:inline-block;border:3px solid var(--plum);border-radius:999px;padding:14px 28px;font-family:Nunito;font-weight:900;font-size:17px;cursor:pointer;background:var(--rose);color:#fff;box-shadow:0 5px 0 var(--plum);transition:transform .08s;text-decoration:none}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--plum)}
+.btn.alt{background:var(--cream);color:var(--plum)}
+.btn.sea{background:var(--sea)}
+.btn.small{padding:9px 18px;font-size:15px}
+.ctaRow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:20px 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+.card{background:rgba(255,246,236,.94);border:3px solid var(--plum);border-radius:18px;padding:18px;box-shadow:0 6px 0 rgba(43,24,54,.85)}
+.card .ic{font-size:30px}.card h3{margin:8px 0 6px;font-size:18px}.card p{color:var(--mut);font-weight:700;line-height:1.45}
+.panel{background:rgba(255,246,236,.97);border:3px solid var(--plum);border-radius:20px;padding:22px;box-shadow:0 8px 0 rgba(43,24,54,.85);margin:18px 0}
+.panel h2{font-size:clamp(16px,3vw,22px);line-height:1.5;color:var(--plum)}
+.panel .hint{color:var(--mut);font-weight:700;margin:8px 0 14px;line-height:1.5}
+label.f{display:block;font-weight:900;margin:14px 0 6px}
+input[type=text],input[type=date],textarea,select{width:100%;border:2.5px solid #d9c6e8;border-radius:12px;padding:12px 14px;font-family:Nunito;font-size:16px;font-weight:700;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:680px){.grid2{grid-template-columns:1fr}}
+.mem{border:2.5px dashed #e3b7cc;border-radius:16px;padding:16px;margin:14px 0;background:#fff}
+.mem img.thumb{max-width:180px;border-radius:12px;border:3px solid var(--plum);display:block;margin-top:10px}
+.swatches{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.sw{width:34px;height:34px;border-radius:10px;border:3px solid rgba(43,24,54,.25);cursor:pointer}
+.sw.on{border-color:var(--plum);transform:scale(1.12)}
+.charBox{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.charBox canvas{image-rendering:pixelated;background:linear-gradient(180deg,#ffe3ec,#fff6ec);border:3px solid var(--plum);border-radius:16px}
+.refPhoto{width:96px;height:120px;object-fit:cover;border-radius:16px;border:3px solid var(--plum);display:none}
+.note{background:#fff3d6;border:2.5px solid var(--peach);border-radius:14px;padding:12px 14px;font-weight:800;line-height:1.5;margin:14px 0}
+#gameWrap{position:relative;max-width:960px;margin:10px auto}
+#game{width:100%;display:block;border:5px solid var(--plum);border-radius:18px;image-rendering:pixelated;background:#2ec4b6;box-shadow:0 18px 40px rgba(43,24,54,.4);touch-action:none}
+#hud{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+.pill{background:rgba(43,24,54,.85);color:var(--cream);border-radius:999px;padding:7px 14px;font-weight:900;font-size:14px}
+#prompt{position:absolute;left:50%;bottom:86px;transform:translateX(-50%);background:var(--cream);border:3px solid var(--plum);border-radius:999px;padding:9px 18px;font-weight:900;display:none;white-space:nowrap;box-shadow:0 4px 0 var(--plum)}
+#touch{position:absolute;right:14px;bottom:14px;display:flex;gap:10px}
+#touch button{width:62px;height:62px;border-radius:50%;border:3px solid var(--plum);background:rgba(255,246,236,.92);font-size:24px;cursor:pointer;box-shadow:0 4px 0 var(--plum)}
+#joy{position:absolute;left:16px;bottom:16px;width:116px;height:116px;border-radius:50%;background:rgba(43,24,54,.28);border:3px solid rgba(255,246,236,.6);touch-action:none}
+#joyKnob{position:absolute;left:50%;top:50%;width:50px;height:50px;border-radius:50%;background:var(--cream);border:3px solid var(--plum);transform:translate(-50%,-50%)}
+.overlay{position:fixed;inset:0;background:rgba(43,24,54,.72);display:none;align-items:center;justify-content:center;z-index:80;padding:16px}
+.overlay.on{display:flex}
+.sheet{background:var(--cream);border:4px solid var(--plum);border-radius:22px;max-width:560px;width:100%;padding:26px;text-align:center;box-shadow:0 10px 0 rgba(0,0,0,.35);max-height:92vh;overflow:auto}
+.sheet img{max-width:100%;border-radius:16px;border:3px solid var(--plum);margin:12px 0}
+.sheet h3{font-size:24px;color:var(--plum)}
+.sheet .date{color:var(--rose2);font-weight:900;margin:4px 0}
+.sheet p{font-weight:700;line-height:1.6;color:#4c3560;white-space:pre-wrap}
+.letterTxt{font-size:18px;text-align:left;background:#fff;border:2.5px dashed #e3b7cc;border-radius:16px;padding:18px;margin:14px 0}
+#shareLink{word-break:break-all;background:#fff;border:2.5px solid #d9c6e8;border-radius:12px;padding:12px;font-weight:700;font-size:13px}
+#qr{display:flex;justify-content:center;margin:16px 0}
+#qr img,#qr canvas{border:4px solid var(--plum);border-radius:12px}
+footer{text-align:center;color:#fff;font-weight:800;padding:24px;text-shadow:0 1px 3px rgba(43,24,54,.5)}
+.bigDays{font-size:clamp(30px,7vw,54px);color:var(--rose2)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(80px);background:var(--plum);color:var(--cream);padding:13px 22px;border-radius:999px;font-weight:900;z-index:99;transition:transform .3s;max-width:92vw;text-align:center}
+#toast.on{transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo pix">💡 <b>HEARTLIGHT</b> ISLE</div>
+  <div class="sp"></div>
+  <button class="langbtn" data-lang="en">🇺🇸 EN</button>
+  <button class="langbtn" data-lang="pt">🇧🇷 PT</button>
+  <button class="langbtn" data-lang="es">🇪🇸 ES</button>
+</header>
+<div class="wrap">
+
+<!-- HOME -->
+<section id="scr-home" class="screen on">
+  <div class="hero">
+    <h1 class="pix"><span data-i="hero1">YOUR LOVE STORY,</span><br><span class="r" data-i="hero2">AS A TINY ISLAND GAME</span></h1>
+    <p class="sub" data-i="heroSub">Send your photos, tell your story, and the one you love explores a sunset island, finds your memories, and reads your letter at the top of the lighthouse.</p>
+    <canvas id="heroCanvas" width="920" height="400"></canvas>
+    <div class="ctaRow">
+      <button class="btn" id="btnCreate" data-i="create">💌 Create our island</button>
+      <button class="btn alt" id="btnDemo" data-i="demo">▶ Play the demo</button>
+    </div>
+    <p style="font-weight:800;color:#5b3a6e" data-i="freeNote">Free · in your browser · send by link or QR code · no account</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="ic">📸</div><h3 data-i="c1t">Your photos become memories</h3><p data-i="c1p">Each photo and milestone hides somewhere on the island, waiting to be found.</p></div>
+    <div class="card"><div class="ic">🧑‍🤝‍🧑</div><h3 data-i="c2t">Pixel characters that look like you</h3><p data-i="c2p">Upload a photo as reference and dress your 64-bit characters: skin, hair and outfit.</p></div>
+    <div class="card"><div class="ic">💡</div><h3 data-i="c3t">A letter at the lighthouse</h3><p data-i="c3p">Collect hearts, light the lanterns, unlock the lighthouse and deliver your letter.</p></div>
+    <div class="card"><div class="ic">🔗</div><h3 data-i="c4t">One link is the gift</h3><p data-i="c4p">The whole story travels inside the link — or print the QR code on a card.</p></div>
+  </div>
+</section>
+
+<!-- CREATOR -->
+<section id="scr-create" class="screen">
+  <div class="panel">
+    <h2 class="pix" data-i="crTitle">1 · THE COUPLE</h2>
+    <div class="grid2">
+      <div><label class="f" data-i="yourName">Your name</label><input type="text" id="inA" maxlength="30"></div>
+      <div><label class="f" data-i="partnerName">Their name</label><input type="text" id="inB" maxlength="30"></div>
+    </div>
+    <label class="f" data-i="startDate">The day your story began</label>
+    <input type="date" id="inDate">
+  </div>
+
+  <div class="panel">
+    <h2 class="pix" data-i="chTitle">2 · PIXEL CHARACTERS</h2>
+    <p class="hint" data-i="chHint">Upload a photo to look at while you dress each character. The pixel character is built from your choices inspired by the photo — skin tone, hair and outfit — so it feels like you in 64-bit style.</p>
+    <div class="grid2">
+      <div id="charA"></div>
+      <div id="charB"></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2 class="pix" data-i="memTitle">3 · MEMORIES ON THE ISLAND</h2>
+    <p class="hint" data-i="memHint">Each memory hides at a glowing spot: a photo, a date and the story of that day. Three to six memories make a lovely island.</p>
+    <div id="memList"></div>
+    <button class="btn alt small" id="btnAddMem" data-i="addMem">+ Add a memory</button>
+  </div>
+
+  <div class="panel">
+    <h2 class="pix" data-i="letTitle">4 · THE LIGHTHOUSE LETTER</h2>
+    <p class="hint" data-i="letHint">The final treasure. Write what you would say at the top of the lighthouse, under the stars.</p>
+    <textarea id="inLetter" maxlength="2000"></textarea>
+    <div class="ctaRow">
+      <button class="btn sea" id="btnPreview" data-i="preview">▶ Preview the game</button>
+      <button class="btn" id="btnShare" data-i="makeLink">💌 Make my gift link</button>
+    </div>
+  </div>
+</section>
+
+<!-- GAME -->
+<section id="scr-game" class="screen">
+  <div id="gameWrap">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="hud">
+      <span class="pill" id="hudHearts">💗 0/5</span>
+      <span class="pill" id="hudLant">🏮 0/3</span>
+      <span class="pill" id="hudMem">📸 0/0</span>
+      <span class="pill" id="hudQuest"></span>
+    </div>
+    <div id="prompt"></div>
+    <div id="joy"><div id="joyKnob"></div></div>
+    <div id="touch">
+      <button id="btnMusic" title="music">🎵</button>
+      <button id="btnAct">💗</button>
+    </div>
+  </div>
+  <div class="ctaRow">
+    <button class="btn alt small" id="btnBackHome" data-i="back">← Back</button>
+    <button class="btn alt small" id="btnRestart" data-i="restart">↺ Restart island</button>
+  </div>
+  <p style="text-align:center;font-weight:800;color:#fff;text-shadow:0 1px 3px rgba(43,24,54,.6)" data-i="controls">Move with WASD / arrow keys or the joystick · press E or 💗 to interact</p>
+</section>
+
+<!-- SHARE -->
+<section id="scr-share" class="screen">
+  <div class="panel" style="text-align:center">
+    <h2 class="pix" data-i="shareTitle">YOUR GIFT IS READY 💌</h2>
+    <p class="hint" data-i="shareHint">Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…</p>
+    <div id="qr"></div>
+    <div id="shareLink"></div>
+    <div class="note" id="shareWarn" style="display:none"></div>
+    <div class="ctaRow">
+      <button class="btn" id="btnCopy" data-i="copy">📋 Copy link</button>
+      <button class="btn sea" id="btnPlayMine" data-i="playMine">▶ Play it myself</button>
+      <button class="btn alt" id="btnEditMore" data-i="editMore">✏️ Keep editing</button>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="overlay" id="ovMem"><div class="sheet">
+  <div style="font-size:34px">📸</div><h3 id="ovMemTitle"></h3><div class="date" id="ovMemDate"></div>
+  <img id="ovMemImg" alt="" style="display:none"><p id="ovMemText"></p>
+  <div class="ctaRow"><button class="btn" id="ovMemClose" data-i="keep">Keep exploring 💗</button></div>
+</div></div>
+
+<div class="overlay" id="ovLetter"><div class="sheet">
+  <div style="font-size:40px">💡💌</div><h3 id="ovLetterTitle"></h3>
+  <div class="letterTxt"><p id="ovLetterText"></p></div>
+  <div class="ctaRow"><button class="btn" id="ovLetterClose" data-i="toEnd">💗</button></div>
+</div></div>
+
+<div class="overlay" id="ovEnd"><div class="sheet">
+  <div style="font-size:44px">💞</div><h3 id="ovEndNames"></h3>
+  <div class="bigDays pix" id="ovEndDays"></div>
+  <p id="ovEndSub"></p>
+  <div class="ctaRow">
+    <button class="btn" id="ovEndAgain" data-i="again">↺ Play again</button>
+    <button class="btn alt" id="ovEndMake" data-i="makeMine">💌 Make one for someone</button>
+  </div>
+</div></div>
+
+<div id="toast"></div>
+<footer>Heartlight Isle 💡 · <span data-i="foot">a tiny gift, made with love</span></footer>
+<div id="test-results" style="display:none"></div>
+<script>
+'use strict';
+/* ===== i18n ===== */
+const I18N={
+en:{hero1:'YOUR LOVE STORY,',hero2:'AS A TINY ISLAND GAME',heroSub:'Send your photos, tell your story, and the one you love explores a sunset island, finds your memories, and reads your letter at the top of the lighthouse.',create:'💌 Create our island',demo:'▶ Play the demo',freeNote:'Free · in your browser · send by link or QR code · no account',c1t:'Your photos become memories',c1p:'Each photo and milestone hides somewhere on the island, waiting to be found.',c2t:'Pixel characters that look like you',c2p:'Upload a photo as reference and dress your 64-bit characters: skin, hair and outfit.',c3t:'A letter at the lighthouse',c3p:'Collect hearts, light the lanterns, unlock the lighthouse and deliver your letter.',c4t:'One link is the gift',c4p:'The whole story travels inside the link — or print the QR code on a card.',crTitle:'1 · THE COUPLE',yourName:'Your name',partnerName:'Their name',startDate:'The day your story began',chTitle:'2 · PIXEL CHARACTERS',chHint:'Upload a photo to look at while you dress each character. The pixel character is built from your choices inspired by the photo — skin tone, hair and outfit — so it feels like you in 64-bit style.',memTitle:'3 · MEMORIES ON THE ISLAND',memHint:'Each memory hides at a glowing spot: a photo, a date and the story of that day. Three to six memories make a lovely island.',addMem:'+ Add a memory',letTitle:'4 · THE LIGHTHOUSE LETTER',letHint:'The final treasure. Write what you would say at the top of the lighthouse, under the stars.',preview:'▶ Preview the game',makeLink:'💌 Make my gift link',back:'← Back',restart:'↺ Restart island',controls:'Move with WASD / arrow keys or the joystick · press E or 💗 to interact',shareTitle:'YOUR GIFT IS READY 💌',shareHint:'Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…',copy:'📋 Copy link',playMine:'▶ Play it myself',editMore:'✏️ Keep editing',keep:'Keep exploring 💗',again:'↺ Play again',makeMine:'💌 Make one for someone',foot:'a tiny gift, made with love',skin:'Skin tone',hair:'Hair',hairColor:'Hair color',outfit:'Outfit',photoRef:'📷 Photo reference',memT:'Memory title',memD:'Date',memTxt:'What happened that day?',memPhoto:'📷 Photo of this memory',remove:'Remove',questMem:'Find the glowing memories 📸',questHeart:'Collect the hearts 💗',questLant:'Light the lanterns 🏮',questLight:'Go to the lighthouse 💡',promptMem:'💗 Open this memory',promptLant:'🏮 Light this lantern',promptLight:'💡 Enter the lighthouse',locked:'The lighthouse is waiting… finish the island first 💗',copied:'Link copied! 💌',longWarn:'This link is long because of the photos. It still works, but if a chat app cuts it, remove a photo or two and generate again.',days:'days of us',since:'together since',letterFor:'A letter for you,',needNames:'Give the couple their names first 💗',needMem:'Add at least one memory 📸',needLetter:'Write the lighthouse letter 💌',madeFor:'💌 Someone made this island for you',heartGot:'💗 Heart collected!',lantLit:'🏮 Lantern lit!',allDone:'✨ The lighthouse door glows open…'},
+pt:{hero1:'A HISTÓRIA DE VOCÊS,',hero2:'NUM JOGUINHO DE ILHA',heroSub:'Mande as fotos, conte a história, e quem você ama explora uma ilha ao pôr do sol, encontra as lembranças e lê sua carta no alto do farol.',create:'💌 Criar nossa ilha',demo:'▶ Jogar a demonstração',freeNote:'Grátis · no navegador · envie por link ou QR Code · sem conta',c1t:'Suas fotos viram lembranças',c1p:'Cada foto e cada marco se esconde num cantinho da ilha, esperando ser encontrado.',c2t:'Personagens pixel parecidos com vocês',c2p:'Suba uma foto de referência e vista seus personagens 64 bits: pele, cabelo e roupa.',c3t:'Uma carta no farol',c3p:'Colete corações, acenda as lanternas, abra o farol e entregue sua carta.',c4t:'Um link é o presente',c4p:'A história inteira viaja dentro do link — ou imprima o QR Code num cartão.',crTitle:'1 · O CASAL',yourName:'Seu nome',partnerName:'Nome dela/dele',startDate:'O dia em que a história começou',chTitle:'2 · PERSONAGENS PIXEL',chHint:'Suba uma foto para olhar enquanto veste cada personagem. O personagem pixel é montado pelas suas escolhas inspiradas na foto — tom de pele, cabelo e roupa — para ficar parecido com vocês em estilo 64 bits.',memTitle:'3 · LEMBRANÇAS NA ILHA',memHint:'Cada lembrança se esconde num ponto brilhante: foto, data e a história daquele dia. De três a seis lembranças fazem uma ilha linda.',addMem:'+ Adicionar lembrança',letTitle:'4 · A CARTA DO FAROL',letHint:'O tesouro final. Escreva o que você diria no alto do farol, sob as estrelas.',preview:'▶ Testar o jogo',makeLink:'💌 Gerar meu link presente',back:'← Voltar',restart:'↺ Reiniciar a ilha',controls:'Ande com WASD / setas ou o joystick · aperte E ou 💗 para interagir',shareTitle:'SEU PRESENTE ESTÁ PRONTO 💌',shareHint:'Mande este link para quem você ama — a ilha inteira viaja dentro dele. Ou imprima o QR Code num cartão, numa tábua, numa caneca…',copy:'📋 Copiar link',playMine:'▶ Jogar eu mesmo',editMore:'✏️ Continuar editando',keep:'Continuar explorando 💗',again:'↺ Jogar de novo',makeMine:'💌 Fazer um para alguém',foot:'um presentinho, feito com amor',skin:'Tom de pele',hair:'Cabelo',hairColor:'Cor do cabelo',outfit:'Roupa',photoRef:'📷 Foto de referência',memT:'Título da lembrança',memD:'Data',memTxt:'O que aconteceu naquele dia?',memPhoto:'📷 Foto desta lembrança',remove:'Remover',questMem:'Encontre as lembranças brilhantes 📸',questHeart:'Colete os corações 💗',questLant:'Acenda as lanternas 🏮',questLight:'Vá até o farol 💡',promptMem:'💗 Abrir esta lembrança',promptLant:'🏮 Acender esta lanterna',promptLight:'💡 Entrar no farol',locked:'O farol está esperando… termine a ilha primeiro 💗',copied:'Link copiado! 💌',longWarn:'Este link ficou longo por causa das fotos. Funciona, mas se o aplicativo cortar, tire uma foto ou duas e gere de novo.',days:'dias de nós',since:'juntos desde',letterFor:'Uma carta para você,',needNames:'Dê os nomes do casal primeiro 💗',needMem:'Adicione pelo menos uma lembrança 📸',needLetter:'Escreva a carta do farol 💌',madeFor:'💌 Alguém fez esta ilha para você',heartGot:'💗 Coração coletado!',lantLit:'🏮 Lanterna acesa!',allDone:'✨ A porta do farol se abre brilhando…'},
+es:{hero1:'SU HISTORIA DE AMOR,',hero2:'EN UN JUEGUITO DE ISLA',heroSub:'Envía tus fotos, cuenta tu historia, y la persona que amas explora una isla al atardecer, encuentra tus recuerdos y lee tu carta en lo alto del faro.',create:'💌 Crear nuestra isla',demo:'▶ Jugar la demo',freeNote:'Gratis · en tu navegador · envía por enlace o código QR · sin cuenta',c1t:'Tus fotos se vuelven recuerdos',c1p:'Cada foto y cada momento se esconde en un rincón de la isla, esperando ser encontrado.',c2t:'Personajes pixel parecidos a ustedes',c2p:'Sube una foto de referencia y viste a tus personajes de 64 bits: piel, pelo y ropa.',c3t:'Una carta en el faro',c3p:'Colecciona corazones, enciende las linternas, abre el faro y entrega tu carta.',c4t:'Un enlace es el regalo',c4p:'Toda la historia viaja dentro del enlace — o imprime el QR en una tarjeta.',crTitle:'1 · LA PAREJA',yourName:'Tu nombre',partnerName:'Su nombre',startDate:'El día en que empezó su historia',chTitle:'2 · PERSONAJES PIXEL',chHint:'Sube una foto para mirar mientras vistes a cada personaje. El personaje pixel se arma con tus elecciones inspiradas en la foto — tono de piel, pelo y ropa — para parecerse a ustedes en estilo 64 bits.',memTitle:'3 · RECUERDOS EN LA ISLA',memHint:'Cada recuerdo se esconde en un punto brillante: foto, fecha y la historia de ese día. De tres a seis recuerdos hacen una isla hermosa.',addMem:'+ Añadir un recuerdo',letTitle:'4 · LA CARTA DEL FARO',letHint:'El tesoro final. Escribe lo que dirías en lo alto del faro, bajo las estrellas.',preview:'▶ Probar el juego',makeLink:'💌 Crear mi enlace regalo',back:'← Volver',restart:'↺ Reiniciar la isla',controls:'Muévete con WASD / flechas o el joystick · pulsa E o 💗 para interactuar',shareTitle:'TU REGALO ESTÁ LISTO 💌',shareHint:'Envía este enlace a quien amas — toda la isla viaja dentro. O imprime el QR en una tarjeta, una tabla, una taza…',copy:'📋 Copiar enlace',playMine:'▶ Jugarlo yo',editMore:'✏️ Seguir editando',keep:'Seguir explorando 💗',again:'↺ Jugar otra vez',makeMine:'💌 Hacer uno para alguien',foot:'un regalito, hecho con amor',skin:'Tono de piel',hair:'Pelo',hairColor:'Color del pelo',outfit:'Ropa',photoRef:'📷 Foto de referencia',memT:'Título del recuerdo',memD:'Fecha',memTxt:'¿Qué pasó ese día?',memPhoto:'📷 Foto de este recuerdo',remove:'Quitar',questMem:'Encuentra los recuerdos brillantes 📸',questHeart:'Colecciona los corazones 💗',questLant:'Enciende las linternas 🏮',questLight:'Ve al faro 💡',promptMem:'💗 Abrir este recuerdo',promptLant:'🏮 Encender esta linterna',promptLight:'💡 Entrar al faro',locked:'El faro está esperando… termina la isla primero 💗',copied:'¡Enlace copiado! 💌',longWarn:'Este enlace es largo por las fotos. Funciona, pero si la app lo corta, quita una foto o dos y genera de nuevo.',days:'días de nosotros',since:'juntos desde',letterFor:'Una carta para ti,',needNames:'Primero pon los nombres de la pareja 💗',needMem:'Añade al menos un recuerdo 📸',needLetter:'Escribe la carta del faro 💌',madeFor:'💌 Alguien hizo esta isla para ti',heartGot:'💗 ¡Corazón coleccionado!',lantLit:'🏮 ¡Linterna encendida!',allDone:'✨ La puerta del faro se abre brillando…'}};
+let LANG='en';
+const t=k=>(I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;
+function setLang(l){LANG=l;document.documentElement.lang=l==='pt'?'pt-BR':l;
+ document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});
+ document.querySelectorAll('.langbtn').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+ renderCharEditors();renderMemories();updateHUD();}
+document.querySelectorAll('.langbtn').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+
+/* ===== state ===== */
+const SKINS=['#ffe0c7','#f7c9a0','#e8a97e','#c97e52','#9c5a36','#6e3f24'];
+const HAIRC=['#2b1836','#5a3a22','#8a5a2b','#d9a441','#e8e3d8','#ff7aa2','#7a4fd0','#2ec4b6'];
+const OUTFITS=['#ff4f86','#ff8a5c','#ffd166','#7bc96f','#2ec4b6','#4f86ff','#7a4fd0','#fff6ec'];
+const HAIRS=['short','long','curly','bun','mohawk','bald'];
+function demoStory(){return{a:'Alex',b:'Maya',date:'2023-02-14',
+ charA:{skin:2,hair:'short',hairColor:1,outfit:5},charB:{skin:1,hair:'long',hairColor:0,outfit:0},
+ memories:[
+  {title:'The day we met',date:'2023-02-14',text:'You laughed at my worst joke in that little café. I knew right there.',img:''},
+  {title:'First trip together',date:'2023-07-08',text:'One backpack, two sunsets, and your hand finding mine on the bus.',img:''},
+  {title:'Our song',date:'2024-01-20',text:'You sang off-key in the kitchen and it became my favorite sound in the world.',img:''},
+  {title:'The rainy picnic',date:'2024-09-03',text:'The rain ruined the picnic and made the best afternoon of the year.',img:''}],
+ letter:'Maya,\n\nEvery path on this island is a day I would live again just to reach you.\n\nThank you for turning ordinary days into our favorite story. The light at the top of this lighthouse is small next to what you lit in me.\n\nForever yours,\nAlex 💗'};}
+let story=demoStory();
+let fromLink=false;
+
+/* ===== encode / decode (whole story inside the link) ===== */
+function encodeStory(s){const j=JSON.stringify(s);const b=btoa(unescape(encodeURIComponent(j)));
+ return b.replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function decodeStory(code){let b=code.replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';
+ return JSON.parse(decodeURIComponent(escape(atob(b))));}
+function daysBetween(d1,d2){const a=new Date(d1+'T12:00:00'),b=d2||new Date();
+ return Math.max(0,Math.floor((b-a)/86400000));}
+
+/* ===== screens / toast ===== */
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on'));
+ document.getElementById(id).classList.add('on');window.scrollTo(0,0);
+ if(id==='scr-game')startGame(); else stopGame();}
+let toastTimer=null;
+function toast(msg){const e=document.getElementById('toast');e.textContent=msg;e.classList.add('on');
+ clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('on'),3200);}
+
+/* ===== pixel character (original, drawn in code) ===== */
+function drawChar(ctx,x,y,s,c,dir,bob){
+ const px=(gx,gy,w,h,col)=>{ctx.fillStyle=col;ctx.fillRect(x+gx*s,y+(gy+bob)*s,w*s,h*s);};
+ const skin=SKINS[c.skin],hair=HAIRC[c.hairColor],out=OUTFITS[c.outfit];
+ const dark='rgba(43,24,54,.55)';
+ px(4,15,3,4,'#3d2350');px(9,15,3,4,'#3d2350');            // legs
+ px(4,19,3,1,'#2b1836');px(9,19,3,1,'#2b1836');            // shoes
+ px(3,9,10,7,out);px(3,9,10,1,'rgba(255,255,255,.35)');    // body
+ px(7,11,2,2,'#fff');                                       // heart on chest base
+ px(7,11,1,1,'#ff4f86');px(8,11,1,1,'#ff4f86');px(7,12,2,1,'#ff4f86');
+ px(1,9,2,6,skin);px(13,9,2,6,skin);                       // arms
+ px(3,2,10,7,skin);                                         // head
+ const ex=dir<0?4:dir>0?10:5;
+ px(ex,5,1,2,'#2b1836');px(ex+5,5,1,2,'#2b1836');           // eyes
+ px(4,7,2,1,'rgba(255,122,162,.8)');px(10,7,2,1,'rgba(255,122,162,.8)'); // blush
+ px(7,7,2,1,'#b04a6e');                                     // smile
+ if(c.hair==='short'){px(3,1,10,2,hair);px(3,3,1,2,hair);px(12,3,1,2,hair);}
+ if(c.hair==='long'){px(2,1,12,2,hair);px(2,3,2,10,hair);px(12,3,2,10,hair);px(3,1,10,1,hair);}
+ if(c.hair==='curly'){for(let i=0;i<6;i++)px(2+i*2,0,2,2,hair);px(2,2,2,3,hair);px(12,2,2,3,hair);}
+ if(c.hair==='bun'){px(3,1,10,2,hair);px(6,-1,4,2,hair);}
+ if(c.hair==='mohawk'){px(7,-1,2,4,hair);}
+ px(3,9,10,1,dark);
+}
+function heartPath(ctx,x,y,s,col){ctx.fillStyle=col;const u=s/8;
+ [[1,1,2,2],[5,1,2,2],[0,2,8,3],[1,5,6,1],[2,6,4,1],[3,7,2,1]].forEach(r=>ctx.fillRect(x+r[0]*u,y+r[1]*u,r[2]*u,r[3]*u));}
+
+/* ===== hero scene ===== */
+function drawHero(){
+ const cv=document.getElementById('heroCanvas'),ctx=cv.getContext('2d');
+ const W=cv.width,H=cv.height,tt=Date.now()/1000;
+ const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#ffd9a0');sky.addColorStop(.55,'#ffb3c8');sky.addColorStop(1,'#8fd8d2');
+ ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+ ctx.fillStyle='#fff3b0';ctx.beginPath();ctx.arc(W*.78,H*.30,44,0,7);ctx.fill();
+ ctx.fillStyle='rgba(255,255,255,.85)';
+ [[120,60],[300,42],[560,70]].forEach((c,i)=>{const cx=(c[0]+tt*6*(i+1))%(W+160)-80;
+  ctx.fillRect(cx,c[1],90,18);ctx.fillRect(cx+18,c[1]-14,54,16);});
+ ctx.fillStyle='#2ec4b6';ctx.fillRect(0,H*.72,W,H*.28);
+ ctx.fillStyle='rgba(255,255,255,.5)';
+ for(let i=0;i<26;i++){const wx=(i*97+tt*30)%W;ctx.fillRect(wx,H*.74+(i%4)*22,34,4);}
+ // island
+ ctx.fillStyle='#f7dcae';ctx.beginPath();ctx.ellipse(W/2,H*.78,W*.42,H*.20,0,0,7);ctx.fill();
+ ctx.fillStyle='#7bc96f';ctx.beginPath();ctx.ellipse(W/2,H*.74,W*.36,H*.17,0,0,7);ctx.fill();
+ ctx.fillStyle='#5da854';for(let i=0;i<40;i++){ctx.fillRect(W*.2+((i*173)%(W*.6)),H*.62+((i*67)%70),8,5);}
+ // trees
+ [[.24,.60],[.32,.66],[.66,.62],[.58,.68]].forEach(p=>{const x=W*p[0],y=H*p[1];
+  ctx.fillStyle='#7a4a2b';ctx.fillRect(x-4,y,8,26);ctx.fillStyle='#3f9e4d';
+  ctx.fillRect(x-22,y-34,44,30);ctx.fillRect(x-14,y-48,28,18);ctx.fillStyle='#ff7aa2';
+  ctx.fillRect(x-16,y-28,6,6);ctx.fillRect(x+10,y-20,6,6);});
+ // lighthouse
+ const lx=W*.80,ly=H*.70;
+ ctx.fillStyle='#fff6ec';ctx.fillRect(lx-20,ly-150,40,150);
+ ctx.fillStyle='#ff4f86';ctx.fillRect(lx-20,ly-128,40,24);ctx.fillRect(lx-20,ly-80,40,24);ctx.fillRect(lx-20,ly-34,40,20);
+ ctx.fillStyle='#2b1836';ctx.fillRect(lx-14,ly-178,28,28);ctx.fillRect(lx-20,ly-186,40,10);
+ ctx.fillStyle='#ffe66d';ctx.fillRect(lx-8,ly-172,16,16);
+ const beam=.35+.18*Math.sin(tt*1.4);
+ ctx.fillStyle='rgba(255,230,109,'+beam+')';ctx.beginPath();ctx.moveTo(lx,ly-164);
+ ctx.lineTo(lx-260,ly-220);ctx.lineTo(lx-260,ly-110);ctx.closePath();ctx.fill();
+ // couple
+ const bob=Math.round(Math.sin(tt*3)*1.5);
+ drawChar(ctx,W*.44,H*.60,5,story.charA,1,bob);
+ drawChar(ctx,W*.44+86,H*.60,5,story.charB,-1,-bob);
+ heartPath(ctx,W*.44+58,H*.52+Math.sin(tt*2)*6,30,'#ff4f86');
+ for(let i=0;i<12;i++){const fx=(i*151+tt*14)%W,fy=H*.35+((i*53)%120)+Math.sin(tt*2+i)*8;
+  ctx.fillStyle='rgba(255,230,109,.9)';ctx.fillRect(fx,fy,4,4);}
+}
+setInterval(()=>{if(document.getElementById('scr-home').classList.contains('on'))drawHero();},90);
+
+/* ===== creator ===== */
+function compressPhoto(file,cb){const img=new Image();const url=URL.createObjectURL(file);
+ img.onload=()=>{const max=360,sc=Math.min(1,max/Math.max(img.width,img.height));
+  const cv=document.createElement('canvas');cv.width=img.width*sc;cv.height=img.height*sc;
+  cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+  URL.revokeObjectURL(url);cb(cv.toDataURL('image/jpeg',.62));};
+ img.src=url;}
+function swatchRow(colors,cur,onPick){const d=document.createElement('div');d.className='swatches';
+ colors.forEach((c,i)=>{const b=document.createElement('button');b.className='sw'+(i===cur?' on':'');
+  b.style.background=c;b.type='button';b.onclick=()=>onPick(i);d.appendChild(b);});return d;}
+function charEditor(elId,key,nameFn){
+ const el=document.getElementById(elId);if(!el)return;el.innerHTML='';
+ const c=story[key];
+ const box=document.createElement('div');box.className='charBox';
+ const cv=document.createElement('canvas');cv.width=128;cv.height=176;
+ const paint=()=>{const x=cv.getContext('2d');x.clearRect(0,0,128,176);drawChar(x,16,16,6,c,0,0);};
+ paint();
+ const ref=document.createElement('img');ref.className='refPhoto';ref.alt='';
+ const side=document.createElement('div');
+ const h=document.createElement('h3');h.textContent=nameFn();side.appendChild(h);
+ const lab=txt=>{const l=document.createElement('label');l.className='f';l.textContent=txt;side.appendChild(l);};
+ lab(t('skin'));side.appendChild(swatchRow(SKINS,c.skin,i=>{c.skin=i;renderCharEditors();}));
+ lab(t('hair'));
+ const sel=document.createElement('select');HAIRS.forEach(hh=>{const o=document.createElement('option');
+  o.value=hh;o.textContent=hh;o.selected=c.hair===hh;sel.appendChild(o);});
+ sel.onchange=()=>{c.hair=sel.value;renderCharEditors();};side.appendChild(sel);
+ lab(t('hairColor'));side.appendChild(swatchRow(HAIRC,c.hairColor,i=>{c.hairColor=i;renderCharEditors();}));
+ lab(t('outfit'));side.appendChild(swatchRow(OUTFITS,c.outfit,i=>{c.outfit=i;renderCharEditors();}));
+ lab(t('photoRef'));
+ const fi=document.createElement('input');fi.type='file';fi.accept='image/*';
+ fi.onchange=()=>{if(fi.files[0])compressPhoto(fi.files[0],d=>{ref.src=d;ref.style.display='block';});};
+ side.appendChild(fi);
+ box.appendChild(cv);box.appendChild(ref);box.appendChild(side);el.appendChild(box);
+}
+function renderCharEditors(){
+ charEditor('charA','charA',()=>story.a||t('yourName'));
+ charEditor('charB','charB',()=>story.b||t('partnerName'));}
+function renderMemories(){
+ const list=document.getElementById('memList');if(!list)return;list.innerHTML='';
+ story.memories.forEach((m,i)=>{
+  const d=document.createElement('div');d.className='mem';
+  const mk=(label,val,type,on)=>{const l=document.createElement('label');l.className='f';l.textContent=label;
+   const inp=document.createElement(type==='area'?'textarea':'input');if(type!=='area')inp.type=type;
+   inp.value=val||'';inp.oninput=()=>on(inp.value);d.appendChild(l);d.appendChild(inp);return inp;};
+  mk(t('memT'),m.title,'text',v=>m.title=v);
+  mk(t('memD'),m.date,'date',v=>m.date=v);
+  mk(t('memTxt'),m.text,'area',v=>m.text=v);
+  const l=document.createElement('label');l.className='f';l.textContent=t('memPhoto');d.appendChild(l);
+  const fi=document.createElement('input');fi.type='file';fi.accept='image/*';
+  fi.onchange=()=>{if(fi.files[0])compressPhoto(fi.files[0],data=>{m.img=data;renderMemories();});};
+  d.appendChild(fi);
+  if(m.img){const im=document.createElement('img');im.className='thumb';im.src=m.img;d.appendChild(im);}
+  if(story.memories.length>1){const rm=document.createElement('button');rm.className='btn alt small';
+   rm.textContent='🗑 '+t('remove');rm.style.marginTop='10px';
+   rm.onclick=()=>{story.memories.splice(i,1);renderMemories();};d.appendChild(rm);}
+  list.appendChild(d);});
+}
+function syncForm(){story.a=document.getElementById('inA').value.trim();
+ story.b=document.getElementById('inB').value.trim();
+ story.date=document.getElementById('inDate').value||story.date;
+ story.letter=document.getElementById('inLetter').value;}
+function fillForm(){document.getElementById('inA').value=story.a;
+ document.getElementById('inB').value=story.b;
+ document.getElementById('inDate').value=story.date;
+ document.getElementById('inLetter').value=story.letter;
+ renderCharEditors();renderMemories();}
+function validate(){syncForm();
+ if(!story.a||!story.b){toast(t('needNames'));return false;}
+ if(!story.memories.length||!story.memories.some(m=>m.title||m.text)){toast(t('needMem'));return false;}
+ if(!story.letter.trim()){toast(t('needLetter'));return false;}
+ return true;}
+document.getElementById('btnAddMem').onclick=()=>{
+ if(story.memories.length>=8)return;
+ story.memories.push({title:'',date:'',text:'',img:''});renderMemories();};
+document.getElementById('inA').oninput=e=>{story.a=e.target.value;renderCharEditors();};
+document.getElementById('inB').oninput=e=>{story.b=e.target.value;renderCharEditors();};
+document.getElementById('btnCreate').onclick=()=>{fillForm();show('scr-create');};
+document.getElementById('btnDemo').onclick=()=>{story=demoStory();fromLink=false;show('scr-game');};
+document.getElementById('btnPreview').onclick=()=>{if(validate())show('scr-game');};
+document.getElementById('btnBackHome').onclick=()=>show(fromLink?'scr-home':'scr-create');
+document.getElementById('btnRestart').onclick=()=>startGame(true);
+document.getElementById('btnShare').onclick=()=>{if(!validate())return;
+ const link=location.origin+location.pathname+'#g='+encodeStory(story);
+ document.getElementById('shareLink').textContent=link;
+ document.getElementById('shareWarn').style.display=link.length>6000?'block':'none';
+ document.getElementById('shareWarn').textContent=t('longWarn');
+ const qr=document.getElementById('qr');qr.innerHTML='';
+ if(window.QRCode&&link.length<1800){new QRCode(qr,{text:link,width:220,height:220,colorDark:'#2b1836',colorLight:'#fff6ec'});}
+ show('scr-share');};
+document.getElementById('btnCopy').onclick=async()=>{
+ const link=document.getElementById('shareLink').textContent;
+ try{await navigator.clipboard.writeText(link);}catch(e){}
+ toast(t('copied'));};
+document.getElementById('btnPlayMine').onclick=()=>show('scr-game');
+document.getElementById('btnEditMore').onclick=()=>{fillForm();show('scr-create');};
+
+/* ===== game ===== */
+const TILE=32,MW=44,MH=30;
+let G=null,raf=null,keys={},joyVec={x:0,y:0};
+function seeded(n){let s=1234567;return()=>{s=(s*1103515245+12345)%2147483648;return (s>>8)/8388608;};}
+function buildWorld(){
+ const rnd=seeded();const tiles=[];
+ for(let y=0;y<MH;y++){tiles.push([]);for(let x=0;x<MW;x++){
+  const dx=(x-MW/2)/(MW/2),dy=(y-MH/2)/(MH/2),d=dx*dx+dy*dy;
+  tiles[y][x]=d>0.96?'water':d>0.86?'sand':'grass';}}
+ // path from dock to lighthouse
+ for(let i=0;i<26;i++){const x=Math.round(8+i*1.15),y=Math.round(24-i*0.72);
+  if(tiles[y]&&tiles[y][x])tiles[y][x]='path';if(tiles[y]&&tiles[y][x+1])tiles[y][x+1]='path';}
+ const deco=[];
+ const keepClear=[[10,23],[10,20],[16,10],[24,18],[30,8],[14,25],[34,20],[22,6],[36,13],[37,7],[38,7],[12,16],[20,22],[27,12],[33,16],[18,7],[15,18],[25,14],[33,10]];
+ for(let i=0;i<90;i++){const x=2+Math.floor(rnd()*(MW-4)),y=2+Math.floor(rnd()*(MH-4));
+  if(tiles[y][x]==='grass'&&!keepClear.some(p=>Math.abs(p[0]-x)<=1&&Math.abs(p[1]-y)<=1))
+   deco.push({x,y,kind:rnd()<.45?'tree':rnd()<.6?'flower':'rock',v:rnd()});}
+ const spots=[[10,20],[16,10],[24,18],[30,8],[14,25],[34,20],[22,6],[36,13]];
+ const memories=story.memories.map((m,i)=>({x:spots[i%spots.length][0]*TILE,y:spots[i%spots.length][1]*TILE,found:false,m}));
+ const hearts=[[12,16],[20,22],[27,12],[33,16],[18,7]].map(p=>({x:p[0]*TILE,y:p[1]*TILE,got:false}));
+ const lanterns=[[15,18],[25,14],[33,10]].map(p=>({x:p[0]*TILE,y:p[1]*TILE,lit:false}));
+ return{tiles,deco,memories,hearts,lanterns,
+  player:{x:10*TILE,y:23*TILE,dir:1,bob:0,moving:false},
+  partner:{x:37*TILE,y:7*TILE},lighthouse:{x:38*TILE,y:4*TILE},done:false,near:null};
+}
+function solidAt(x,y){if(!G)return true;const tx=Math.floor(x/TILE),ty=Math.floor(y/TILE);
+ if(tx<0||ty<0||tx>=MW||ty>=MH)return true;
+ if(G.tiles[ty][tx]==='water')return true;
+ return G.deco.some(d=>d.kind==='tree'&&d.x===tx&&d.y===ty);}
+function questText(){if(!G)return'';
+ if(G.memories.some(m=>!m.found))return t('questMem');
+ if(G.hearts.some(h=>!h.got))return t('questHeart');
+ if(G.lanterns.some(l=>!l.lit))return t('questLant');
+ return t('questLight');}
+function updateHUD(){if(!G)return;
+ document.getElementById('hudHearts').textContent='💗 '+G.hearts.filter(h=>h.got).length+'/'+G.hearts.length;
+ document.getElementById('hudLant').textContent='🏮 '+G.lanterns.filter(l=>l.lit).length+'/'+G.lanterns.length;
+ document.getElementById('hudMem').textContent='📸 '+G.memories.filter(m=>m.found).length+'/'+G.memories.length;
+ document.getElementById('hudQuest').textContent=questText();}
+function startGame(restart){G=buildWorld();updateHUD();
+ if(!raf)raf=requestAnimationFrame(loop);}
+function stopGame(){if(raf)cancelAnimationFrame(raf);raf=null;}
+function loop(){raf=requestAnimationFrame(loop);step();draw();}
+function step(){
+ if(!G||document.querySelector('.overlay.on'))return;
+ let vx=joyVec.x,vy=joyVec.y;
+ if(keys.ArrowLeft||keys.a)vx-=1;if(keys.ArrowRight||keys.d)vx+=1;
+ if(keys.ArrowUp||keys.w)vy-=1;if(keys.ArrowDown||keys.s)vy+=1;
+ const len=Math.hypot(vx,vy);G.player.moving=len>0.1;
+ if(G.player.moving){vx/=Math.max(1,len);vy/=Math.max(1,len);
+  const sp=3.1,nx=G.player.x+vx*sp,ny=G.player.y+vy*sp;
+  if(!solidAt(nx+16,G.player.y+34))G.player.x=nx;
+  if(!solidAt(G.player.x+16,ny+34))G.player.y=ny;
+  if(vx!==0)G.player.dir=vx>0?1:-1;
+  G.player.bob+=0.22;}
+ // hearts auto-collect
+ G.hearts.forEach(h=>{if(!h.got&&Math.hypot(h.x-G.player.x,h.y-G.player.y)<38){
+  h.got=true;toast(t('heartGot'));updateHUD();checkUnlock();}});
+ // nearest interactable
+ G.near=null;let best=64;
+ G.memories.forEach(m=>{if(!m.found){const d=Math.hypot(m.x-G.player.x,m.y-G.player.y);
+  if(d<best){best=d;G.near={kind:'mem',o:m};}}});
+ G.lanterns.forEach(l=>{if(!l.lit){const d=Math.hypot(l.x-G.player.x,l.y-G.player.y);
+  if(d<best){best=d;G.near={kind:'lant',o:l};}}});
+ const dl=Math.hypot(G.lighthouse.x-G.player.x,(G.lighthouse.y+90)-G.player.y);
+ if(dl<86&&(!G.near||dl<best))G.near={kind:'light'};
+ const pr=document.getElementById('prompt');
+ if(G.near){pr.style.display='block';
+  pr.textContent=G.near.kind==='mem'?t('promptMem'):G.near.kind==='lant'?t('promptLant'):t('promptLight');}
+ else pr.style.display='none';
+}
+function unlocked(){return G&&G.memories.every(m=>m.found)&&G.hearts.every(h=>h.got)&&G.lanterns.every(l=>l.lit);}
+function checkUnlock(){if(unlocked()&&!G.done){G.done=true;toast(t('allDone'));}updateHUD();}
+function interact(){if(!G||!G.near)return;
+ if(G.near.kind==='mem'){const m=G.near.o;m.found=true;
+  document.getElementById('ovMemTitle').textContent=m.m.title||'💗';
+  document.getElementById('ovMemDate').textContent=m.m.date||'';
+  document.getElementById('ovMemText').textContent=m.m.text||'';
+  const im=document.getElementById('ovMemImg');
+  if(m.m.img){im.src=m.m.img;im.style.display='block';}else im.style.display='none';
+  document.getElementById('ovMem').classList.add('on');updateHUD();checkUnlock();}
+ else if(G.near.kind==='lant'){G.near.o.lit=true;toast(t('lantLit'));updateHUD();checkUnlock();}
+ else if(G.near.kind==='light'){
+  if(!unlocked()){toast(t('locked'));return;}
+  document.getElementById('ovLetterTitle').textContent=t('letterFor')+' '+story.b+' 💌';
+  document.getElementById('ovLetterText').textContent=story.letter;
+  document.getElementById('ovLetter').classList.add('on');}}
+document.getElementById('ovMemClose').onclick=()=>document.getElementById('ovMem').classList.remove('on');
+document.getElementById('ovLetterClose').onclick=()=>{
+ document.getElementById('ovLetter').classList.remove('on');
+ document.getElementById('ovEndNames').textContent=story.a+' 💞 '+story.b;
+ document.getElementById('ovEndDays').textContent=daysBetween(story.date);
+ document.getElementById('ovEndSub').textContent=t('days')+' · '+t('since')+' '+(story.date||'');
+ document.getElementById('ovEnd').classList.add('on');confettiHearts();};
+document.getElementById('ovEndAgain').onclick=()=>{document.getElementById('ovEnd').classList.remove('on');startGame(true);};
+document.getElementById('ovEndMake').onclick=()=>{document.getElementById('ovEnd').classList.remove('on');
+ story=demoStory();story.a='';story.b='';story.letter='';
+ story.memories=[{title:'',date:'',text:'',img:''}];fillForm();show('scr-create');};
+function confettiHearts(){for(let i=0;i<26;i++){const s=document.createElement('div');
+ s.textContent=['💗','💖','✨','🏮'][i%4];s.style.cssText='position:fixed;z-index:90;font-size:'+(20+Math.random()*22)+'px;left:'+(Math.random()*96)+'vw;top:-40px;transition:all '+(2.2+Math.random()*1.6)+'s ease-in;pointer-events:none';
+ document.body.appendChild(s);requestAnimationFrame(()=>{s.style.top='105vh';s.style.transform='rotate('+(Math.random()*360-180)+'deg)';});
+ setTimeout(()=>s.remove(),4200);}}
+addEventListener('keydown',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=true;
+ if((e.key==='e'||e.key==='E'||e.key===' ')&&document.getElementById('scr-game').classList.contains('on'))interact();});
+addEventListener('keyup',e=>{keys[e.key.length===1?e.key.toLowerCase():e.key]=false;});
+document.getElementById('btnAct').onclick=interact;
+/* joystick */
+(function(){const joy=document.getElementById('joy'),knob=document.getElementById('joyKnob');let id=null;
+ const move=e=>{const r=joy.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  let dx=(e.clientX-cx)/(r.width/2),dy=(e.clientY-cy)/(r.height/2);
+  const l=Math.hypot(dx,dy);if(l>1){dx/=l;dy/=l;}
+  joyVec={x:dx,y:dy};knob.style.transform='translate(calc(-50% + '+(dx*32)+'px),calc(-50% + '+(dy*32)+'px))';};
+ joy.addEventListener('pointerdown',e=>{id=e.pointerId;joy.setPointerCapture(id);move(e);});
+ joy.addEventListener('pointermove',e=>{if(e.pointerId===id)move(e);});
+ const end=()=>{id=null;joyVec={x:0,y:0};knob.style.transform='translate(-50%,-50%)';};
+ joy.addEventListener('pointerup',end);joy.addEventListener('pointercancel',end);})();
+/* music: gentle synthesized arpeggio */
+let audio=null,musicOn=false,musicTimer=null;
+document.getElementById('btnMusic').onclick=function(){
+ if(!audio)audio=new (window.AudioContext||window.webkitAudioContext)();
+ musicOn=!musicOn;this.textContent=musicOn?'🔇':'🎵';
+ if(musicOn){const notes=[523.25,587.33,659.25,783.99,659.25,587.33,440,523.25];let i=0;
+  const play=()=>{if(!musicOn)return;const o=audio.createOscillator(),g=audio.createGain();
+   o.type='sine';o.frequency.value=notes[i++%notes.length];
+   g.gain.setValueAtTime(.12,audio.currentTime);
+   g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+1.1);
+   o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+1.15);};
+  play();musicTimer=setInterval(play,620);}
+ else clearInterval(musicTimer);};
+
+function draw(){
+ if(!G)return;const cv=document.getElementById('game'),ctx=cv.getContext('2d');
+ const W=cv.width,H=cv.height,tt=Date.now()/1000;
+ const camX=Math.max(0,Math.min(MW*TILE-W,G.player.x-W/2));
+ const camY=Math.max(0,Math.min(MH*TILE-H,G.player.y-H/2));
+ ctx.fillStyle='#2ec4b6';ctx.fillRect(0,0,W,H);
+ const x0=Math.floor(camX/TILE),x1=x0+W/TILE+1,y0=Math.floor(camY/TILE),y1=y0+H/TILE+1;
+ for(let ty=y0;ty<=y1;ty++)for(let tx=x0;tx<=x1;tx++){
+  if(tx<0||ty<0||tx>=MW||ty>=MH)continue;
+  const k=G.tiles[ty][tx],sx=tx*TILE-camX,sy=ty*TILE-camY;
+  ctx.fillStyle=k==='water'?'#2ec4b6':k==='sand'?'#f7dcae':k==='path'?'#dfb98c':'#7bc96f';
+  ctx.fillRect(sx,sy,TILE,TILE);
+  if(k==='grass'&&(tx*7+ty*13)%5===0){ctx.fillStyle='#68b85c';ctx.fillRect(sx+6,sy+20,10,5);}
+  if(k==='water'&&(tx+ty+Math.floor(tt))%4===0){ctx.fillStyle='rgba(255,255,255,.45)';ctx.fillRect(sx+5,sy+14,20,3);}
+ }
+ // sunset wash
+ const gr=ctx.createLinearGradient(0,0,0,H);gr.addColorStop(0,'rgba(255,150,120,.10)');gr.addColorStop(1,'rgba(43,24,54,.10)');
+ ctx.fillStyle=gr;ctx.fillRect(0,0,W,H);
+ const P=(x,y)=>[x-camX,y-camY];
+ // deco sorted by y
+ [...G.deco].sort((a,b)=>a.y-b.y).forEach(d=>{const[sx,sy]=P(d.x*TILE,d.y*TILE);
+  if(d.kind==='tree'){ctx.fillStyle='#7a4a2b';ctx.fillRect(sx+12,sy+16,8,16);
+   ctx.fillStyle='#3f9e4d';ctx.fillRect(sx-2,sy-16,36,34);ctx.fillRect(sx+5,sy-28,22,16);
+   ctx.fillStyle='#ff7aa2';ctx.fillRect(sx+4,sy-8,5,5);ctx.fillRect(sx+22,sy+2,5,5);}
+  else if(d.kind==='flower'){ctx.fillStyle=['#ff7aa2','#ffd166','#fff'][Math.floor(d.v*3)];
+   ctx.fillRect(sx+8,sy+14,6,6);ctx.fillRect(sx+20,sy+20,6,6);
+   ctx.fillStyle='#3f9e4d';ctx.fillRect(sx+10,sy+20,2,8);ctx.fillRect(sx+22,sy+26,2,6);}
+  else{ctx.fillStyle='#b8a8c8';ctx.fillRect(sx+6,sy+16,20,14);ctx.fillStyle='#d5c8e8';ctx.fillRect(sx+10,sy+12,12,8);}});
+ // memories: glowing photo spots
+ G.memories.forEach(m=>{const[sx,sy]=P(m.x,m.y);const pu=1+Math.sin(tt*3+m.x)*0.12;
+  ctx.fillStyle=m.found?'rgba(255,255,255,.25)':'rgba(255,230,109,'+(0.35+0.2*Math.sin(tt*3))+')';
+  ctx.beginPath();ctx.arc(sx+16,sy+16,26*pu,0,7);ctx.fill();
+  ctx.fillStyle='#fff6ec';ctx.fillRect(sx+4,sy+2,24,28);
+  ctx.fillStyle=m.found?'#c9b8d8':'#ff7aa2';ctx.fillRect(sx+7,sy+5,18,16);
+  heartPath(ctx,sx+11,sy+8,11,'#fff');
+  if(!m.found){ctx.fillStyle='#ffe66d';ctx.fillRect(sx+14,sy-14+Math.sin(tt*4)*3,4,4);}});
+ // hearts
+ G.hearts.forEach(h=>{if(h.got)return;const[sx,sy]=P(h.x,h.y);
+  heartPath(ctx,sx+4,sy+4+Math.sin(tt*3+h.x)*4,24,'#ff4f86');});
+ // lanterns
+ G.lanterns.forEach(l=>{const[sx,sy]=P(l.x,l.y);
+  ctx.fillStyle='#5a3a22';ctx.fillRect(sx+14,sy+8,4,26);
+  if(l.lit){ctx.fillStyle='rgba(255,200,90,.35)';ctx.beginPath();ctx.arc(sx+16,sy+2,30,0,7);ctx.fill();}
+  ctx.fillStyle=l.lit?'#ffd166':'#8a7a9a';ctx.fillRect(sx+7,sy-8,18,20);
+  ctx.fillStyle='#2b1836';ctx.fillRect(sx+5,sy-12,22,5);});
+ // lighthouse
+ (function(){const[sx,sy]=P(G.lighthouse.x,G.lighthouse.y);
+  ctx.fillStyle='#fff6ec';ctx.fillRect(sx-6,sy,52,150);
+  ctx.fillStyle='#ff4f86';ctx.fillRect(sx-6,sy+18,52,26);ctx.fillRect(sx-6,sy+70,52,26);ctx.fillRect(sx-6,sy+120,52,22);
+  ctx.fillStyle='#2b1836';ctx.fillRect(sx+4,sy-34,32,34);ctx.fillRect(sx-2,sy-44,44,12);
+  ctx.fillStyle=unlocked()?'#ffe66d':'#b8a8c8';ctx.fillRect(sx+12,sy-28,16,20);
+  if(unlocked()){ctx.fillStyle='rgba(255,230,109,'+(0.28+0.15*Math.sin(tt*2))+')';
+   ctx.beginPath();ctx.moveTo(sx+20,sy-18);ctx.lineTo(sx-240,sy-90);ctx.lineTo(sx-240,sy+50);ctx.closePath();ctx.fill();}
+  ctx.fillStyle='#5a3a22';ctx.fillRect(sx+12,sy+112,18,38);
+  heartPath(ctx,sx+15,sy+118,12,unlocked()?'#ffe66d':'#ff7aa2');})();
+ // partner waiting
+ (function(){const[sx,sy]=P(G.partner.x,G.partner.y);
+  drawChar(ctx,sx,sy-58,3.4,story.charB,-1,Math.round(Math.sin(tt*2.4)*1.2));
+  heartPath(ctx,sx+14,sy-86+Math.sin(tt*2.4)*4,16,'#ff7aa2');})();
+ // player
+ (function(){const[sx,sy]=P(G.player.x,G.player.y);
+  ctx.fillStyle='rgba(43,24,54,.25)';ctx.beginPath();ctx.ellipse(sx+16,sy+36,16,5,0,0,7);ctx.fill();
+  drawChar(ctx,sx-8,sy-34,3.4,story.charA,G.player.dir,
+   G.player.moving?Math.round(Math.abs(Math.sin(G.player.bob))*1.6):0);})();
+ // fireflies
+ for(let i=0;i<16;i++){const fx=(i*197+tt*22)%W,fy=(i*89)%H+Math.sin(tt*2+i)*10;
+  ctx.fillStyle='rgba(255,230,109,.85)';ctx.fillRect(fx,fy,3,3);}
+}
+
+/* ===== init: gift link? ===== */
+(function init(){
+ if(location.hash.startsWith('#g=')){
+  try{story=decodeStory(location.hash.slice(3));fromLink=true;
+   setLang('en');show('scr-game');toast(t('madeFor'));return;}catch(e){}
+ }
+ setLang('en');drawHero();
+ if(location.search.includes('demo=1'))show('scr-game');
+})();
+
+/* ===== self-test (?test=1): simulated clicks + logic ===== */
+if(location.search.includes('test=1')){
+ const R=[];const ok=(n,c)=>R.push((c?'PASS ':'FAIL ')+n);
+ try{
+  ok('i18n keys equal',Object.keys(I18N.en).length===Object.keys(I18N.pt).length&&Object.keys(I18N.en).length===Object.keys(I18N.es).length);
+  const d=demoStory();ok('encode/decode roundtrip',JSON.stringify(decodeStory(encodeStory(d)))===JSON.stringify(d));
+  ok('unicode roundtrip',decodeStory(encodeStory({a:'Coração 💗',b:'José'})).a==='Coração 💗');
+  ok('daysBetween',daysBetween('2025-08-21',new Date('2025-09-20T12:00:00'))===30);
+  document.querySelector('[data-lang=pt]').click();
+  ok('PT flag switches',document.getElementById('btnCreate').textContent.includes('Criar'));
+  document.querySelector('[data-lang=es]').click();
+  ok('ES flag switches',document.getElementById('btnCreate').textContent.includes('Crear'));
+  document.querySelector('[data-lang=en]').click();
+  document.getElementById('btnDemo').click();
+  ok('demo opens game',document.getElementById('scr-game').classList.contains('on')&&!!G);
+  ok('world has memories/hearts/lanterns',G.memories.length===4&&G.hearts.length===5&&G.lanterns.length===3);
+  ok('water is solid',solidAt(16,16)===true);
+  const px0=G.player.x;keys.d=true;step();keys.d=false;
+  ok('player moves right',G.player.x>px0);
+  G.player.x=G.memories[0].x;G.player.y=G.memories[0].y;step();
+  ok('near memory prompt',G.near&&G.near.kind==='mem');
+  interact();ok('memory overlay opens',document.getElementById('ovMem').classList.contains('on'));
+  document.getElementById('ovMemClose').click();
+  G.player.x=G.hearts[0].x;G.player.y=G.hearts[0].y;step();
+  ok('heart collected',G.hearts[0].got===true);
+  G.memories.forEach(m=>m.found=true);G.hearts.forEach(h=>h.got=true);G.lanterns.forEach(l=>l.lit=true);
+  checkUnlock();ok('lighthouse unlocks',unlocked()===true);
+  G.player.x=G.lighthouse.x;G.player.y=G.lighthouse.y+90;step();interact();
+  ok('letter overlay opens',document.getElementById('ovLetter').classList.contains('on'));
+  document.getElementById('ovLetterClose').click();
+  ok('ending shows days',document.getElementById('ovEnd').classList.contains('on')&&+document.getElementById('ovEndDays').textContent>0);
+  document.getElementById('ovEnd').classList.remove('on');
+  show('scr-create');fillForm();
+  document.getElementById('btnShare').click();
+  ok('share link generated',document.getElementById('shareLink').textContent.includes('#g='));
+  const code=document.getElementById('shareLink').textContent.split('#g=')[1];
+  ok('share link decodes to story',decodeStory(code).b===story.b);
+ }catch(e){R.push('FAIL exception '+e.message);}
+ const el=document.getElementById('test-results');
+ el.style.display='block';el.textContent=R.join('\n')+'\nTOTAL '+R.filter(r=>r.startsWith('PASS')).length+'/'+R.length;
+ document.title='TEST '+R.filter(r=>r.startsWith('PASS')).length+'/'+R.length;
+}
+</script>
+</body>
+</html>
