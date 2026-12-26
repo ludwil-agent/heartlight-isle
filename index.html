@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Heartlight Isle — turn your love story into a 64-bit island game</title>
-<meta name="description" content="Create a romantic 64-bit island game from your love story: photos, memories, a lighthouse and a letter. Send it by link or QR code. Free, in your browser.">
+<title>Heartlight Isle — turn your love story into a pixel-art island game</title>
+<meta name="description" content="Create a romantic pixel-art island game from your love story: photos, memories, a lighthouse and a letter. Send it by link or QR code. Free, in your browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 <script src="qrcode.min.js"></script>
@@ -254,9 +254,9 @@ footer{text-align:center;color:#fff;font-weight:800;padding:24px;text-shadow:0 1
 'use strict';
 /* ===== i18n ===== */
 const I18N={
-en:{hero1:'Your love story,',hero2:'as a 64-bit island game',heroSub:'Send your photos, tell your story, and the one you love explores a sunset island in 64-bit 3D, finds your memories under a growing constellation, and reads your letter at the top of the lighthouse.',create:'💌 Create our island',demo:'▶ Play the demo',freeNote:'Free · in your browser · send by link or QR code · no account',c1t:'Your photos become memories',c1p:'Each photo and milestone hides somewhere on the island — and lights a star in your constellation.',c2t:'64-bit characters, realistic aspect',c2p:'Upload a photo and the transformation engine reads its colors to dress a 64-bit character with a realistic aspect — human proportions, painted textures, wavy hair, detailed outfit.',c3t:'A letter at the lighthouse',c3p:"Collect hearts, solve the lanterns' order, unlock the lighthouse and deliver your letter.",c4t:'One link is the gift',c4p:'The whole story travels inside the link — or print the QR code on a card.',crTitle:'1 · The couple',yourName:'Your name',partnerName:'Their name',startDate:'The day your story began',chTitle:'2 · The characters',chHint:'Upload a photo and the transformation engine reads its skin, hair and outfit colors, dressing a 64-bit character right beside your photo. Confirm female or male, then fine-tune anything you like.',memTitle:'3 · Memories on the island',memHint:"Each memory hides at a glowing spot: a photo, a date and the story of that day — and each one lights a star in the couple's constellation. Three to six memories make a lovely island.",addMem:'+ Add a memory',letTitle:'4 · The lighthouse letter',letHint:'The final treasure. Write what you would say at the top of the lighthouse, under the stars.',endingQ:'How does the island end?',endLetter:'💌 With the letter',endProposal:'💍 With a proposal',endRenewal:'💞 With vows renewed',preview:'▶ Preview the game',makeLink:'💌 Make my gift link',back:'← Back',restart:'↺ Restart island',controls:'Move with WASD / arrow keys or the joystick · press E or 💗 to interact',shareTitle:'Your gift is ready 💌',shareHint:'Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…',copy:'📋 Copy link',playMine:'▶ Play it myself',editMore:'✏️ Keep editing',keep:'Keep exploring 💗',again:'↺ Play again',makeMine:'💌 Make one for someone',foot:'a tiny gift, made with love',skin:'Skin tone',hair:'Hair',hairColor:'Hair color',outfit:'Outfit',photoRef:'📷 Photo reference',memT:'Memory title',memD:'Date',memTxt:'What happened that day?',memPhoto:'📷 Photo of this memory',remove:'Remove',questMem:'Find the glowing memories 📸',questHeart:'Collect the hearts 💗',questLant:'Light the lanterns in the fireflies’ order 🏮✨',questLight:'Go to the lighthouse 💡',promptMem:'💗 Open this memory',promptLant:'🏮 Light this lantern',promptLight:'💡 Enter the lighthouse',promptClue:'🪨 Read the clue stone',promptLook:'🔭 Look through the telescope',locked:'The lighthouse is waiting… finish the island first 💗',copied:'Link copied! 💌',longWarn:'This link is long because of the photos. It still works, but if a chat app cuts it, remove a photo or two and generate again.',days:'days of us',since:'together since',letterFor:'A letter for you,',needNames:'Give the couple their names first 💗',needMem:'Add at least one memory 📸',needLetter:'Write the lighthouse letter 💌',madeFor:'💌 Someone made this island for you',heartGot:'💗 Heart collected!',lantLit:'🏮 Lantern lit!',lantWrong:'✨ The fireflies gather elsewhere… follow their order',clueText:'🪨 Carved in the stone: 🌙 → ⭐ → 💗 — light the lanterns in this order.',allDone:'✨ The lighthouse door glows open…',starLit:'✨ A star lit up in your constellation',lookTitle:'The lookout',lookNext:'Next memory →',lookEmpty:'Through the telescope you see the whole island… find a memory and it will shine from here. 🔭',lookOf:'Memory',of:'of',endProposalTxt:'💍 And then, under the lighthouse light and your constellation, came the question that changes everything…',endRenewalTxt:'💞 And there, under your constellation, the promise was made all over again — deeper than the first time.',gender:'Character',female:'♀ Female',male:'♂ Male',eyeColor:'Eye color',transform:'✨ Transform from photo',transforming:'✨ Reading your photo…',transformed:'✨ Transformed! Colors read from your photo — fine-tune anything.',aiTitle:'✨ Transformation engine — the transformation prompt',aiHint:"Today the engine runs free in your browser: it reads the photo's skin, hair and outfit colors and dresses the 64-bit character beside your photo. With the owner's own image-AI key, this exact prompt will run for real in a future version — the field below stays off and nothing is sent anywhere.",aiKey:"Owner's image-AI key (optional, off)",aiPrompt:'The transformation prompt',fallback:'This device could not run the 3D island, so here is the gentle 2D version 💗'},
-pt:{hero1:'A história de vocês,',hero2:'num jogo de ilha 64 bits',heroSub:'Mande as fotos, conte a história, e quem você ama explora uma ilha ao pôr do sol em 3D, encontra as lembranças sob uma constelação que cresce e lê sua carta no alto do farol.',create:'💌 Criar nossa ilha',demo:'▶ Jogar a demonstração',freeNote:'Grátis · no navegador · envie por link ou QR Code · sem conta',c1t:'Suas fotos viram lembranças',c1p:'Cada foto e cada marco se esconde num cantinho da ilha — e acende uma estrela na constelação de vocês.',c2t:'Personagens 64 bits, aspecto realista',c2p:'Suba uma foto e o motor de transformação lê as cores dela para vestir um personagem 64 bits — olhos grandes e expressivos, cabelo ondulado, roupa detalhada.',c3t:'Uma carta no farol',c3p:'Colete corações, descubra a ordem das lanternas, abra o farol e entregue sua carta.',c4t:'Um link é o presente',c4p:'A história inteira viaja dentro do link — ou imprima o QR Code num cartão.',crTitle:'1 · O casal',yourName:'Seu nome',partnerName:'Nome dela/dele',startDate:'O dia em que a história começou',chTitle:'2 · Os personagens',chHint:'Suba uma foto e o motor de transformação lê as cores de pele, cabelo e roupa dela, vestindo um personagem 64 bits bem ao lado da sua foto. Confirme feminino ou masculino e ajuste o que quiser.',memTitle:'3 · Lembranças na ilha',memHint:'Cada lembrança se esconde num ponto brilhante: foto, data e a história daquele dia — e cada uma acende uma estrela na constelação do casal. De três a seis lembranças fazem uma ilha linda.',addMem:'+ Adicionar lembrança',letTitle:'4 · A carta do farol',letHint:'O tesouro final. Escreva o que você diria no alto do farol, sob as estrelas.',endingQ:'Como a ilha termina?',endLetter:'💌 Com a carta',endProposal:'💍 Com um pedido',endRenewal:'💞 Com renovação de votos',preview:'▶ Testar o jogo',makeLink:'💌 Gerar meu link presente',back:'← Voltar',restart:'↺ Reiniciar a ilha',controls:'Ande com WASD / setas ou o joystick · aperte E ou 💗 para interagir',shareTitle:'Seu presente está pronto 💌',shareHint:'Mande este link para quem você ama — a ilha inteira viaja dentro dele. Ou imprima o QR Code num cartão, numa tábua, numa caneca…',copy:'📋 Copiar link',playMine:'▶ Jogar eu mesmo',editMore:'✏️ Continuar editando',keep:'Continuar explorando 💗',again:'↺ Jogar de novo',makeMine:'💌 Fazer um para alguém',foot:'um presentinho, feito com amor',skin:'Tom de pele',hair:'Cabelo',hairColor:'Cor do cabelo',outfit:'Roupa',photoRef:'📷 Foto de referência',memT:'Título da lembrança',memD:'Data',memTxt:'O que aconteceu naquele dia?',memPhoto:'📷 Foto desta lembrança',remove:'Remover',questMem:'Encontre as lembranças brilhantes 📸',questHeart:'Colete os corações 💗',questLant:'Acenda as lanternas na ordem dos vaga-lumes 🏮✨',questLight:'Vá até o farol 💡',promptMem:'💗 Abrir esta lembrança',promptLant:'🏮 Acender esta lanterna',promptLight:'💡 Entrar no farol',promptClue:'🪨 Ler a pedra da pista',promptLook:'🔭 Olhar pelo telescópio',locked:'O farol está esperando… termine a ilha primeiro 💗',copied:'Link copiado! 💌',longWarn:'Este link ficou longo por causa das fotos. Funciona, mas se o aplicativo cortar, tire uma foto ou duas e gere de novo.',days:'dias de nós',since:'juntos desde',letterFor:'Uma carta para você,',needNames:'Dê os nomes do casal primeiro 💗',needMem:'Adicione pelo menos uma lembrança 📸',needLetter:'Escreva a carta do farol 💌',madeFor:'💌 Alguém fez esta ilha para você',heartGot:'💗 Coração coletado!',lantLit:'🏮 Lanterna acesa!',lantWrong:'✨ Os vaga-lumes se juntam em outro lugar… siga a ordem deles',clueText:'🪨 Esculpido na pedra: 🌙 → ⭐ → 💗 — acenda as lanternas nesta ordem.',allDone:'✨ A porta do farol se abre brilhando…',starLit:'✨ Uma estrela acendeu na constelação de vocês',lookTitle:'O mirante',lookNext:'Próxima lembrança →',lookEmpty:'Pelo telescópio você vê a ilha inteira… encontre uma lembrança e ela vai brilhar daqui. 🔭',lookOf:'Lembrança',of:'de',endProposalTxt:'💍 E então, sob a luz do farol e a constelação de vocês, veio a pergunta que muda tudo…',endRenewalTxt:'💞 E ali, sob a constelação de vocês, a promessa foi feita de novo — mais profunda que a primeira vez.',gender:'Personagem',female:'♀ Feminino',male:'♂ Masculino',eyeColor:'Cor dos olhos',transform:'✨ Transformar da foto',transforming:'✨ Lendo sua foto…',transformed:'✨ Transformado! Cores lidas da sua foto — ajuste o que quiser.',aiTitle:'✨ Motor de transformação — o prompt de transformação',aiHint:'Hoje o motor roda grátis no seu navegador: lê as cores de pele, cabelo e roupa da foto e veste o personagem 64 bits ao lado da sua foto. Com a chave de IA de imagem do dono, este prompt exato vai rodar de verdade numa versão futura — o campo abaixo fica desligado e nada é enviado para lugar nenhum.',aiKey:'Chave de IA de imagem do dono (opcional, desligada)',aiPrompt:'O prompt de transformação',fallback:'Este aparelho não conseguiu rodar a ilha em 3D, então aqui está a versão 2D 💗'},
-es:{hero1:'Su historia de amor,',hero2:'en un juego de isla de 64 bits',heroSub:'Envía tus fotos, cuenta tu historia, y la persona que amas explora una isla al atardecer en 3D, encuentra tus recuerdos bajo una constelación que crece y lee tu carta en lo alto del faro.',create:'💌 Crear nuestra isla',demo:'▶ Jugar la demo',freeNote:'Gratis · en tu navegador · envía por enlace o código QR · sin cuenta',c1t:'Tus fotos se vuelven recuerdos',c1p:'Cada foto y cada momento se esconde en un rincón de la isla — y enciende una estrella en su constelación.',c2t:'Personajes de 64 bits, aspecto realista',c2p:'Sube una foto y el motor de transformación lee sus colores para vestir un personaje de 64 bits — ojos grandes y expresivos, pelo ondulado, ropa detallada.',c3t:'Una carta en el faro',c3p:'Colecciona corazones, descubre el orden de las linternas, abre el faro y entrega tu carta.',c4t:'Un enlace es el regalo',c4p:'Toda la historia viaja dentro del enlace — o imprime el QR en una tarjeta.',crTitle:'1 · La pareja',yourName:'Tu nombre',partnerName:'Su nombre',startDate:'El día en que empezó su historia',chTitle:'2 · Los personajes',chHint:'Sube una foto y el motor de transformación lee los colores de piel, pelo y ropa, vistiendo un personaje de 64 bits justo al lado de tu foto. Confirma femenino o masculino y ajusta lo que quieras.',memTitle:'3 · Recuerdos en la isla',memHint:'Cada recuerdo se esconde en un punto brillante: foto, fecha y la historia de ese día — y cada uno enciende una estrella en la constelación de la pareja. De tres a seis recuerdos hacen una isla hermosa.',addMem:'+ Añadir un recuerdo',letTitle:'4 · La carta del faro',letHint:'El tesoro final. Escribe lo que dirías en lo alto del faro, bajo las estrellas.',endingQ:'¿Cómo termina la isla?',endLetter:'💌 Con la carta',endProposal:'💍 Con una propuesta',endRenewal:'💞 Con votos renovados',preview:'▶ Probar el juego',makeLink:'💌 Crear mi enlace regalo',back:'← Volver',restart:'↺ Reiniciar la isla',controls:'Muévete con WASD / flechas o el joystick · pulsa E o 💗 para interactuar',shareTitle:'Tu regalo está listo 💌',shareHint:'Envía este enlace a quien amas — toda la isla viaja dentro. O imprime el QR en una tarjeta, una tabla, una taza…',copy:'📋 Copiar enlace',playMine:'▶ Jugarlo yo',editMore:'✏️ Seguir editando',keep:'Seguir explorando 💗',again:'↺ Jugar otra vez',makeMine:'💌 Hacer uno para alguien',foot:'un regalito, hecho con amor',skin:'Tono de piel',hair:'Pelo',hairColor:'Color del pelo',outfit:'Ropa',photoRef:'📷 Foto de referencia',memT:'Título del recuerdo',memD:'Fecha',memTxt:'¿Qué pasó ese día?',memPhoto:'📷 Foto de este recuerdo',remove:'Quitar',questMem:'Encuentra los recuerdos brillantes 📸',questHeart:'Colecciona los corazones 💗',questLant:'Enciende las linternas en el orden de las luciérnagas 🏮✨',questLight:'Ve al faro 💡',promptMem:'💗 Abrir este recuerdo',promptLant:'🏮 Encender esta linterna',promptLight:'💡 Entrar al faro',promptClue:'🪨 Leer la piedra de la pista',promptLook:'🔭 Mirar por el telescopio',locked:'El faro está esperando… termina la isla primero 💗',copied:'¡Enlace copiado! 💌',longWarn:'Este enlace es largo por las fotos. Funciona, pero si la app lo corta, quita una foto o dos y genera de nuevo.',days:'días de nosotros',since:'juntos desde',letterFor:'Una carta para ti,',needNames:'Primero pon los nombres de la pareja 💗',needMem:'Añade al menos un recuerdo 📸',needLetter:'Escribe la carta del faro 💌',madeFor:'💌 Alguien hizo esta isla para ti',heartGot:'💗 ¡Corazón coleccionado!',lantLit:'🏮 ¡Linterna encendida!',lantWrong:'✨ Las luciérnagas se juntan en otro lugar… sigue su orden',clueText:'🪨 Tallado en la piedra: 🌙 → ⭐ → 💗 — enciende las linternas en este orden.',allDone:'✨ La puerta del faro se abre brillando…',starLit:'✨ Una estrella se encendió en su constelación',lookTitle:'El mirador',lookNext:'Siguiente recuerdo →',lookEmpty:'Por el telescopio ves toda la isla… encuentra un recuerdo y brillará desde aquí. 🔭',lookOf:'Recuerdo',of:'de',endProposalTxt:'💍 Y entonces, bajo la luz del faro y su constelación, llegó la pregunta que lo cambia todo…',endRenewalTxt:'💞 Y allí, bajo su constelación, la promesa se hizo de nuevo — más profunda que la primera vez.',gender:'Personaje',female:'♀ Femenino',male:'♂ Masculino',eyeColor:'Color de ojos',transform:'✨ Transformar desde la foto',transforming:'✨ Leyendo tu foto…',transformed:'✨ ¡Transformado! Colores leídos de tu foto — ajusta lo que quieras.',aiTitle:'✨ Motor de transformación — el prompt de transformación',aiHint:'Hoy el motor corre gratis en tu navegador: lee los colores de piel, pelo y ropa de la foto y viste el personaje de 64 bits junto a tu foto. Con la clave de IA de imagen del dueño, este prompt exacto correrá de verdad en una versión futura — el campo de abajo queda apagado y nada se envía a ningún lugar.',aiKey:'Clave de IA de imagen del dueño (opcional, apagada)',aiPrompt:'El prompt de transformación',fallback:'Este dispositivo no pudo correr la isla en 3D, así que aquí está la versión 2D 💗'}};
+en:{hero1:'Your love story,',hero2:'as a pixel-art island game',heroSub:'Send your photos, tell your story, and the one you love explores a sunset island in pixel art, finds your memories under a growing constellation, and reads your letter at the top of the lighthouse.',create:'💌 Create our island',demo:'▶ Play the demo',freeNote:'Free · in your browser · send by link or QR code · no account',c1t:'Your photos become memories',c1p:'Each photo and milestone hides somewhere on the island — and lights a star in your constellation.',c2t:'Detailed pixel-art characters',c2p:'Upload a photo and the transformation engine reads its colors to dress a detailed pixel-art character — rich shading, wavy hair, detailed outfit, walking in every direction.',c3t:'A letter at the lighthouse',c3p:"Collect hearts, solve the lanterns' order, unlock the lighthouse and deliver your letter.",c4t:'One link is the gift',c4p:'The whole story travels inside the link — or print the QR code on a card.',crTitle:'1 · The couple',yourName:'Your name',partnerName:'Their name',startDate:'The day your story began',chTitle:'2 · The characters',chHint:'Upload a photo and the transformation engine reads its skin, hair and outfit colors, dressing a detailed pixel-art character right beside your portrait. Confirm female or male, then fine-tune anything you like.',memTitle:'3 · Memories on the island',memHint:"Each memory hides at a glowing spot: a photo, a date and the story of that day — and each one lights a star in the couple's constellation. Three to six memories make a lovely island.",addMem:'+ Add a memory',letTitle:'4 · The lighthouse letter',letHint:'The final treasure. Write what you would say at the top of the lighthouse, under the stars.',endingQ:'How does the island end?',endLetter:'💌 With the letter',endProposal:'💍 With a proposal',endRenewal:'💞 With vows renewed',preview:'▶ Preview the game',makeLink:'💌 Make my gift link',back:'← Back',restart:'↺ Restart island',controls:'Move with WASD / arrow keys or the joystick · press E or 💗 to interact',shareTitle:'Your gift is ready 💌',shareHint:'Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…',copy:'📋 Copy link',playMine:'▶ Play it myself',editMore:'✏️ Keep editing',keep:'Keep exploring 💗',again:'↺ Play again',makeMine:'💌 Make one for someone',foot:'a tiny gift, made with love',skin:'Skin tone',hair:'Hair',hairColor:'Hair color',outfit:'Outfit',photoRef:'📷 Photo reference',memT:'Memory title',memD:'Date',memTxt:'What happened that day?',memPhoto:'📷 Photo of this memory',remove:'Remove',questMem:'Find the glowing memories 📸',questHeart:'Collect the hearts 💗',questLant:'Light the lanterns in the fireflies’ order 🏮✨',questLight:'Go to the lighthouse 💡',promptMem:'💗 Open this memory',promptLant:'🏮 Light this lantern',promptLight:'💡 Enter the lighthouse',promptClue:'🪨 Read the clue stone',promptLook:'🔭 Look through the telescope',locked:'The lighthouse is waiting… finish the island first 💗',copied:'Link copied! 💌',longWarn:'This link is long because of the photos. It still works, but if a chat app cuts it, remove a photo or two and generate again.',days:'days of us',since:'together since',letterFor:'A letter for you,',needNames:'Give the couple their names first 💗',needMem:'Add at least one memory 📸',needLetter:'Write the lighthouse letter 💌',madeFor:'💌 Someone made this island for you',heartGot:'💗 Heart collected!',lantLit:'🏮 Lantern lit!',lantWrong:'✨ The fireflies gather elsewhere… follow their order',clueText:'🪨 Carved in the stone: 🌙 → ⭐ → 💗 — light the lanterns in this order.',allDone:'✨ The lighthouse door glows open…',starLit:'✨ A star lit up in your constellation',lookTitle:'The lookout',lookNext:'Next memory →',lookEmpty:'Through the telescope you see the whole island… find a memory and it will shine from here. 🔭',lookOf:'Memory',of:'of',endProposalTxt:'💍 And then, under the lighthouse light and your constellation, came the question that changes everything…',endRenewalTxt:'💞 And there, under your constellation, the promise was made all over again — deeper than the first time.',gender:'Character',female:'♀ Female',male:'♂ Male',eyeColor:'Eye color',transform:'✨ Transform from photo',transforming:'✨ Reading your photo…',transformed:'✨ Transformed! Colors read from your photo — fine-tune anything.',aiTitle:'✨ Transformation engine — the transformation prompt',aiHint:"Today the engine runs free in your browser: it reads the photo's skin, hair and outfit colors and dresses the pixel-art character beside your portrait. With the owner's own image-AI key, this exact prompt will run for real in a future version — the field below stays off and nothing is sent anywhere.",aiKey:"Owner's image-AI key (optional, off)",aiPrompt:'The transformation prompt',fallback:'This device could not run the 3D island, so here is the gentle 2D version 💗'},
+pt:{hero1:'A história de vocês,',hero2:'num jogo de ilha em pixel art',heroSub:'Mande as fotos, conte a história, e quem você ama explora uma ilha ao pôr do sol em 3D, encontra as lembranças sob uma constelação que cresce e lê sua carta no alto do farol.',create:'💌 Criar nossa ilha',demo:'▶ Jogar a demonstração',freeNote:'Grátis · no navegador · envie por link ou QR Code · sem conta',c1t:'Suas fotos viram lembranças',c1p:'Cada foto e cada marco se esconde num cantinho da ilha — e acende uma estrela na constelação de vocês.',c2t:'Personagens em pixel art detalhada',c2p:'Suba uma foto e o motor de transformação lê as cores dela para vestir um personagem em pixel art detalhada — sombreamento rico, cabelo ondulado, roupa detalhada, andando em todas as direções.',c3t:'Uma carta no farol',c3p:'Colete corações, descubra a ordem das lanternas, abra o farol e entregue sua carta.',c4t:'Um link é o presente',c4p:'A história inteira viaja dentro do link — ou imprima o QR Code num cartão.',crTitle:'1 · O casal',yourName:'Seu nome',partnerName:'Nome dela/dele',startDate:'O dia em que a história começou',chTitle:'2 · Os personagens',chHint:'Suba uma foto e o motor de transformação lê as cores de pele, cabelo e roupa dela, vestindo um personagem em pixel art detalhada bem ao lado do seu retrato. Confirme feminino ou masculino e ajuste o que quiser.',memTitle:'3 · Lembranças na ilha',memHint:'Cada lembrança se esconde num ponto brilhante: foto, data e a história daquele dia — e cada uma acende uma estrela na constelação do casal. De três a seis lembranças fazem uma ilha linda.',addMem:'+ Adicionar lembrança',letTitle:'4 · A carta do farol',letHint:'O tesouro final. Escreva o que você diria no alto do farol, sob as estrelas.',endingQ:'Como a ilha termina?',endLetter:'💌 Com a carta',endProposal:'💍 Com um pedido',endRenewal:'💞 Com renovação de votos',preview:'▶ Testar o jogo',makeLink:'💌 Gerar meu link presente',back:'← Voltar',restart:'↺ Reiniciar a ilha',controls:'Ande com WASD / setas ou o joystick · aperte E ou 💗 para interagir',shareTitle:'Seu presente está pronto 💌',shareHint:'Mande este link para quem você ama — a ilha inteira viaja dentro dele. Ou imprima o QR Code num cartão, numa tábua, numa caneca…',copy:'📋 Copiar link',playMine:'▶ Jogar eu mesmo',editMore:'✏️ Continuar editando',keep:'Continuar explorando 💗',again:'↺ Jogar de novo',makeMine:'💌 Fazer um para alguém',foot:'um presentinho, feito com amor',skin:'Tom de pele',hair:'Cabelo',hairColor:'Cor do cabelo',outfit:'Roupa',photoRef:'📷 Foto de referência',memT:'Título da lembrança',memD:'Data',memTxt:'O que aconteceu naquele dia?',memPhoto:'📷 Foto desta lembrança',remove:'Remover',questMem:'Encontre as lembranças brilhantes 📸',questHeart:'Colete os corações 💗',questLant:'Acenda as lanternas na ordem dos vaga-lumes 🏮✨',questLight:'Vá até o farol 💡',promptMem:'💗 Abrir esta lembrança',promptLant:'🏮 Acender esta lanterna',promptLight:'💡 Entrar no farol',promptClue:'🪨 Ler a pedra da pista',promptLook:'🔭 Olhar pelo telescópio',locked:'O farol está esperando… termine a ilha primeiro 💗',copied:'Link copiado! 💌',longWarn:'Este link ficou longo por causa das fotos. Funciona, mas se o aplicativo cortar, tire uma foto ou duas e gere de novo.',days:'dias de nós',since:'juntos desde',letterFor:'Uma carta para você,',needNames:'Dê os nomes do casal primeiro 💗',needMem:'Adicione pelo menos uma lembrança 📸',needLetter:'Escreva a carta do farol 💌',madeFor:'💌 Alguém fez esta ilha para você',heartGot:'💗 Coração coletado!',lantLit:'🏮 Lanterna acesa!',lantWrong:'✨ Os vaga-lumes se juntam em outro lugar… siga a ordem deles',clueText:'🪨 Esculpido na pedra: 🌙 → ⭐ → 💗 — acenda as lanternas nesta ordem.',allDone:'✨ A porta do farol se abre brilhando…',starLit:'✨ Uma estrela acendeu na constelação de vocês',lookTitle:'O mirante',lookNext:'Próxima lembrança →',lookEmpty:'Pelo telescópio você vê a ilha inteira… encontre uma lembrança e ela vai brilhar daqui. 🔭',lookOf:'Lembrança',of:'de',endProposalTxt:'💍 E então, sob a luz do farol e a constelação de vocês, veio a pergunta que muda tudo…',endRenewalTxt:'💞 E ali, sob a constelação de vocês, a promessa foi feita de novo — mais profunda que a primeira vez.',gender:'Personagem',female:'♀ Feminino',male:'♂ Masculino',eyeColor:'Cor dos olhos',transform:'✨ Transformar da foto',transforming:'✨ Lendo sua foto…',transformed:'✨ Transformado! Cores lidas da sua foto — ajuste o que quiser.',aiTitle:'✨ Motor de transformação — o prompt de transformação',aiHint:'Hoje o motor roda grátis no seu navegador: lê as cores de pele, cabelo e roupa da foto e veste o personagem em pixel art ao lado do seu retrato. Com a chave de IA de imagem do dono, este prompt exato vai rodar de verdade numa versão futura — o campo abaixo fica desligado e nada é enviado para lugar nenhum.',aiKey:'Chave de IA de imagem do dono (opcional, desligada)',aiPrompt:'O prompt de transformação',fallback:'Este aparelho não conseguiu rodar a ilha em 3D, então aqui está a versão 2D 💗'},
+es:{hero1:'Su historia de amor,',hero2:'en un juego de isla en pixel art',heroSub:'Envía tus fotos, cuenta tu historia, y la persona que amas explora una isla al atardecer en 3D, encuentra tus recuerdos bajo una constelación que crece y lee tu carta en lo alto del faro.',create:'💌 Crear nuestra isla',demo:'▶ Jugar la demo',freeNote:'Gratis · en tu navegador · envía por enlace o código QR · sin cuenta',c1t:'Tus fotos se vuelven recuerdos',c1p:'Cada foto y cada momento se esconde en un rincón de la isla — y enciende una estrella en su constelación.',c2t:'Personajes en pixel art detallado',c2p:'Sube una foto y el motor de transformación lee sus colores para vestir un personaje en pixel art detallado — sombreado rico, pelo ondulado, ropa detallada, caminando en todas direcciones.',c3t:'Una carta en el faro',c3p:'Colecciona corazones, descubre el orden de las linternas, abre el faro y entrega tu carta.',c4t:'Un enlace es el regalo',c4p:'Toda la historia viaja dentro del enlace — o imprime el QR en una tarjeta.',crTitle:'1 · La pareja',yourName:'Tu nombre',partnerName:'Su nombre',startDate:'El día en que empezó su historia',chTitle:'2 · Los personajes',chHint:'Sube una foto y el motor de transformación lee los colores de piel, pelo y ropa, vistiendo un personaje en pixel art detallado junto a tu retrato. Confirma femenino o masculino y ajusta lo que quieras.',memTitle:'3 · Recuerdos en la isla',memHint:'Cada recuerdo se esconde en un punto brillante: foto, fecha y la historia de ese día — y cada uno enciende una estrella en la constelación de la pareja. De tres a seis recuerdos hacen una isla hermosa.',addMem:'+ Añadir un recuerdo',letTitle:'4 · La carta del faro',letHint:'El tesoro final. Escribe lo que dirías en lo alto del faro, bajo las estrellas.',endingQ:'¿Cómo termina la isla?',endLetter:'💌 Con la carta',endProposal:'💍 Con una propuesta',endRenewal:'💞 Con votos renovados',preview:'▶ Probar el juego',makeLink:'💌 Crear mi enlace regalo',back:'← Volver',restart:'↺ Reiniciar la isla',controls:'Muévete con WASD / flechas o el joystick · pulsa E o 💗 para interactuar',shareTitle:'Tu regalo está listo 💌',shareHint:'Envía este enlace a quien amas — toda la isla viaja dentro. O imprime el QR en una tarjeta, una tabla, una taza…',copy:'📋 Copiar enlace',playMine:'▶ Jugarlo yo',editMore:'✏️ Seguir editando',keep:'Seguir explorando 💗',again:'↺ Jugar otra vez',makeMine:'💌 Hacer uno para alguien',foot:'un regalito, hecho con amor',skin:'Tono de piel',hair:'Pelo',hairColor:'Color del pelo',outfit:'Ropa',photoRef:'📷 Foto de referencia',memT:'Título del recuerdo',memD:'Fecha',memTxt:'¿Qué pasó ese día?',memPhoto:'📷 Foto de este recuerdo',remove:'Quitar',questMem:'Encuentra los recuerdos brillantes 📸',questHeart:'Colecciona los corazones 💗',questLant:'Enciende las linternas en el orden de las luciérnagas 🏮✨',questLight:'Ve al faro 💡',promptMem:'💗 Abrir este recuerdo',promptLant:'🏮 Encender esta linterna',promptLight:'💡 Entrar al faro',promptClue:'🪨 Leer la piedra de la pista',promptLook:'🔭 Mirar por el telescopio',locked:'El faro está esperando… termina la isla primero 💗',copied:'¡Enlace copiado! 💌',longWarn:'Este enlace es largo por las fotos. Funciona, pero si la app lo corta, quita una foto o dos y genera de nuevo.',days:'días de nosotros',since:'juntos desde',letterFor:'Una carta para ti,',needNames:'Primero pon los nombres de la pareja 💗',needMem:'Añade al menos un recuerdo 📸',needLetter:'Escribe la carta del faro 💌',madeFor:'💌 Alguien hizo esta isla para ti',heartGot:'💗 ¡Corazón coleccionado!',lantLit:'🏮 ¡Linterna encendida!',lantWrong:'✨ Las luciérnagas se juntan en otro lugar… sigue su orden',clueText:'🪨 Tallado en la piedra: 🌙 → ⭐ → 💗 — enciende las linternas en este orden.',allDone:'✨ La puerta del faro se abre brillando…',starLit:'✨ Una estrella se encendió en su constelación',lookTitle:'El mirador',lookNext:'Siguiente recuerdo →',lookEmpty:'Por el telescopio ves toda la isla… encuentra un recuerdo y brillará desde aquí. 🔭',lookOf:'Recuerdo',of:'de',endProposalTxt:'💍 Y entonces, bajo la luz del faro y su constelación, llegó la pregunta que lo cambia todo…',endRenewalTxt:'💞 Y allí, bajo su constelación, la promesa se hizo de nuevo — más profunda que la primera vez.',gender:'Personaje',female:'♀ Femenino',male:'♂ Masculino',eyeColor:'Color de ojos',transform:'✨ Transformar desde la foto',transforming:'✨ Leyendo tu foto…',transformed:'✨ ¡Transformado! Colores leídos de tu foto — ajusta lo que quieras.',aiTitle:'✨ Motor de transformación — el prompt de transformación',aiHint:'Hoy el motor corre gratis en tu navegador: lee los colores de piel, pelo y ropa de la foto y viste el personaje en pixel art junto a tu retrato. Con la clave de IA de imagen del dueño, este prompt exacto correrá de verdad en una versión futura — el campo de abajo queda apagado y nada se envía a ningún lugar.',aiKey:'Clave de IA de imagen del dueño (opcional, apagada)',aiPrompt:'El prompt de transformación',fallback:'Este dispositivo no pudo correr la isla en 3D, así que aquí está la versión 2D 💗'}};
 let LANG='en';
 const t=k=>(I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;
 function setLang(l){LANG=l;document.documentElement.lang=l==='pt'?'pt-BR':l;
@@ -268,7 +268,7 @@ document.querySelectorAll('.langbtn').forEach(b=>b.onclick=()=>setLang(b.dataset
 /* ===== state ===== */
 const SKINS=['#ffe0c7','#f7c9a0','#e8a97e','#c97e52','#9c5a36','#6e3f24'];
 const HAIRC=['#2b1836','#4a2c18','#8a5a2b','#d9a441','#e8e3d8','#ff7aa2','#7a4fd0','#2ec4b6'];
-const OUTFITS=['#e8437c','#ff8a5c','#e8b45a','#4e9e57','#159a90','#3a6fd8','#7a4fd0','#f3e9d8','#7a2436','#2e3a5c'];
+const OUTFITS=['#e8437c','#ff8a5c','#e8b45a','#4e9e57','#159a90','#3a6fd8','#7a4fd0','#f3e9d8','#7a2436','#2e3a5c','#9aa3ad'];
 const EYES=['#5a3317','#3a2410','#7a4a21','#2e5e4e','#3a6fd8','#6e6e7a'];
 const HAIRS=['short','long','curly','bun','mohawk','bald'];
 /* ===== transformation engine specification (owner's prompt, verbatim) =====
@@ -291,8 +291,8 @@ function outfitOf(c){return c.outfitHex||OUTFITS[c.outfit]||OUTFITS[0];}
 function eyeOf(c){return EYES[c.eye==null?0:c.eye]||EYES[0];}
 function genderOf(c){return c.gender==='m'?'m':'f';}
 function demoStory(){return{a:'Alex',b:'Maya',date:'2023-02-14',ending:'proposal',
- charA:{gender:'m',skin:1,hair:'short',hairColor:1,outfit:8,eye:0},
- charB:{gender:'f',skin:1,hair:'long',hairColor:1,outfit:7,eye:0},
+ charA:{gender:'m',skin:1,hair:'short',hairColor:1,outfit:3,eye:0},
+ charB:{gender:'f',skin:1,hair:'long',hairColor:1,outfit:10,eye:0},
  memories:[
   {title:'The day we met',date:'2023-02-14',text:'You laughed at my worst joke in that little café. I knew right there.',img:''},
   {title:'First trip together',date:'2023-07-08',text:'One backpack, two sunsets, and your hand finding mine on the bus.',img:''},
@@ -318,7 +318,7 @@ let toastTimer=null;
 function toast(msg){const e=document.getElementById('toast');e.textContent=msg;e.classList.add('on');
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('on'),3600);}
 
-/* ===== 64-bit 2D character (creator preview + hero + 2D fallback) ===== */
+/* ===== pixel-art characters (creator portrait + hero + 2D fallback) ===== */
 function heartPath(ctx,x,y,s,col){ctx.fillStyle=col;ctx.beginPath();
  ctx.moveTo(x,y+s*0.35);ctx.bezierCurveTo(x,y,x-s*0.55,y-s*0.1,x-s*0.55,y+s*0.28);
  ctx.bezierCurveTo(x-s*0.55,y+s*0.62,x,y+s*0.85,x,y+s);
@@ -326,183 +326,391 @@ function heartPath(ctx,x,y,s,col){ctx.fillStyle=col;ctx.beginPath();
  ctx.bezierCurveTo(x+s*0.55,y-s*0.1,x,y,x,y+s*0.35);ctx.fill();}
 function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);
  ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
-function drawChar(ctx,x,y,s,c,dir,bob){
- /* 64-bit character with realistic aspect, ~21 units tall: human
-    proportions, faceted polygon shading, expressive eyes, wavy hair,
-    waist/chest/hips. Female: off-shoulder knit dress + gold hoops.
-    Male: sweater over plaid collar/cuffs, necklaces, watch. */
- const skin=skinOf(c),hair=hairOf(c),out=outfitOf(c),eyeC=eyeOf(c),fem=genderOf(c)==='f';
- const u=s;ctx.save();ctx.translate(x,y+bob*u);ctx.lineCap='round';ctx.lineJoin='round';
- const shade2=(hex,f)=>{const n=parseInt(hex.slice(1),16);
-  const r=Math.min(255,((n>>16)&255)*f),g=Math.min(255,((n>>8)&255)*f),b=Math.min(255,(n&255)*f);
-  return 'rgb('+(r|0)+','+(g|0)+','+(b|0)+')';};
- const hairL=shade2(hair,1.45),hairD=shade2(hair,.68),outD=shade2(out,.82),skinD=shade2(skin,.88);
- ctx.fillStyle='rgba(43,24,54,.22)';ctx.beginPath();ctx.ellipse(8*u,20.75*u,5.4*u,1.0*u,0,0,7);ctx.fill();
- const strand=(pts,w,col)=>{ctx.strokeStyle=col;ctx.lineWidth=w*u;ctx.beginPath();
-  ctx.moveTo(pts[0][0]*u,pts[0][1]*u);
-  for(let i=1;i<pts.length-1;i++){const mx=(pts[i][0]+pts[i+1][0])/2,my=(pts[i][1]+pts[i+1][1])/2;
-   ctx.quadraticCurveTo(pts[i][0]*u,pts[i][1]*u,mx*u,my*u);}
-  ctx.lineTo(pts[pts.length-1][0]*u,pts[pts.length-1][1]*u);ctx.stroke();};
- const limb2=(pts,w,col)=>strand(pts,w,col);
- /* long hair behind the body */
- if(c.hair==='long'){ctx.fillStyle=hairD;ctx.beginPath();
-  ctx.moveTo(4.1*u,2.2*u);ctx.bezierCurveTo(2.6*u,6*u,3.1*u,11*u,3.7*u,15.6*u);
-  ctx.bezierCurveTo(5.4*u,16.7*u,10.6*u,16.7*u,12.3*u,15.6*u);
-  ctx.bezierCurveTo(12.9*u,11*u,13.4*u,6*u,11.9*u,2.2*u);
-  ctx.bezierCurveTo(10*u,.7*u,6*u,.7*u,4.1*u,2.2*u);ctx.fill();
-  for(let i=0;i<7;i++){const xx=4.3+i*1.25;
-   strand([[xx,2.6],[xx-.5,7],[xx+.45,11.5],[xx-.25,15.4]],.85,i%2?hair:hairL);}}
- /* legs: thigh, calf, shoe */
- [-1,1].forEach(sg=>{const hx=8+sg*1.05;
-  limb2([[hx,13.6],[hx+sg*.12,16.4],[hx+sg*.05,19.7]],fem?1.55:1.95,fem?skin:'#33415e');
-  if(!fem)limb2([[hx+sg*.05,18.7],[hx+sg*.05,19.5]],2.0,'#4a5a7d');
-  ctx.fillStyle=fem?'#7a3b4f':'#2b2135';ctx.beginPath();
-  ctx.ellipse((hx+sg*.08)*u,20.25*u,1.28*u,.58*u,0,0,7);ctx.fill();
-  ctx.fillStyle='#fff3e2';ctx.beginPath();
-  ctx.ellipse((hx+sg*.08)*u,20.62*u,1.32*u,.30*u,0,0,7);ctx.fill();});
- /* arms behind torso sides: sleeve, forearm, hand */
- [-1,1].forEach(sg=>{const sx=8+sg*(fem?2.75:3.15);
-  limb2([[sx,8.1],[sx+sg*.55,11.2],[sx+sg*.72,13.9]],fem?2.15:2.3,out);
-  if(fem)limb2([[sx+sg*.72,13.9],[sx+sg*.62,15.2]],1.9,outD);
-  else{limb2([[sx+sg*.72,13.9],[sx+sg*.66,14.8]],2.0,'#3d4a63');
-   limb2([[sx+sg*.66,14.7],[sx+sg*.55,16.3]],1.45,skin);}
-  ctx.fillStyle=skin;ctx.beginPath();
-  ctx.ellipse((sx+sg*.55)*u,(fem?15.85:16.75)*u,.72*u,.95*u,sg*.15,0,7);ctx.fill();
-  if(!fem&&sg<0){ctx.strokeStyle='#5a3a22';ctx.lineWidth=.62*u;ctx.beginPath();
-   ctx.arc((sx+sg*.55)*u,16.15*u,.82*u,0,7);ctx.stroke();
-   ctx.fillStyle='#fff8ec';ctx.beginPath();ctx.arc((sx+sg*.55)*u,16.55*u,.5*u,0,7);ctx.fill();}});
- /* torso with waist, chest and hips */
- const tg=ctx.createLinearGradient(0,7*u,0,16*u);
- tg.addColorStop(0,shade2(out,1.10));tg.addColorStop(1,outD);ctx.fillStyle=tg;
- ctx.beginPath();
- if(fem){ctx.moveTo(5.15*u,7.55*u);
-  ctx.bezierCurveTo(5.0*u,9.4*u,5.55*u,10.6*u,5.95*u,11.7*u);
-  ctx.bezierCurveTo(5.35*u,13.2*u,4.55*u,14.8*u,4.35*u,16.35*u);
-  ctx.bezierCurveTo(6.2*u,17.05*u,9.8*u,17.05*u,11.65*u,16.35*u);
-  ctx.bezierCurveTo(11.45*u,14.8*u,10.65*u,13.2*u,10.05*u,11.7*u);
-  ctx.bezierCurveTo(10.45*u,10.6*u,11.0*u,9.4*u,10.85*u,7.55*u);
-  ctx.bezierCurveTo(9.2*u,7.05*u,6.8*u,7.05*u,5.15*u,7.55*u);}
- else{ctx.moveTo(4.75*u,7.5*u);
-  ctx.bezierCurveTo(4.55*u,9.8*u,4.9*u,12.2*u,5.05*u,15.15*u);
-  ctx.bezierCurveTo(6.6*u,15.75*u,9.4*u,15.75*u,10.95*u,15.15*u);
-  ctx.bezierCurveTo(11.1*u,12.2*u,11.45*u,9.8*u,11.25*u,7.5*u);
-  ctx.bezierCurveTo(9.6*u,6.85*u,6.4*u,6.85*u,4.75*u,7.5*u);}
- ctx.closePath();ctx.fill();
- /* knit ribs */
- ctx.strokeStyle='rgba(90,60,50,.16)';ctx.lineWidth=.20*u;
- for(let i=0;i<9;i++){const xx=5.3+i*.68;ctx.beginPath();
-  ctx.moveTo(xx*u,8.1*u);ctx.quadraticCurveTo((xx+(i-4)*.09)*u,12*u,(xx+(i-4)*.16)*u,15.9*u);ctx.stroke();}
- if(fem){/* bare shoulders + off-shoulder band */
-  ctx.fillStyle=skin;[-1,1].forEach(sg=>{ctx.beginPath();
-   ctx.ellipse((8+sg*2.55)*u,7.45*u,1.45*u,.95*u,sg*.35,0,7);ctx.fill();});
-  ctx.fillStyle=outD;rr(ctx,4.95*u,7.65*u,6.1*u,1.25*u,.6*u);ctx.fill();
-  ctx.strokeStyle='rgba(90,60,50,.25)';ctx.lineWidth=.18*u;
-  for(let i=0;i<10;i++){ctx.beginPath();ctx.moveTo((5.3+i*.58)*u,7.75*u);
-   ctx.lineTo((5.3+i*.58)*u,8.8*u);ctx.stroke();}}
- else{/* plaid collar + necklaces */
-  ctx.fillStyle='#3d4a63';[-1,1].forEach(sg=>{ctx.beginPath();
-   ctx.moveTo((8+sg*1.55)*u,7.05*u);ctx.lineTo(8*u,9.35*u);
-   ctx.lineTo((8+sg*1.15)*u,9.85*u);ctx.lineTo((8+sg*2.05)*u,7.65*u);
-   ctx.closePath();ctx.fill();});
-  ctx.strokeStyle='rgba(255,246,236,.55)';ctx.lineWidth=.20*u;[-1,1].forEach(sg=>{
-   ctx.beginPath();ctx.moveTo((8+sg*1.7)*u,7.5*u);ctx.lineTo((8+sg*.55)*u,9.2*u);ctx.stroke();});
-  ctx.strokeStyle='#4c3560';ctx.lineWidth=.30*u;
-  ctx.beginPath();ctx.arc(8*u,8.05*u,1.85*u,.35,Math.PI-.35);ctx.stroke();
-  ctx.beginPath();ctx.arc(8*u,8.05*u,2.65*u,.45,Math.PI-.45);ctx.stroke();
-  ctx.fillStyle='#e8b45a';ctx.beginPath();ctx.ellipse(8*u,9.95*u,.40*u,.50*u,0,0,7);ctx.fill();
-  ctx.beginPath();ctx.ellipse(8*u,10.78*u,.52*u,.66*u,0,0,7);ctx.fill();
-  ctx.fillStyle='#8a4a3a';ctx.beginPath();ctx.ellipse(8*u,10.78*u,.26*u,.34*u,0,0,7);ctx.fill();}
- /* neck + sculpted head */
- ctx.fillStyle=skin;ctx.beginPath();
- ctx.moveTo(7.25*u,5.9*u);ctx.lineTo(8.75*u,5.9*u);ctx.lineTo(8.6*u,7.7*u);
- ctx.bezierCurveTo(8.25*u,8.05*u,7.75*u,8.05*u,7.4*u,7.7*u);ctx.closePath();ctx.fill();
- ctx.fillStyle=skinD;ctx.beginPath();ctx.ellipse(8*u,6.35*u,.78*u,.5*u,0,0,7);ctx.fill();
- const hg=ctx.createRadialGradient(7.1*u,2.4*u,.6*u,8*u,3.9*u,4.4*u);
- hg.addColorStop(0,shade2(skin,1.13));hg.addColorStop(1,skinD);ctx.fillStyle=hg;
- ctx.beginPath();
- ctx.moveTo(8*u,.55*u);
- ctx.bezierCurveTo(10.15*u,.55*u,11.15*u,2.0*u,10.95*u,3.9*u);
- ctx.bezierCurveTo(10.8*u,5.35*u,9.75*u,6.75*u,8*u,6.95*u);
- ctx.bezierCurveTo(6.25*u,6.75*u,5.2*u,5.35*u,5.05*u,3.9*u);
- ctx.bezierCurveTo(4.85*u,2.0*u,5.85*u,.55*u,8*u,.55*u);ctx.fill();
- /* ears + hoops */
- ctx.fillStyle=skin;[-1,1].forEach(sg=>{ctx.beginPath();
-  ctx.ellipse((8+sg*3.02)*u,4.15*u,.52*u,.78*u,0,0,7);ctx.fill();});
- if(fem){ctx.strokeStyle='#e8b45a';ctx.lineWidth=.30*u;[-1,1].forEach(sg=>{
-  ctx.beginPath();ctx.arc((8+sg*3.02)*u,5.35*u,.55*u,0,7);ctx.stroke();});}
- const ex=dir*0.55*u;
+/* ===== detailed pixel-art characters (original sprites drawn in code) =====
+   Late-80s/90s pixel art at a rich grade: dark outline, multi-step shading
+   ramps, hair volume with strand highlights, clothing folds and texture.
+   Female: long wavy hair, raglan top, wide jeans. Male: messy hair,
+   hoodie and backpack. Views: front / back / side, walk frames, wave.
+   The photo engine dresses the sprite: skin, hair and outfit colors. */
+function pxShade(hex,f){const n=parseInt(hex.slice(1),16);
+ const r=Math.min(255,Math.round(((n>>16)&255)*f)),g=Math.min(255,Math.round(((n>>8)&255)*f)),b=Math.min(255,Math.round((n&255)*f));
+ return '#'+[r,g,b].map(v=>v.toString(16).padStart(2,'0')).join('');}
+function pxRamp(hex){return{d3:pxShade(hex,.42),d2:pxShade(hex,.62),d:pxShade(hex,.8),b:hex,l:pxShade(hex,1.18),l2:pxShade(hex,1.42)};}
+function pxMix(a,b,t){const pa=parseInt(a.slice(1),16),pb=parseInt(b.slice(1),16);
+ const c=[16,8,0].map(s=>Math.round(((pa>>s)&255)*(1-t)+((pb>>s)&255)*t));
+ return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join('');}
+function pxPainter(W,H){const g=new Array(W*H).fill(null);
+ const P={W,H,g,
+  set(x,y,col){x=Math.round(x);y=Math.round(y);if(x>=0&&y>=0&&x<W&&y<H&&col)g[y*W+x]=col;},
+  get(x,y){return(x>=0&&y>=0&&x<W&&y<H)?g[y*W+x]:null;},
+  rect(x,y,w,h,col){for(let j=0;j<h;j++)for(let i=0;i<w;i++)P.set(x+i,y+j,col);},
+  span(y,x0,x1,col){for(let x=Math.round(x0);x<=Math.round(x1);x++)P.set(x,y,col);},
+  ell(cx,cy,rx,ry,col){for(let y=Math.floor(cy-ry);y<=cy+ry;y++)for(let x=Math.floor(cx-rx);x<=cx+rx;x++){
+   const dx=(x-cx)/rx,dy=(y-cy)/ry;if(dx*dx+dy*dy<=1)P.set(x,y,col);}},
+  line(x0,y0,x1,y1,w,col){const steps=Math.max(Math.abs(x1-x0),Math.abs(y1-y0),1);
+   for(let i=0;i<=steps;i++){const x=x0+(x1-x0)*i/steps,y=y0+(y1-y0)*i/steps;
+    for(let j=0;j<w;j++)for(let k=0;k<w;k++)P.set(x+j-(w>>1),y+k-(w>>1),col);}},
+  tri(x0,y0,x1,y1,x2,y2,col){const minx=Math.min(x0,x1,x2),maxx=Math.max(x0,x1,x2),
+    miny=Math.min(y0,y1,y2),maxy=Math.max(y0,y1,y2);
+   const area=(x1-x0)*(y2-y0)-(x2-x0)*(y1-y0);if(!area)return;
+   for(let y=miny;y<=maxy;y++)for(let x=minx;x<=maxx;x++){
+    const a=((x1-x)*(y2-y)-(x2-x)*(y1-y))/area,b=((x2-x)*(y0-y)-(x0-x)*(y2-y))/area;
+    if(a>=0&&b>=0&&a+b<=1)P.set(x,y,col);}},
+  /* vertical strand shading inside a region: wavy light/dark streaks */
+  strands(x0,x1,y0,y1,light,dark,seed){for(let x=x0;x<=x1;x++){
+    const ph=Math.sin((x+seed)*1.7)*1.6;
+    for(let y=y0;y<=y1;y++){const cur=P.get(x,y);if(!cur)continue;
+     const wob=Math.sin(y*.32+seed+x*.9);
+     if(wob>.82)P.set(x+Math.round(ph*.2),y,light);
+     else if(wob<-.86)P.set(x,y,dark);}}},
+  outline(col){const add=[];
+   for(let y=0;y<H;y++)for(let x=0;x<W;x++){if(g[y*W+x])continue;
+    if(P.get(x+1,y)||P.get(x-1,y)||P.get(x,y+1)||P.get(x,y-1))add.push([x,y]);}
+   add.forEach(p=>P.set(p[0],p[1],col));},
+  toCanvas(){const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+   const x=cv.getContext('2d');
+   for(let j=0;j<H;j++)for(let i=0;i<W;i++){const col=g[j*W+i];
+    if(col){x.fillStyle=col;x.fillRect(i,j,1,1);}}
+   return cv;}};
+ return P;}
+const PX_OUT='#2a1826';
+function pxFace(P,cx,cy,fem,skin,eyeC,profile){
+ const sk=pxRamp(skin);
+ /* face shape: round cheeks tapering to a small chin */
+ for(let y=-8;y<=9;y++){const t=y/9;
+  const hw=8.2*Math.sqrt(Math.max(0,1-t*t*.72))*(y>4?1-(y-4)*.055:1);
+  P.span(cy+y,cx-hw,cx+hw,sk.b);
+  P.span(cy+y,cx+hw-1.6,cx+hw,sk.d);           /* right shade */
+  if(y>5)P.span(cy+y,cx-hw,cx-hw+1.2,sk.d);}    /* jaw shade */
+ P.ell(cx-3,cy-4,3.4,2.6,sk.l);                 /* forehead light */
+ /* ears */
+ P.ell(cx-8.4,cy+1,1.6,2.4,sk.b);P.ell(cx+8.4,cy+1,1.6,2.4,sk.d);
  /* blush */
- [-1,1].forEach(sg=>{const bg=ctx.createRadialGradient((8+sg*1.85)*u,5.15*u,.1*u,(8+sg*1.85)*u,5.15*u,1.15*u);
-  bg.addColorStop(0,'rgba(255,105,145,.62)');bg.addColorStop(1,'rgba(255,105,145,0)');
-  ctx.fillStyle=bg;ctx.beginPath();ctx.ellipse((8+sg*1.85)*u,5.15*u,1.15*u,.72*u,0,0,7);ctx.fill();});
- /* huge expressive eyes */
- [-1,1].forEach(sg=>{const cx=8+sg*1.28;
-  ctx.fillStyle='#fff';ctx.beginPath();
-  ctx.ellipse(cx*u+ex,3.95*u,(fem?.92:.80)*u,(fem?1.22:1.02)*u,0,0,7);ctx.fill();
-  const ig=ctx.createRadialGradient(cx*u+ex,3.75*u,.12*u,cx*u+ex,4.1*u,.85*u);
-  ig.addColorStop(0,shade2(eyeC,1.7));ig.addColorStop(1,eyeC);ctx.fillStyle=ig;
-  ctx.beginPath();ctx.ellipse(cx*u+ex,4.12*u,(fem?.58:.50)*u,(fem?.78:.66)*u,0,0,7);ctx.fill();
-  ctx.fillStyle='#1c1026';ctx.beginPath();
-  ctx.ellipse(cx*u+ex,4.18*u,.30*u,.44*u,0,0,7);ctx.fill();
-  ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(cx*u-.24*u+ex,3.72*u,.21*u,0,7);ctx.fill();
-  ctx.beginPath();ctx.arc(cx*u+.27*u+ex,4.62*u,.11*u,0,7);ctx.fill();
-  ctx.strokeStyle='#2b1836';ctx.lineWidth=.36*u;ctx.beginPath();
-  ctx.ellipse(cx*u+ex,3.88*u,(fem?.94:.82)*u,(fem?1.24:1.04)*u,0,Math.PI*1.06,Math.PI*1.94);ctx.stroke();
-  if(fem){ctx.lineWidth=.30*u;for(let i=0;i<4;i++){ctx.beginPath();
-   ctx.moveTo((cx+sg*(.72+i*.13))*u+ex,(3.28-i*.30)*u);
-   ctx.lineTo((cx+sg*(1.28+i*.17))*u+ex,(2.98-i*.34)*u);ctx.stroke();}}
-  /* brow */
-  ctx.strokeStyle=hairD;ctx.lineWidth=(fem?.42:.52)*u;ctx.beginPath();
-  ctx.arc(cx*u+ex,2.95*u,1.08*u,Math.PI*1.14,Math.PI*1.84);ctx.stroke();});
+ const blush=pxMix(skin,'#ff8fab',fem?.55:.34);
+ P.ell(cx-5.6,cy+4.4,2.5,1.5,blush);P.ell(cx+5.6,cy+4.4,2.5,1.5,blush);
+ P.ell(cx-5.6,cy+4.2,1.4,.9,pxMix(skin,'#ff7096',fem?.6:.4));
+ P.ell(cx+5.6,cy+4.2,1.4,.9,pxMix(skin,'#ff7096',fem?.6:.4));
+ /* eyes: big, dark, glossy */
+ const eye=(ex)=>{const ew=fem?3:2.6,eh=fem?4.4:3.8;
+  P.ell(ex,cy+.6,ew/2+.5,eh/2+.5,'#fff8f0');
+  P.ell(ex,cy+.9,ew/2,eh/2,eyeC);
+  P.ell(ex,cy+1.1,ew/2-.7,eh/2-.8,'#1c0f14');
+  P.set(ex-1,cy-.6,'#ffffff');P.set(ex-1,cy+.4,'#ffffff');
+  P.set(ex+1,cy+2,'#ffe9f2');
+  /* upper lash line + flick */
+  for(let i=-2;i<=2;i++)P.set(ex+i,cy-2.2-Math.round(Math.cos(i/2)*.8),'#241016');
+  if(fem){P.set(ex-3,cy-2,'#241016');P.set(ex+3,cy-2,'#241016');
+   P.set(ex-3,cy-1,'#241016');P.set(ex+3,cy-1,'#241016');}};
+ if(profile){eye(cx+3.4);}
+ else{eye(cx-3.9);eye(cx+3.9);}
+ /* brows */
+ const brow=pxShade(eyeC,.75);
+ [-1,1].forEach(s=>{if(profile&&s<0)return;
+  const bx=cx+(profile?3.4:s*3.9);
+  for(let i=-2;i<=2;i++)P.set(bx+i,cy-4.4-Math.round(Math.cos(i/2.4)*(fem?.7:.4)),brow);
+  if(!fem)for(let i=-2;i<=2;i++)P.set(bx+i,cy-3.8,brow);});
+ /* nose + mouth */
+ P.set(cx+(profile?6.4:.6),cy+3.4,sk.d2);P.set(cx+(profile?6.4:-.4),cy+4.2,sk.d);
+ const lip=fem?'#e56b8c':'#c97a6b';
+ P.span(cy+6.2,cx-1.6,cx+1.6,lip);
+ P.span(cy+6.9,cx-1.1,cx+1.1,pxMix(lip,'#ffffff',.35));
+ P.set(cx-2,cy+5.8,sk.d);P.set(cx+2,cy+5.8,sk.d); /* smile corners */
+}
+function pxHairTop(P,cx,cy,fem,hair,style,profile){
+ const hr=pxRamp(hair);
+ if(style==='bald'){P.ell(cx-3,cy-6,3,1.6,pxShade('#ffffff',1));return;}
+ if(style==='bun'){P.ell(cx,cy-11,4.4,3.8,hr.b);P.ell(cx-1.4,cy-12.4,2.2,1.6,hr.l);
+  P.strands(cx-4,cx+4,cy-14,cy-8,hr.l,hr.d,3);}
+ if(style==='mohawk'){for(let i=0;i<7;i++){const x=cx-2+i*.7;
+   P.tri(x,cy-8,x+2.4,cy-8,x+1,cy-15-Math.sin(i)*2,hr.b);}
+  P.strands(cx-2,cx+3,cy-14,cy-8,hr.l,hr.d,5);}
+ /* main cap with scalloped fringe */
+ for(let y=-10;y<=-3;y++){const t=(y+10)/12;
+  const hw=(fem?10.4:10)*Math.sqrt(Math.max(.08,1-Math.pow((y+3)/11,2)));
+  const fringe=fem?cy-4.6+Math.abs(Math.sin((0)*1)) : cy-4;
+  P.span(cy+y,cx-hw,cx+hw,hr.b);
+  P.span(cy+y,cx+hw-2.2,cx+hw,hr.d);
+  if(y<-6)P.span(cy+y,cx-hw+1,cx-hw+4.4,hr.l);}
+ /* fringe edge: two soft arcs (fem) / jagged tufts (male) */
+ if(fem){for(let x=-9;x<=9;x++){const depth=1.9+Math.cos(x/9*Math.PI)*1.3+Math.sin(x*1.3)*.5;
+   for(let y=0;y<depth;y++)P.set(cx+x,cy-4.4+y,hr.b);
+   P.set(cx+x,cy-4.4+Math.round(depth),hr.d);}}
+ else{for(let x=-9;x<=9;x++){const depth=1.2+((x*7)%3)*.8+Math.cos(x/9*Math.PI)*.9;
+   for(let y=0;y<depth;y++)P.set(cx+x,cy-4.6+y,hr.b);
+   P.set(cx+x,cy-4.6+Math.round(depth),hr.d);}}
+ /* messy spikes for male short hair */
+ if(!fem&&style==='short'){[[-8,-9],[-4,-11],[1,-12],[6,-11],[9,-8]].forEach(s=>{
+   P.tri(cx+s[0]-2.4,cy+s[1]+3,cx+s[0]+2.6,cy+s[1]+3,cx+s[0]+(s[0]>0?2:-1),cy+s[1]-2.6,hr.b);});}
+ if(style==='curly'){for(let i=0;i<14;i++){const a=i/14*Math.PI*2;
+   P.ell(cx+Math.cos(a)*8.6,cy-4+Math.sin(a)*5.4,3.1,2.9,i%3?hr.b:hr.l);}}
+ /* top shine band + strand shading */
+ for(let x=-8;x<=5;x++)P.set(cx+x,cy-9+Math.round(Math.abs(x+2)*.22),hr.l2);
+ P.strands(cx-10,cx+10,cy-10,cy-1,hr.l,hr.d2,7);
+ if(profile){/* hair mass falls behind */
+  for(let y=-6;y<=(fem?22:6);y++){const wob=Math.sin(y*.45)*1.3;
+   P.span(cy+y,cx-11+wob,cx-5.4+wob,hr.b);
+   P.span(cy+y,cx-11+wob,cx-9.6+wob,hr.d);}}
+}
+function pxLongHairBack(P,cx,topY,bottomY,hair,sway){
+ const hr=pxRamp(hair);
+ for(let y=topY;y<=bottomY;y++){const t=(y-topY)/(bottomY-topY);
+  const hw=10.6+Math.sin(t*Math.PI)*2.4-t*1.6;
+  const wob=Math.sin(y*.42)*1.15+(sway||0)*t*2;
+  P.span(y,cx-hw+wob,cx+hw+wob,hr.b);
+  P.span(y,cx+hw-2.6+wob,cx+hw+wob,hr.d2);
+  P.span(y,cx-hw+wob,cx-hw+1.6+wob,hr.d);}
+ /* wavy tips */
+ for(let x=-9;x<=9;x+=3){const len=2+((x+9)%5);
+  for(let y=0;y<len;y++)P.set(cx+x+Math.sin(y)*.6,bottomY+y,hr.d);}
+ P.strands(cx-11,cx+11,topY+2,bottomY,hr.l,hr.d2,11);
+ for(let x=-8;x<=4;x++)P.set(cx+x,topY+1+Math.round(Math.abs(x+2)*.2),hr.l2);
+}
+function pxLegs(P,cx,hipY,fem,frame,view){
+ const jeans=pxRamp(fem?'#7d9fc4':'#3a3f4a');
+ const shoe=fem?'#33333d':'#26222e',sole='#f4ead8';
+ const stride=view==='side';
+ const legs=fem?
+  [{x:cx-8.6,w:7.6},{x:cx+1.2,w:7.6}]:
+  [{x:cx-7.4,w:6.6},{x:cx+1,w:6.6}];
+ legs.forEach((L,i)=>{
+  let dx=0,dy=0;
+  if(frame===1||frame===2){const fwd=(frame===1)===(i===0);
+   if(stride){dx=fwd?3.4:-3.2;dy=fwd?0:-1.6;}
+   else{dy=fwd?-1.4:0;dx=fwd?.7:-.7;}}
+  const top=hipY,bot=55+dy;
+  for(let y=top;y<=bot;y++){const t=(y-top)/(bot-top);
+   const flare=fem?t*1.7:0;
+   P.span(y,L.x+dx*t-flare,L.x+L.w+dx*t+flare,jeans.b);
+   P.span(y,L.x+L.w+dx*t+flare-1.8,L.x+L.w+dx*t+flare,jeans.d);
+   P.span(y,L.x+dx*t-flare,L.x+dx*t-flare+1.3,jeans.l);}
+  /* folds + cuff */
+  P.line(L.x+2+dx*.4,hipY+4,L.x+2.6+dx,bot-5,1,jeans.d2);
+  P.line(L.x+L.w-2.4+dx*.4,hipY+6,L.x+L.w-2+dx,bot-6,1,jeans.d);
+  if(fem){P.span(bot-2,L.x+dx-1.6,L.x+L.w+dx+1.6,jeans.l2);
+   P.span(bot-1,L.x+dx-1.6,L.x+L.w+dx+1.6,jeans.l);}
+  /* shoe */
+  const sx=L.x+dx-1,sy=bot+1;
+  P.rect(sx,sy,L.w+2.6,2.6,shoe);
+  P.rect(sx,sy+2.6,L.w+2.6,1.4,sole);
+  if(!fem)P.rect(sx+1,sy+1,2.2,1.2,'#f4ead8');
+  P.set(sx+L.w+1,sy,pxShade(shoe,1.5));});
+ /* hip band */
+ P.span(hipY,cx-(fem?9.4:8.4),cx+(fem?9.4:8.4),jeans.d);
+ P.span(hipY+1,cx-(fem?9.4:8.4),cx+(fem?9.4:8.4),jeans.b);
+}
+function pxTorso(P,cx,topY,fem,out,view,frame,wave){
+ const or=pxRamp(out);
+ const sleeve=fem?pxRamp(pxMix(out,'#2e2e38',.72)):pxRamp(pxShade(out,.82));
+ const swing=frame===1?1:frame===2?-1:0;
+ /* arms first (behind torso edges) */
+ [-1,1].forEach(s=>{
+  const shx=cx+s*(fem?8.6:9.2),shy=topY+2;
+  let hx=cx+s*(fem?10.6:11),hy=topY+16.5+swing*s*1.8;
+  if(wave&&s>0){hx=cx+14;hy=topY-8;}
+  if(view==='side'){if(s<0)return;hx=cx+3.4+swing*3;hy=topY+15.5;}
+  P.line(shx,shy,hx,hy,4.6,sleeve.b);
+  P.line(shx+s*1.4,shy+1,hx+s*1.2,hy-1,1.6,sleeve.d);
+  P.line(shx-s*1.2,shy,hx-s,hy-2,1.2,sleeve.l);
+  P.ell(hx,hy+1.6,2,2.3,'#f7c9a0');});
+ /* torso */
+ const botY=topY+17;
+ for(let y=topY;y<=botY;y++){const t=(y-topY)/17;
+  let hw=(fem?8.8:9.4)-Math.sin(t*Math.PI)*(fem?1.7:.7)+t*.8;
+  if(view==='side')hw*=.72;
+  P.span(y,cx-hw,cx+hw,or.b);
+  P.span(y,cx+hw-2.4,cx+hw,or.d);
+  P.span(y,cx-hw,cx-hw+1.7,or.l);}
+ /* raglan sleeve seams (fem) / hoodie details (male) */
+ if(fem&&view!=='back'){[-1,1].forEach(s=>{
+   P.line(cx+s*8.4,topY+1,cx+s*5.6,topY+8,1.8,sleeve.b);
+   P.line(cx+s*8.4,topY+1,cx+s*5.6,topY+8,1,sleeve.d);});
+  P.span(topY,cx-3.4,cx+3.4,or.d); /* collar */
+  for(let i=0;i<5;i++)P.line(cx-5+i*2.6,topY+5,cx-5.4+i*2.6,botY-3,1,or.d);}
+ if(!fem){
+  if(view!=='back'){/* drawstrings + kangaroo pocket */
+   P.line(cx-2,topY+2,cx-2.4,topY+7,1.2,'#f4ead8');
+   P.line(cx+2,topY+2,cx+2.4,topY+7,1.2,'#f4ead8');
+   P.set(cx-2.4,topY+7.6,'#d9c6a8');P.set(cx+2.4,topY+7.6,'#d9c6a8');
+   for(let y=0;y<6;y++)P.span(topY+11+y,cx-5.4+y*.5,cx+5.4-y*.5,or.d);
+   for(let y=0;y<5;y++)P.span(topY+11.6+y,cx-4.6+y*.5,cx+4.6-y*.5,or.b);
+   [-1,1].forEach(s=>P.line(cx+s*5.4,topY+11,cx+s*3,topY+16.4,1.4,or.d2));}
+  /* backpack straps */
+  if(view==='front')[-1,1].forEach(s=>{
+   P.line(cx+s*6.8,topY,cx+s*6.2,topY+12,2.6,'#33333d');
+   P.line(cx+s*6.8,topY,cx+s*6.2,topY+12,1,'#55555f');});}
+ /* hem */
+ P.span(botY-1,cx-(fem?8.8:9.4),cx+(fem?8.8:9.4),or.d);
+ P.span(botY,cx-(fem?8.8:9.4),cx+(fem?8.8:9.4),or.d2);
+ /* fabric texture speckle */
+ for(let i=0;i<46;i++){const x=cx-8+((i*37)%17),y=topY+1+((i*23)%16);
+  if(P.get(x,y)===or.b)P.set(x,y,i%3?or.l:or.d);}
+}
+function pxSprite(c,view,frame){
+ const fem=genderOf(c)==='f',skin=skinOf(c),hair=hairOf(c),out=outfitOf(c),eyeC=eyeOf(c);
+ const style=c.hair||(fem?'long':'short');
+ const P=pxPainter(44,60),cx=22;
+ const bob=(frame===1||frame===2)?-1:0;
+ const sway=frame===1?.7:frame===2?-.7:0;
+ const wave=frame==='wave';
+ if(view==='back'){
+  pxLegs(P,cx,38+bob,fem,frame,view);
+  pxTorso(P,cx,20+bob,fem,out,view,frame,wave);
+  if(!fem){/* backpack */
+   const bp=pxRamp('#3d4454');
+   for(let y=20;y<=39;y++){const hw=10.5-Math.abs(y-29)*.14;
+    P.span(y+bob,cx-hw,cx+hw,bp.b);P.span(y+bob,cx+hw-2.6,cx+hw,bp.d);}
+   P.rect(cx-6,26+bob,12,8,bp.d);P.rect(cx-6,26+bob,12,2,bp.l);
+   P.line(cx-6,34+bob,cx+6,34+bob,1.4,bp.d2);
+   P.ell(cx,22+bob,4,2.4,bp.l);}
+  if(fem&&(style==='long'||style==='curly'))pxLongHairBack(P,cx,3+bob,41+bob,hair,sway);
+  else{const hr=pxRamp(hair);P.ell(cx,11+bob,9.6,9,hr.b);
+   P.strands(cx-9,cx+9,3+bob,18+bob,hr.l,hr.d2,9);
+   for(let x=-8;x<=4;x++)P.set(cx+x,3+bob+Math.round(Math.abs(x+2)*.2),hr.l2);}
+ }else if(view==='side'){
+  if(fem&&(style==='long'||style==='curly'))pxLongHairBack(P,cx-4,4+bob,40+bob,hair,sway-1);
+  if(!fem){const bp=pxRamp('#3d4454'); /* backpack behind */
+   for(let y=20;y<=38;y++)P.span(y+bob,cx-12.5,cx-5.5,bp.b);
+   P.rect(cx-12,27+bob,6,7,bp.d);P.span(20+bob,cx-12.5,cx-5.5,bp.l);}
+  pxLegs(P,cx,38+bob,fem,frame,view);
+  pxTorso(P,cx,20+bob,fem,out,view,frame,wave);
+  P.rect(cx-2,17+bob,4.4,4.4,pxShade(skin,.92)); /* neck */
+  pxFace(P,cx+1,11+bob,fem,skin,eyeC,true);
+  pxHairTop(P,cx+1,11+bob,fem,hair,style,true);
+  if(fem){P.ell(cx-6.4,15+bob,1.1,1.7,'#e8b45a');} /* gold hoop */
+ }else{ /* front */
+  if(fem&&(style==='long'||style==='curly'))pxLongHairBack(P,cx,3+bob,40+bob,hair,sway);
+  if(!fem){const bp=pxRamp('#3d4454'); /* backpack sides */
+   [-1,1].forEach(s=>{for(let y=21;y<=37;y++)
+     P.span(y+bob,cx+s*10.4-(s<0?2.6:0),cx+s*10.4+(s>0?2.6:0),bp.b);});}
+  pxLegs(P,cx,38+bob,fem,frame,view);
+  pxTorso(P,cx,20+bob,fem,out,view,frame,wave);
+  P.rect(cx-2.2,16.6+bob,4.4,4.6,pxShade(skin,.92)); /* neck */
+  P.span(19.4+bob,cx-2.2,cx+2.2,pxShade(skin,.78));
+  pxFace(P,cx,11+bob,fem,skin,eyeC,false);
+  pxHairTop(P,cx,11+bob,fem,hair,style,false);
+  if(fem&&(style==='long'||style==='curly')){
+   /* front side locks framing the face, wavy */
+   const hr=pxRamp(hair);
+   [-1,1].forEach(s=>{for(let y=6;y<=37;y++){const wob=Math.sin(y*.5+s)*1.1+sway*(y/37);
+     const x0=cx+s*9.6+wob;
+     P.span(y+bob,Math.min(x0,x0+s*3.4),Math.max(x0,x0+s*3.4),hr.b);
+     P.set(x0+s*3.2,y+bob,hr.d2);P.set(x0+s*.8,y+bob,hr.l);}});
+   P.ell(cx-10.6,16.6+bob,.9,1.5,'#e8b45a');
+   P.ell(cx+10.6,16.6+bob,.9,1.5,'#e8b45a');}
+ }
+ P.outline(PX_OUT);
+ return P.toCanvas();
+}
+function pxPortrait(c){
+ const fem=genderOf(c)==='f',skin=skinOf(c),hair=hairOf(c),out=outfitOf(c),eyeC=eyeOf(c);
+ const style=c.hair||(fem?'long':'short');
+ const P=pxPainter(60,60),cx=30;
+ /* warm backdrop with tiny flowers */
+ for(let y=0;y<60;y++){const t=y/59;
+  P.span(y,0,59,pxMix('#e8c9a0','#c99a68',t));}
+ for(let i=0;i<26;i++){const x=(i*23)%58+1,y=(i*17)%56+2;
+  P.set(x,y,'#f7e3c0');P.set(x+1,y,'#e8a0b4');P.set(x,y+1,'#a8b87a');}
+ const hr=pxRamp(hair),sk=pxRamp(skin),or=pxRamp(out);
+ /* hair mass */
+ if(fem&&(style==='long'||style==='curly')){
+  for(let y=2;y<=56;y++){const t=y/56,hw=19+Math.sin(t*Math.PI)*4-t*3;
+   const wob=Math.sin(y*.34)*1.6;
+   P.span(y,cx-hw+wob,cx+hw+wob,hr.b);
+   P.span(y,cx+hw-4+wob,cx+hw+wob,hr.d2);}
+  P.strands(cx-20,cx+20,4,56,hr.l,hr.d2,13);}
+ /* shoulders / top */
+ for(let y=46;y<60;y++){const hw=13+(y-46)*1.15;
+  P.span(y,cx-hw,cx+hw,or.b);P.span(y,cx+hw-4,cx+hw,or.d);
+  P.span(y,cx-hw,cx-hw+3,or.l);}
+ if(!fem){P.line(cx-3,48,cx-3.6,56,1.6,'#f4ead8');P.line(cx+3,48,cx+3.6,56,1.6,'#f4ead8');
+  P.span(46,cx-7,cx+7,or.d);}
+ else P.span(46,cx-6,cx+6,or.d);
+ /* neck */
+ P.rect(cx-4,40,8,8,pxShade(skin,.9));
+ P.span(40,cx-4,cx+4,pxShade(skin,.74));
+ /* face, bigger and detailed */
+ for(let y=-15;y<=16;y++){const t=y/16;
+  const hw=14.6*Math.sqrt(Math.max(0,1-t*t*.66))*(y>6?1-(y-6)*.075:1);
+  P.span(24+y,cx-hw,cx+hw,sk.b);
+  P.span(24+y,cx+hw-3,cx+hw,sk.d);
+  if(y>10)P.span(24+y,cx-hw,cx-hw+2.4,sk.d);}
+ P.ell(cx-6,16,6,4.4,sk.l);
+ P.ell(cx-14.6,26,2.4,3.8,sk.b);P.ell(cx+14.6,26,2.4,3.8,sk.d);
+ if(fem){P.ell(cx-14.8,32,1.1,1.9,'#e8b45a');P.ell(cx+14.8,32,1.1,1.9,'#e8b45a');}
+ /* blush */
+ const blush=pxMix(skin,'#ff8fab',fem?.6:.36);
+ P.ell(cx-9.6,32,4.4,2.6,blush);P.ell(cx+9.6,32,4.4,2.6,blush);
+ P.ell(cx-9.6,31.6,2.4,1.5,pxMix(skin,'#ff7096',fem?.62:.42));
+ P.ell(cx+9.6,31.6,2.4,1.5,pxMix(skin,'#ff7096',fem?.62:.42));
+ /* detailed eyes */
+ [-1,1].forEach(s=>{const ex=cx+s*6.8,ey=25;
+  P.ell(ex,ey,3.6,4.6,'#fff8f0');
+  P.ell(ex,ey+.6,3,4,eyeC);
+  P.ell(ex,ey+.9,2.2,3.2,pxShade(eyeC,.55));
+  P.ell(ex,ey+1.1,1.4,2.2,'#160a10');
+  P.set(ex-1.4,ey-1.8,'#ffffff');P.set(ex-.6,ey-1,'#ffffff');
+  P.set(ex+1.6,ey+2.6,'#ffe9f2');
+  for(let i=-3;i<=3;i++)P.set(ex+i,ey-4.4-Math.round(Math.cos(i/3.4)*1.1),'#241016');
+  if(fem){P.set(ex+s*4,ey-3.6,'#241016');P.set(ex+s*4,ey-2.4,'#241016');
+   P.set(ex+s*3.4,ey-4.8,'#241016');}
+  /* brows */
+  const brow=pxShade(eyeC,.7);
+  for(let i=-3;i<=3;i++){P.set(ex+i,ey-7.4-Math.round(Math.cos(i/3.6)*(fem?1.2:.6)),brow);
+   if(!fem)P.set(ex+i,ey-6.6,brow);}});
  /* nose + lips */
- ctx.strokeStyle='rgba(170,95,62,.85)';ctx.lineWidth=.30*u;ctx.beginPath();
- ctx.moveTo(8.08*u+ex,4.55*u);ctx.quadraticCurveTo(8.34*u+ex,5.25*u,7.98*u+ex,5.42*u);ctx.stroke();
- ctx.strokeStyle=fem?'#c94f78':'#a85a6e';ctx.lineWidth=(fem?.48:.38)*u;ctx.beginPath();
- ctx.arc(8*u+ex,5.72*u,.92*u,.32,Math.PI-.32);ctx.stroke();
- if(fem){ctx.fillStyle='rgba(232,110,150,.70)';ctx.beginPath();
-  ctx.ellipse(8*u+ex,6.48*u,.60*u,.30*u,0,0,7);ctx.fill();}
- /* wavy strand hair on top */
- if(c.hair==='long'){
-  ctx.fillStyle=hair;ctx.beginPath();
-  ctx.moveTo(4.75*u,3.6*u);ctx.bezierCurveTo(4.7*u,1.2*u,6.2*u,.15*u,8*u,.25*u);
-  ctx.bezierCurveTo(9.8*u,.15*u,11.3*u,1.2*u,11.25*u,3.6*u);
-  ctx.bezierCurveTo(10.6*u,2.15*u,9.5*u,1.55*u,8*u,1.75*u);
-  ctx.bezierCurveTo(6.5*u,1.55*u,5.4*u,2.15*u,4.75*u,3.6*u);ctx.fill();
-  [-1,1].forEach(sg=>{for(let i=0;i<4;i++){
-   strand([[8+sg*(2.55-i*.28),2.3+i*.35],[8+sg*(3.35-i*.12),5.2+i*.5],
-    [8+sg*(3.05-i*.15),8.6+i*.7],[8+sg*(3.3-i*.18),12.2+i*.8]],1.05-i*.14,i%2?hair:hairL);}});
-  strand([[8.05,.55],[6.7,1.15],[5.55,2.15]],.95,hairL);
-  strand([[7.95,.55],[9.3,1.15],[10.45,2.15]],.95,hairL);}
- else if(c.hair==='curly'){for(let i=0;i<11;i++){ctx.fillStyle=i%2?hair:hairL;
-   ctx.beginPath();ctx.arc((4.9+i*.62)*u,(1.65+((i%2)*.75)-Math.abs(i-5)*.10)*u,1.05*u,0,7);ctx.fill();}
-  [-1,1].forEach(sg=>{ctx.fillStyle=hair;ctx.beginPath();
-   ctx.arc((8+sg*3.15)*u,3.5*u,1.05*u,0,7);ctx.fill();});}
- else if(c.hair==='bun'){ctx.fillStyle=hair;ctx.beginPath();
-  ctx.ellipse(8*u,1.65*u,3.15*u,1.85*u,0,Math.PI,0);ctx.fill();
-  ctx.beginPath();ctx.arc(8*u,.15*u,1.35*u,0,7);ctx.fill();
-  ctx.fillStyle=hairL;ctx.beginPath();ctx.arc(7.55*u,-.15*u,.62*u,0,7);ctx.fill();}
- else if(c.hair==='mohawk'){for(let i=0;i<6;i++)
-   strand([[8,2.6-i*.12],[8.25,.7-i*.16],[7.9,-.45-i*.05]],1.15,i%2?hair:hairL);}
- else if(c.hair!=='bald'){ /* short wavy quiff */
-  ctx.fillStyle=hair;ctx.beginPath();
-  ctx.moveTo(4.9*u,3.35*u);ctx.bezierCurveTo(4.75*u,1.15*u,6.1*u,.1*u,8*u,.2*u);
-  ctx.bezierCurveTo(9.9*u,.1*u,11.25*u,1.15*u,11.1*u,3.35*u);
-  ctx.bezierCurveTo(10.35*u,2.0*u,9.35*u,1.7*u,8*u,1.95*u);
-  ctx.bezierCurveTo(6.65*u,1.7*u,5.65*u,2.0*u,4.9*u,3.35*u);ctx.fill();
-  for(let i=0;i<6;i++){const xx=5.7+i*.92;
-   strand([[xx,2.15],[xx+.35,.95],[xx+.95,.75]],.92,i%2?hairL:hair);}
-  [-1,1].forEach(sg=>strand([[8+sg*3.0,2.5],[8+sg*3.18,4.1],[8+sg*2.95,5.3]],.95,hairD));}
- /* 64-bit facets: flat polygon shading over the whole figure */
- const facet=(pts,col)=>{ctx.fillStyle=col;ctx.beginPath();
-  ctx.moveTo(pts[0][0]*u,pts[0][1]*u);pts.slice(1).forEach(q=>ctx.lineTo(q[0]*u,q[1]*u));
-  ctx.closePath();ctx.fill();};
- facet([[8,1.2],[11.2,3.4],[9.6,6.6],[8,5.2]],'rgba(255,255,255,.10)');
- facet([[4.8,3.6],[8,5.2],[6.2,8.2],[5.1,7.6]],'rgba(43,24,54,.10)');
- facet([[8,7.6],[11,8.4],[10.2,12.4],[8,11.4]],'rgba(255,255,255,.12)');
- facet([[5,8.4],[8,11.4],[6.4,15.8],[4.5,15.9]],'rgba(43,24,54,.12)');
- facet([[8,11.4],[10.2,12.4],[11.4,15.9],[8.6,15.9]],'rgba(255,190,140,.14)');
- facet([[4.6,12.8],[6.4,15.8],[5.2,19.6],[4.4,16.4]],'rgba(43,24,54,.10)');
- facet([[9.6,12.8],[11.4,15.9],[11.2,19.6],[9.8,15.8]],'rgba(255,255,255,.08)');
+ P.line(cx+1.2,28,cx+.4,33,1.4,sk.d);
+ P.set(cx-1.2,33.6,sk.d2);P.set(cx+1.6,33.6,sk.d2);
+ const lip=fem?'#e56b8c':'#c97a6b';
+ P.span(37,cx-3,cx+3,lip);
+ P.span(38,cx-2.4,cx+2.4,pxMix(lip,'#ffffff',.3));
+ P.set(cx-3.6,36.4,sk.d);P.set(cx+3.6,36.4,sk.d);
+ /* hair top + fringe */
+ if(style!=='bald'){
+  for(let y=-17;y<=0;y++){const hw=16.4*Math.sqrt(Math.max(.06,1-Math.pow((y+5)/18,2)));
+   P.span(24+y,cx-hw,cx+hw,hr.b);
+   P.span(24+y,cx+hw-3.6,cx+hw,hr.d);
+   if(y<-11)P.span(24+y,cx-hw+1.6,cx-hw+7,hr.l);}
+  if(fem){for(let x=-15;x<=15;x++){const depth=2.6+Math.cos(x/15*Math.PI)*1.9+Math.sin(x*1.1)*.7;
+    for(let y=0;y<depth;y++)P.set(cx+x,15+y,hr.b);
+    P.set(cx+x,15+Math.round(depth),hr.d);}}
+  else{for(let x=-15;x<=15;x++){const depth=1.8+((x*7)%3)*1.2+Math.cos(x/15*Math.PI)*1.4;
+    for(let y=0;y<depth;y++)P.set(cx+x,14.4+y,hr.b);
+    P.set(cx+x,14.4+Math.round(depth),hr.d);}
+   [[-13,-14],[-6,-17],[2,-18],[9,-16],[14,-12]].forEach(s=>{
+    P.tri(cx+s[0]-4,24+s[1]+5,cx+s[0]+4.4,24+s[1]+5,cx+s[0]+(s[0]>0?3:-2),24+s[1]-4.4,hr.b);});}
+  if(style==='bun'){P.ell(cx,4,7,6,hr.b);P.ell(cx-2.4,2,3.6,2.6,hr.l);}
+  if(style==='mohawk'){for(let i=0;i<8;i++)P.tri(cx-3+i*1.1,10,cx+1+i*1.1,10,cx-.6+i*1.1,0,hr.b);}
+  if(style==='curly'){for(let i=0;i<16;i++){const a=i/16*Math.PI*2;
+    P.ell(cx+Math.cos(a)*14.6,17+Math.sin(a)*9,5,4.6,i%3?hr.b:hr.l);}}
+  for(let x=-13;x<=8;x++)P.set(cx+x,8+Math.round(Math.abs(x+3)*.3),hr.l2);
+  P.strands(cx-16,cx+16,7,20,hr.l,hr.d2,7);
+  if(fem&&(style==='long'||style==='curly')){
+   [-1,1].forEach(s=>{for(let y=12;y<=54;y++){const wob=Math.sin(y*.4+s)*1.7;
+     const x0=cx+s*15.6+wob;
+     P.span(y,Math.min(x0,x0+s*5.4),Math.max(x0,x0+s*5.4),hr.b);
+     P.set(x0+s*5,y,hr.d2);P.set(x0+s*1.2,y,hr.l);}});}}
+ P.outline(PX_OUT);
+ return P.toCanvas();
+}
+const pxCache={};
+function pxKey(c){return[genderOf(c),skinOf(c),hairOf(c),outfitOf(c),eyeOf(c),c.hair||''].join('|');}
+function spriteCanvas(c,view,frame){
+ const k=pxKey(c)+'|'+view+'|'+frame;
+ if(!pxCache[k])pxCache[k]=pxSprite(c,view,frame);
+ return pxCache[k];}
+function portraitCanvas(c){
+ const k=pxKey(c)+'|portrait';
+ if(!pxCache[k])pxCache[k]=pxPortrait(c);
+ return pxCache[k];}
+function drawChar(ctx,x,y,s,c,dir,bob,frame){
+ /* detailed pixel sprite; s = scale unit, sprite is ~21*s tall */
+ const view=dir===0?'front':'side';
+ const img=spriteCanvas(c,view,frame||0);
+ const h=21*s,w=h*44/60;
+ ctx.save();ctx.imageSmoothingEnabled=false;
+ if(dir<0){ctx.translate(x+w,y+(bob||0)*s);ctx.scale(-1,1);
+  ctx.drawImage(img,0,0,w,h);}
+ else ctx.drawImage(img,x,y+(bob||0)*s,w,h);
  ctx.restore();
 }
 
@@ -546,8 +754,8 @@ function drawHero(){
  ctx.lineTo(lx-300,ly-235);ctx.lineTo(lx-300,ly-115);ctx.closePath();ctx.fill();
  ctx.fillStyle='#5a3a22';rr(ctx,lx-9,ly-40,18,40,8);ctx.fill();
  const bob=Math.sin(tt*2.6)*2;
- drawChar(ctx,W*.425,H*.565,5.4,story.charA,1,bob/5.4);
- drawChar(ctx,W*.425+92,H*.565,5.4,story.charB,-1,-bob/5.4);
+ drawChar(ctx,W*.425,H*.565,5.4,story.charA,1,bob/5.4,0);
+ drawChar(ctx,W*.425+92,H*.565,5.4,story.charB,-1,-bob/5.4,Math.sin(tt*5.4)>0?'wave':0);
  heartPath(ctx,W*.425+72,H*.5+Math.sin(tt*2)*6,34,'#ff4f86');
  for(let i=0;i<14;i++){const fx=(i*151+tt*16)%W,fy=H*.32+((i*53)%130)+Math.sin(tt*2+i)*9;
   ctx.fillStyle='rgba(255,230,140,.95)';ctx.beginPath();ctx.arc(fx,fy,2.6,0,7);ctx.fill();}
@@ -611,7 +819,9 @@ function charEditor(elId,key,nameFn){
  const c=story[key];if(!c.gender)c.gender=key==='charA'?'m':'f';
  const box=document.createElement('div');box.className='charBox';
  const cv=document.createElement('canvas');cv.width=170;cv.height=224;
- drawChar(cv.getContext('2d'),16,20,9.2,c,0,0);
+ (function(){const x=cv.getContext('2d');x.imageSmoothingEnabled=false;
+  x.drawImage(portraitCanvas(c),1,1,168,168);
+  x.drawImage(spriteCanvas(c,'front',0),57,158,56,64);})();
  const ref=document.createElement('img');ref.className='refPhoto';ref.alt='';
  if(charPhotos[key]){ref.src=charPhotos[key];ref.style.display='block';}
  const side=document.createElement('div');side.style.flex='1';side.style.minWidth='190px';
@@ -950,11 +1160,14 @@ function draw2D(){
   ctx.fillStyle='#5a3a22';rr(ctx,sx+11,sy+112,18,38,8);ctx.fill();
   heartPath(ctx,sx+20,sy+119,12,unlocked()?'#ffe66d':'#ff7aa2');})();
  (function(){const[sx,sy]=P(G.partner.x,G.partner.y);
-  drawChar(ctx,sx-14,sy-52,3.6,story.charB,-1,Math.sin(tt*2.4)*0.35);
+  drawChar(ctx,sx-14,sy-52,3.6,story.charB,0,Math.sin(tt*2.4)*0.35,
+   Math.sin(tt*5.4)>0?'wave':0);
   heartPath(ctx,sx+16,sy-66+Math.sin(tt*2.4)*4,17,'#ff7aa2');})();
  (function(){const[sx,sy]=P(G.player.x,G.player.y);
-  drawChar(ctx,sx-14,sy-40,3.6,story.charA,G.player.dir,
-   G.player.moving?Math.abs(Math.sin(G.player.bob))*0.5:0);})();
+  const pv=Math.abs(G.player.vy||0)>Math.abs(G.player.vx||0)?0:G.player.dir;
+  drawChar(ctx,sx-14,sy-40,3.6,story.charA,pv,
+   G.player.moving?Math.abs(Math.sin(G.player.bob))*0.5:0,
+   G.player.moving?(Math.floor(tt*8)%2)+1:0);})();
  for(let i=0;i<16;i++){const fx=(i*197+tt*22)%W,fy=(i*89)%H+Math.sin(tt*2+i)*10;
   ctx.fillStyle='rgba(255,230,140,.9)';ctx.beginPath();ctx.arc(fx,fy,2.2,0,7);ctx.fill();}
 }
@@ -992,7 +1205,7 @@ function plaidTexture(){
  x.strokeStyle='rgba(20,16,40,.6)';x.lineWidth=2;
  for(let i=16;i<=128;i+=32){x.beginPath();x.moveTo(i,0);x.lineTo(i,128);x.stroke();
   x.beginPath();x.moveTo(0,i);x.lineTo(128,i);x.stroke();}
- const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(2,2);tex.encoding=THREE.sRGBEncoding;return tex;}
+ const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(2,2);tex.magFilter=THREE.NearestFilter;tex.encoding=THREE.sRGBEncoding;return tex;}
 function knitTexture(){
  const cv=document.createElement('canvas');cv.width=cv.height=128;
  const x=cv.getContext('2d');x.fillStyle='#f4f1ec';x.fillRect(0,0,128,128);
@@ -1005,7 +1218,7 @@ function knitTexture(){
  for(let i=0;i<900;i++){x.fillStyle='rgba(120,90,80,'+(Math.random()*.12)+')';
   x.fillRect(Math.random()*128,Math.random()*128,1.4,1.4);}
  const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
- tex.repeat.set(8,5);tex.encoding=THREE.sRGBEncoding;return tex;}
+ tex.repeat.set(8,5);tex.magFilter=THREE.NearestFilter;tex.encoding=THREE.sRGBEncoding;return tex;}
 function hairTexture(){
  const cv=document.createElement('canvas');cv.width=128;cv.height=128;
  const x=cv.getContext('2d');x.fillStyle='#e9e2da';x.fillRect(0,0,128,128);
@@ -1014,7 +1227,7 @@ function hairTexture(){
   x.beginPath();x.moveTo(i,-4);
   x.bezierCurveTo(i+5,34,i-5,84,i+3,132);x.stroke();}
  const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
- tex.repeat.set(2,1);tex.encoding=THREE.sRGBEncoding;return tex;}
+ tex.repeat.set(2,1);tex.magFilter=THREE.NearestFilter;tex.encoding=THREE.sRGBEncoding;return tex;}
 function shade(hex,dl,ds){const c=new THREE.Color(hex);
  const hsl={};c.getHSL(hsl);c.setHSL(hsl.h,Math.max(0,Math.min(1,hsl.s+(ds||0))),
  Math.max(0,Math.min(1,hsl.l+dl)));return c;}
@@ -1058,7 +1271,7 @@ function faceTexture(c){
  const jg=x.createLinearGradient(0,96,0,128);
  jg.addColorStop(0,'rgba(120,60,50,0)');jg.addColorStop(1,'rgba(120,60,50,.30)');
  x.fillStyle=jg;x.fillRect(0,96,256,32);
- const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;return tex;}
+ const tex=new THREE.CanvasTexture(cv);tex.magFilter=THREE.NearestFilter;tex.encoding=THREE.sRGBEncoding;return tex;}
 function paintedTexture(kind){
  /* small hand-painted style textures, 64-bit era: rich color, soft
     blotches and shading baked in, bilinear-filtered like the N64 */
@@ -1092,272 +1305,42 @@ function paintedTexture(kind){
   for(let i=0;i<170;i++){x.fillStyle=['#cf6a96','#e98fb4','#f2a7c3','#c25a86'][i%4];
    x.beginPath();x.ellipse(rnd()*128,rnd()*128,4+rnd()*8,3+rnd()*5,rnd()*3,0,7);x.fill();}}
  const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
- tex.encoding=THREE.sRGBEncoding;return tex;}
+ tex.magFilter=THREE.NearestFilter;tex.encoding=THREE.sRGBEncoding;return tex;}
 
 function makeChar3D(c){
- /* 64-bit era character, realistic aspect: low-poly human proportions
-    (~6 heads tall), flat-shaded facets, painted textures (face, knit,
-    plaid, hair strands), rich colors and warm light. Female: long wavy
-    brown hair, cream off-shoulder sweater dress, gold hoops. Male:
-    wavy hair, burgundy sweater over plaid, necklaces, watch. */
+ /* HD-2D style: detailed pixel-art sprite billboard on the 3D island,
+    nearest-neighbor texture so every pixel stays crisp. */
  const fem=genderOf(c)==='f';
- const skinC=skinOf(c),hairC=hairOf(c),outC=outfitOf(c);
- const col=h=>new THREE.Color(h).convertSRGBToLinear();
- const M=(opts)=>new THREE.MeshStandardMaterial(Object.assign(
-  {roughness:.82,metalness:0,flatShading:true},opts||{}));
- const skin=M({map:faceTexture(c),roughness:.62});
- const skinPlain=M({color:col(skinC),roughness:.62});
- const skinShade=M({color:shade(skinC,-.08).convertSRGBToLinear(),roughness:.66});
- const hairTex=hairTexture();
- const hairM=M({map:hairTex,color:col(hairC),roughness:.58});
- const hairLight=M({map:hairTex,color:shade(hairC,.11).convertSRGBToLinear(),roughness:.55});
- const hairDark=M({map:hairTex,color:shade(hairC,-.09).convertSRGBToLinear(),roughness:.62});
- const knit=knitTexture();
- const outM=M({map:knit,color:col(outC),roughness:.94});
- const outDark=M({map:knit,color:shade(outC,-.08).convertSRGBToLinear(),roughness:.94});
- const jeans=M({color:col('#33415e'),roughness:.92});
- const jeansLight=M({color:col('#4a5a7d'),roughness:.92});
- const shoeM=M({color:col(fem?'#6e3348':'#2b2135'),roughness:.5});
- const soleM=M({color:col('#fff3e2'),roughness:.75});
- const gold=M({color:col('#e8b45a'),roughness:.3,metalness:.65});
- const plaid=M({map:plaidTexture(),roughness:.9});
- const g=new THREE.Group();const parts={};let meshCount=0;
- const add=(parent,mesh,x,y,z)=>{mesh.position.set(x||0,y||0,z||0);
-  mesh.castShadow=true;parent.add(mesh);meshCount++;return mesh;};
- const ell=(parent,m,x,y,z,rx,ry,rz)=>{const b=new THREE.Mesh(
-   new THREE.SphereGeometry(1,10,8),m);b.scale.set(rx,ry,rz);
-   return add(parent,b,x,y,z);};
- const ico=(parent,m,x,y,z,rx,ry,rz)=>{const b=new THREE.Mesh(
-   new THREE.IcosahedronGeometry(1,0),m);b.scale.set(rx,ry,rz);
-   return add(parent,b,x,y,z);};
- const cyl=(parent,m,x,y,z,rT,rB,h,seg)=>{const b=new THREE.Mesh(
-   new THREE.CylinderGeometry(rT,rB,h,seg||8),m);return add(parent,b,x,y,z);};
- const cone=(parent,m,x,y,z,r,h,seg)=>{const b=new THREE.Mesh(
-   new THREE.ConeGeometry(r,h,seg||8),m);return add(parent,b,x,y,z);};
- const lathe=(parent,m,profile,zScale)=>{
-  const pts=profile.map(p=>new THREE.Vector2(Math.max(.012,p[0]),p[1]));
-  const mesh=new THREE.Mesh(new THREE.LatheGeometry(pts,12),m);
-  mesh.scale.z=zScale||.74;return add(parent,mesh,0,0,0);};
- const sweep=(parent,m,points,r0,r1)=>{
-  const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(p[0],p[1],p[2])));
-  const seg=9,rad=7,pos=[],uv=[],idx=[];
-  let normal=new THREE.Vector3(0,0,1);
-  for(let i=0;i<=seg;i++){const t=i/seg,pt=curve.getPoint(t),tan=curve.getTangent(t).normalize();
-   if(Math.abs(tan.dot(normal))>.92)normal=new THREE.Vector3(1,0,0);
-   normal=normal.clone().sub(tan.clone().multiplyScalar(normal.dot(tan))).normalize();
-   const bin=new THREE.Vector3().crossVectors(tan,normal);
-   const r=r0+(r1-r0)*t;
-   for(let j=0;j<rad;j++){const a=j/rad*Math.PI*2;
-    const off=normal.clone().multiplyScalar(Math.cos(a)*r).add(bin.clone().multiplyScalar(Math.sin(a)*r));
-    pos.push(pt.x+off.x,pt.y+off.y,pt.z+off.z);uv.push(j/rad*2,t*3);}}
-  for(let i=0;i<seg;i++)for(let j=0;j<rad;j++){
-   const a=i*rad+j,b=a+rad,a1=i*rad+(j+1)%rad,b1=(i+1)*rad+(j+1)%rad;
-   idx.push(a,b,a1,b,b1,a1);}
-  const geo=new THREE.BufferGeometry();
-  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
-  geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
-  geo.setIndex(idx);geo.computeVertexNormals();
-  return add(parent,new THREE.Mesh(geo,m),0,0,0);};
- const ring=(parent,m,x,y,z,r,tube,zScale)=>{
-  const mesh=new THREE.Mesh(new THREE.TorusGeometry(r,tube,7,16),m);
-  mesh.rotation.x=Math.PI/2;mesh.scale.set(1,zScale||.74,1);
-  return add(parent,mesh,x,y,z);};
-
- /* ===== legs: thigh, knee, calf, ankle, shoe ===== */
- ['legL','legR'].forEach((k,i)=>{const sgn=i?1:-1;
-  const hip=new THREE.Group();hip.position.set(sgn*(fem?.095:.105),1.04,0);g.add(hip);
-  const legM=fem?skinPlain:jeans;
-  sweep(hip,legM,[[0,.05,0],[sgn*.01,-.26,.015],[0,-.52,0]],fem?.088:.098,fem?.058:.070);
-  const knee=new THREE.Group();knee.position.set(0,-.52,0);hip.add(knee);
-  ell(knee,legM,0,0,.01,fem?.060:.072,fem?.062:.074,fem?.062:.074);
-  sweep(knee,legM,[[0,.02,-.005],[0,-.22,-.028],[0,-.42,-.008]],fem?.064:.074,fem?.038:.050);
-  if(!fem)ring(knee,jeansLight,0,-.40,0,.052,.018,1);
-  ell(knee,skinPlain,0,-.46,0,.034,.040,.036);
-  ell(knee,soleM,0,-.505,.055,.062,.024,.140);
-  ell(knee,shoeM,0,-.475,.040,.058,.048,.126);
-  ell(knee,shoeM,0,-.485,.142,.052,.036,.052);
-  if(fem)ell(knee,shoeM,0,-.51,-.058,.040,.028,.036);
-  else ell(knee,M({color:col('#e8437c'),roughness:.6}),0,-.45,.10,.054,.018,.056);
-  parts[k]={hip:hip,knee:knee};});
-
- /* ===== torso: hips, waist, chest, shoulders ===== */
- const torso=new THREE.Group();torso.position.y=1.04;g.add(torso);parts.torso=torso;
- if(fem){
-  lathe(torso,outM,[[.308,-.40],[.298,-.28],[.262,-.12],[.202,.05],[.152,.22],
-   [.188,.35],[.236,.46],[.220,.55],[.192,.63]],.72);          /* sweater dress */
-  ring(torso,outDark,0,-.385,0,.292,.024,.72);
-  ring(torso,outDark,0,.615,0,.196,.034,.72);                   /* off-shoulder band */
-  [-1,1].forEach(s=>ell(torso,skinPlain,s*.215,.66,0,.090,.066,.078)); /* bare shoulders */
-  lathe(torso,skinPlain,[[.180,.58],[.178,.66],[.145,.74],[.098,.82]],.68);
- }else{
-  lathe(torso,jeans,[[.222,-.20],[.234,-.09],[.230,.02]],.76);
-  lathe(torso,outM,[[.248,-.10],[.242,.02],[.228,.18],[.242,.34],[.276,.47],
-   [.270,.57],[.215,.67],[.128,.725]],.74);                     /* sweater */
-  ring(torso,outDark,0,-.082,0,.244,.032,.74);
-  ring(torso,plaid,0,.695,.01,.112,.032,.8);                    /* plaid collar */
-  [-1,1].forEach(s=>{const v=cone(torso,plaid,s*.062,.60,.175,.052,.20,6);
-   v.rotation.x=Math.PI;v.rotation.z=s*.35;v.scale.z=.38;});    /* collar V */
-  [.60,.53,.46].forEach(y=>ell(torso,M({color:col('#e8e0d0')}),0,y,.205,.010,.010,.008));
-  [[.69,.46],[.69,.375]].forEach(([top,bot],i)=>{               /* necklaces */
-   sweep(torso,M({color:col('#3a2a4a'),roughness:.35,metalness:.5}),
-    [[-.10,top,.10],[-.13,(top+bot)/2,.185],[0,bot,.22],
-     [.13,(top+bot)/2,.185],[.10,top,.10]],.005,.005);
-   ell(torso,gold,0,bot-.024,.212,i?.027:.020,i?.035:.026,.015);
-   ell(torso,M({color:col('#8a4a3a'),roughness:.3}),0,bot-.024,.226,i?.013:.010,i?.018:.013,.008);});
- }
- sweep(torso,skinPlain,[[0,.64,-.01],[0,.76,0],[0,.87,.012]],.076,.062); /* neck */
-
- /* ===== arms ===== */
- ['armL','armR'].forEach((k,i)=>{const sgn=i?1:-1;
-  const sh=new THREE.Group();sh.position.set(sgn*(fem?.24:.26),.59,0);
-  const baseZ=sgn*(fem?.14:.11);sh.rotation.z=baseZ;torso.add(sh);
-  ell(sh,outM,-sgn*.015,.015,0,fem?.084:.092,fem?.090:.098,fem?.084:.092);
-  sweep(sh,outM,[[0,.03,0],[sgn*.026,-.17,.012],[sgn*.04,-.34,.022]],
-   fem?.082:.092,fem?.086:.074);
-  const el=new THREE.Group();el.position.set(sgn*.04,-.34,.022);
-  el.rotation.x=fem?-.40:-.32;sh.add(el);
-  ell(el,outM,0,0,0,.062,.062,.062);
-  if(fem){sweep(el,outM,[[0,.02,0],[sgn*.012,-.16,.018],[sgn*.016,-.295,.030]],.078,.060);
-   ring(el,outDark,sgn*.016,-.29,.030,.058,.020,1);}
-  else{sweep(el,plaid,[[0,.03,0],[sgn*.008,-.07,.010]],.072,.066);
-   sweep(el,skinPlain,[[sgn*.008,-.055,.010],[sgn*.014,-.19,.024],[sgn*.016,-.30,.034]],.052,.039);}
-  if(!fem&&i===0){ring(el,M({color:col('#5a3a22'),roughness:.5}),sgn*.016,-.268,.032,.043,.015,1);
-   const face=cyl(el,gold,sgn*.016,-.268,.078,.032,.032,.017,10);face.rotation.x=Math.PI/2;
-   const dial=cyl(el,M({color:col('#fff8ec')}),sgn*.016,-.268,.082,.025,.025,.018,10);
-   dial.rotation.x=Math.PI/2;}
-  const hand=new THREE.Group();hand.position.set(sgn*.016,-.31,.032);el.add(hand);
-  ell(hand,skinPlain,0,-.055,0,.046,.072,.028);                 /* palm+fingers mass */
-  ell(hand,skinPlain,0,-.125,.006,.040,.030,.024);              /* fingertips */
-  sweep(hand,skinPlain,[[-sgn*.038,-.045,.010],[-sgn*.056,-.085,.024]],.012,.009); /* thumb */
-  parts[k]={sh:sh,el:el,baseZ:baseZ};});
-
- /* ===== head: low-poly sculpted face, painted texture ===== */
- const head=new THREE.Group();head.position.y=.84;torso.add(head);parts.head=head;
- ell(head,skin,0,.30,-.01,fem?.205:.196,fem?.238:.232,fem?.200:.196);   /* cranium+face */
- ell(head,skinPlain,0,.115,.028,fem?.158:.150,fem?.150:.146,fem?.150:.144); /* jaw/cheeks */
- ell(head,skinPlain,0,.015,.055,.070,.052,.062);                        /* chin */
- [-1,1].forEach(s=>{ell(head,skinPlain,s*(fem?.192:.184),.215,-.005,.030,.056,.044);
-  ell(head,skinShade,s*(fem?.210:.202),.215,.010,.013,.032,.024);});
- if(fem)[-1,1].forEach(s=>{const hoop=new THREE.Mesh(
-   new THREE.TorusGeometry(.042,.009,7,16),gold);
-  hoop.rotation.y=Math.PI/2;add(head,hoop,s*.202,.115,0);});
- const eyeM=M({color:col(eyeOf(c)),roughness:.18});
- const darkM=M({color:col('#241430'),roughness:.35});
- const whiteM=M({color:col('#ffffff'),roughness:.2});
- parts.eyes=[];
- [-1,1].forEach(s=>{const eye=new THREE.Group();
-  eye.position.set(s*(fem?.082:.077),fem?.235:.245,0);head.add(eye);parts.eyes.push(eye);
-  ell(eye,whiteM,0,0,.158,fem?.058:.050,fem?.072:.061,.036);           /* almond white */
-  ell(eye,eyeM,0,-.004,.184,fem?.041:.035,fem?.053:.045,.027);         /* iris */
-  ell(eye,darkM,0,-.005,.202,fem?.022:.018,fem?.030:.026,.016);        /* pupil */
-  ell(eye,whiteM,-.013,.020,.208,.010,.010,.006);
-  ell(eye,whiteM,.015,-.026,.208,.006,.006,.005);
-  const lid=new THREE.Mesh(new THREE.TorusGeometry(fem?.054:.047,.0075,6,12,Math.PI),darkM);
-  lid.scale.y=1.18;lid.rotation.x=-.16;add(eye,lid,0,.010,.168);       /* lash line */
-  if(fem)for(let i=0;i<3;i++){const a=i/2;
-   sweep(eye,darkM,[[s*(.030+a*.020),.048-a*.036,.180],
-    [s*(.056+a*.024),.074-a*.038,.182]],.005,.0025);}
-  sweep(head,M({color:shade(hairC,-.05).convertSRGBToLinear(),roughness:.6}),
-   [[s*.024,fem?.345:.358,.172],[s*.076,fem?.372:.380,.184],
-    [s*.130,fem?.352:.362,.160]],fem?.013:.017,fem?.008:.011);});      /* brows */
- const nose=cone(head,skinPlain,0,.145,.205,.026,.075,7);              /* nose */
- nose.rotation.x=Math.PI/2+.35;nose.scale.x=.78;
- const lipM=M({color:col(fem?'#c94f78':'#a85a6e'),roughness:.5});
- ell(head,lipM,0,.062,.178,fem?.042:.036,fem?.016:.012,.020);           /* lips */
- ell(head,lipM,0,.040,.172,fem?.032:.027,fem?.013:.010,.017);
-
- /* ===== hair: faceted sculpted masses with strand texture ===== */
- const hair=new THREE.Group();head.add(hair);parts.hair=hair;
- const style=c.hair||(fem?'long':'short');
- if(style!=='bald'){
-  ell(hair,hairM,0,.395,-.075,fem?.228:.212,fem?.225:.210,fem?.216:.208); /* scalp cap */
-  ell(hair,hairDark,0,.315,-.105,fem?.216:.200,fem?.215:.200,fem?.185:.180);
- }
- if(style==='long'){
-  [-1,1].forEach(s=>{const sw=ell(hair,hairLight,s*.108,.505,.040,.135,.070,.122);
-   sw.rotation.z=s*-.45;sw.rotation.y=s*.25;});                          /* swept fringe */
-  ell(hair,hairDark,0,-.18,-.175,.262,.50,.145);                         /* back cascade */
-  [-1,1].forEach(s=>{
-   for(let i=0;i<4;i++){const y=.34-i*.30,z=.055-i*.045;
-    const lock=ell(hair,i%2?hairM:hairLight,s*(.225+((i%2)*.018)),y,z,
-     .082,.185,.078);lock.rotation.z=s*(i%2?.10:-.07);}                  /* wavy side locks */
-   const front=ell(hair,hairLight,s*.205,-.02,.125,.062,.30,.060);
-   front.rotation.z=s*.06;                                               /* front strand */
-   const tip=cone(hair,hairM,s*.235,-.62,-.06,.075,.34,7);
-   tip.rotation.x=Math.PI;});                                            /* cascade tip */
-  for(let i=0;i<5;i++){const x=-.16+i*.08;
-   const tip=cone(hair,i%2?hairM:hairDark,x,-.70-((i*29)%3)*.07,-.19,.070,.36,7);
-   tip.rotation.x=Math.PI;}
- }else if(style==='curly'){
-  for(let i=0;i<20;i++){const a=(i/19)*Math.PI*2,r=.185+((i*31)%4)*.016;
-   ico(hair,i%3?hairM:hairLight,Math.sin(a)*r,.46-Math.abs(Math.cos(a))*.09-((i*17)%3)*.03,
-    Math.cos(a)*r*.92-.04,.075,.075,.075);}
-  for(let i=0;i<10;i++){const a=(i/9-.5)*2.5;
-   ico(hair,i%2?hairLight:hairM,Math.sin(a)*.145,.585-Math.abs(a)*.045,
-    Math.cos(a)*.12-.035,.070,.070,.070);}
-  if(fem)[-1,1].forEach(s=>{for(let i=0;i<5;i++)
-   ico(hair,i%2?hairM:hairDark,s*(.228+Math.sin(i*1.7)*.022),.20-i*.18,-.03,.080,.086,.080);});
- }else if(style==='bun'){
-  const sw=ell(hair,hairLight,0,.545,.055,.175,.062,.125);sw.rotation.x=-.25;
-  ico(hair,hairM,0,.615,-.13,.132,.124,.132);
-  ico(hair,hairLight,-.045,.655,-.10,.078,.070,.078);
-  [-1,1].forEach(s=>sweep(hair,hairM,[[s*.185,.42,.05],[s*.21,.27,.06],[s*.20,.15,.04]],.027,.012));
- }else if(style==='mohawk'){
-  for(let i=0;i<7;i++){const z=.15-i*.058;
-   const spike=cone(hair,i%2?hairLight:hairM,0,.62-Math.abs(i-3)*.022,z,.055,.30,7);
-   spike.rotation.x=-.28;spike.scale.x=.55;}
-  [-1,1].forEach(s=>ell(hair,hairDark,s*.182,.34,-.03,.048,.145,.172));
- }else{ /* short wavy quiff */
-  for(let i=0;i<7;i++){const x=-.15+i*.05;
-   const tuft=ell(hair,i%3===0?hairLight:hairM,x,.565-Math.abs(i-3)*.014,.045,
-    .062,.088,.155);tuft.rotation.x=-.42;tuft.rotation.z=(i-3)*.07;}
-  const fringe=ell(hair,hairLight,0,.50,.125,.175,.058,.085);fringe.rotation.x=-.3;
-  [-1,1].forEach(s=>{
-   ell(hair,hairM,s*.202,.36,.02,.052,.150,.120);                        /* sides */
-   ell(hair,hairDark,s*.19,.34,-.10,.052,.140,.095);});
-  ell(hair,hairDark,0,.40,-.15,.192,.185,.122);                          /* back volume */
- }
- /* warm key + rim light travelling with the character */
- const key=new THREE.PointLight(0xffe2c4,.40,4.6);
- key.position.set(.7,2.45,1.15);g.add(key);
- const rim=new THREE.PointLight(0xffb7c9,.28,4.2);
- rim.position.set(-.85,2.25,-.9);g.add(rim);
- g.userData.parts=parts;
- g.userData.disney={gender:fem?'f':'m',meshes:meshCount,human:true,boxes:0,style:'64bit'};
- g.userData.style64=true;
+ const g=new THREE.Group();
+ const shadow=new THREE.Mesh(new THREE.CircleGeometry(.52,20),
+  new THREE.MeshBasicMaterial({color:0x2b1836,transparent:true,opacity:.32,depthWrite:false}));
+ shadow.rotation.x=-Math.PI/2;shadow.position.y=.03;g.add(shadow);
+ const textures={};
+ ['front','back','side'].forEach(view=>[0,1,2,'wave'].forEach(frame=>{
+  const tex=new THREE.CanvasTexture(spriteCanvas(c,view,frame));
+  tex.magFilter=THREE.NearestFilter;tex.minFilter=THREE.NearestFilter;
+  tex.encoding=THREE.sRGBEncoding;textures[view+'|'+frame]=tex;}));
+ const plane=new THREE.Mesh(new THREE.PlaneGeometry(1.62,2.21),
+  new THREE.MeshBasicMaterial({map:textures['front|0'],transparent:true,
+   alphaTest:.08,side:THREE.DoubleSide}));
+ plane.position.y=1.1;g.add(plane);
+ g.userData.pixel={gender:fem?'f':'m',plane,textures,style:'pixel',
+  frames:Object.keys(textures).length};
+ g.userData.stylePixel=true;
  return g;
 }
-function animateChar(ch,moving,phase,tt,wave){
- const p=ch.userData.parts;if(!p)return;
- /* blink */
- const blink=(tt%3.6)<.09?.10:1;
- if(p.eyes)p.eyes.forEach(e=>e.scale.y=blink);
- if(moving){const s=Math.sin(phase),cph=Math.cos(phase);
-  p.legL.hip.rotation.x=s*.58;p.legR.hip.rotation.x=-s*.58;
-  p.legL.knee.rotation.x=.12+Math.max(0,Math.sin(phase+2.35))*.85;
-  p.legR.knee.rotation.x=.12+Math.max(0,Math.sin(phase+Math.PI+2.35))*.85;
-  p.armL.sh.rotation.x=-s*.52;p.armR.sh.rotation.x=s*.52;
-  p.armL.sh.rotation.z=p.armL.baseZ;p.armR.sh.rotation.z=p.armR.baseZ;
-  p.armL.el.rotation.x=-.48-s*.22;p.armR.el.rotation.x=-.48+s*.22;
-  p.torso.position.y=1.04+Math.abs(cph)*.045;
-  p.torso.rotation.x=.065;p.torso.rotation.z=s*.040;p.torso.rotation.y=s*.085;
-  p.head.rotation.y=-s*.055;p.head.rotation.z=-s*.025;
-  if(p.hair){p.hair.rotation.x=.05+Math.abs(cph)*.035;p.hair.rotation.z=-s*.045;}}
- else{const br=Math.sin(tt*1.65);
-  p.legL.hip.rotation.x*=.82;p.legR.hip.rotation.x*=.82;
-  p.legL.knee.rotation.x*=.82;p.legR.knee.rotation.x*=.82;
-  p.torso.position.y=1.04+br*.010;p.torso.rotation.x=br*.012;
-  p.torso.rotation.z=Math.sin(tt*.8)*.014;p.torso.rotation.y=Math.sin(tt*.55)*.05;
-  p.armL.sh.rotation.x=br*.055;p.armL.sh.rotation.z=p.armL.baseZ+br*.018;
-  p.armL.el.rotation.x=-.52+br*.05;p.armL.el.rotation.z=.16;
-  if(wave){p.armR.sh.rotation.z=-2.62;p.armR.sh.rotation.x=-.12;
-   p.armR.el.rotation.x=-.25;p.armR.el.rotation.z=Math.sin(tt*5.4)*.42;}
-  else{p.armR.sh.rotation.x=-br*.055;p.armR.sh.rotation.z=p.armR.baseZ-br*.018;
-   p.armR.el.rotation.x=-.52-br*.05;p.armR.el.rotation.z=-.16;}
-  p.head.rotation.y=Math.sin(tt*.6)*.13;
-  p.head.rotation.z=Math.sin(tt*.83)*.035;
-  if(p.hair){p.hair.rotation.x=Math.sin(tt*1.65+ .6)*.016;
-   p.hair.rotation.z=Math.sin(tt*.9)*.020;}}
+function animateChar(ch,moving,phase,tt,wave,view){
+ const p=ch.userData.pixel;if(!p)return;
+ const frame=moving?(Math.sin(phase)>0?1:2):(wave?(Math.sin(tt*5.4)>0?'wave':0):0);
+ const tex=p.textures[(view||'front')+'|'+frame]||p.textures['front|0'];
+ if(p.plane.material.map!==tex){p.plane.material.map=tex;
+  p.plane.material.needsUpdate=true;}
+ p.plane.scale.x=(view==='side'&&ch.userData.flip)?-1:1;
+ p.plane.position.y=1.1+(moving?Math.abs(Math.cos(phase))*.07:Math.sin(tt*1.65)*.02);
+ /* billboard toward the camera */
+ if(T&&T.camera){const wp=new THREE.Vector3();ch.getWorldPosition(wp);
+  p.plane.rotation.y=Math.atan2(T.camera.position.x-wp.x,
+   T.camera.position.z-wp.z)-ch.rotation.y;}
 }
 
 function buildIsland3D(){
@@ -1601,8 +1584,8 @@ function buildDynamic3D(){
  T.partner3d=makeChar3D(story.charB);dyn.add(T.partner3d);
  const pp=W3(G.partner.x,G.partner.y);
  T.partner3d.position.set(pp.x+.5,groundH(pp.x+.5,pp.z+.5),pp.z+.5);
- T.partner3d.rotation.y=.25;
- const pHeart=heartMesh(.3,'#ff7aa2');pHeart.position.y=2.48;T.partner3d.add(pHeart);T.partnerHeart=pHeart;
+ T.partner3d.rotation.y=0;
+ const pHeart=heartMesh(.3,'#ff7aa2');pHeart.position.y=2.42;T.partner3d.add(pHeart);T.partnerHeart=pHeart;
  /* memories: pedestal + floating photo frame + light pillar */
  T.mem3d=G.memories.map(m=>{const p=W3(m.x,m.y),x=p.x+.5,z=p.z+.5,y=groundH(x,z);
   const grp=new THREE.Group();
@@ -1662,8 +1645,9 @@ function init3D(){
  if(!window.THREE)return false;
  try{
   const holder=document.getElementById('game3d');
-  const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5)); /* 64-bit crispness */
+  const renderer=new THREE.WebGLRenderer({antialias:false,powerPreference:'high-performance'});
+  renderer.setPixelRatio(.62); /* chunky pixel-art island */
+  renderer.domElement.style.imageRendering='pixelated';
   renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;
   renderer.outputEncoding=THREE.sRGBEncoding;
   renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.07;
@@ -1705,13 +1689,13 @@ function render3D(){
  const p=W3(G.player.x,G.player.y),px=p.x+.5,pz=p.z+.5,py=groundH(px,pz);
  if(G.player.moving)walkPhase+=dt*9.5;
  T.player3d.position.set(px,py,pz);
- let targetRot=G.player.face,cur=T.player3d.rotation.y;
- let diff=((targetRot-cur+Math.PI*3)%(Math.PI*2))-Math.PI;
- T.player3d.rotation.y=cur+diff*Math.min(1,dt*11);
- animateChar(T.player3d,G.player.moving,walkPhase,tt,false);
- animateChar(T.partner3d,false,0,tt+2,pr>.35);
+ const pvx=G.player.vx||0,pvy=G.player.vy||0;
+ const pview=!G.player.moving?'front':Math.abs(pvy)>Math.abs(pvx)?(pvy>0?'front':'back'):'side';
+ T.player3d.userData.flip=pvx<0;
+ animateChar(T.player3d,G.player.moving,walkPhase,tt,false,pview);
+ animateChar(T.partner3d,false,0,tt+2,pr>.35,'front');
  T.partnerHeart.rotation.y=tt*2.2;
- T.partnerHeart.position.y=2.48+Math.sin(tt*2.4)*.09;
+ T.partnerHeart.position.y=2.42+Math.sin(tt*2.4)*.09;
  /* camera follow */
  const camTarget=new THREE.Vector3(px,py+5.7,pz+8.4);
  T.camPos.lerp(camTarget,1-Math.pow(.0018,dt));
@@ -1805,7 +1789,7 @@ if(location.search.includes('test=1')){
   document.getElementById('btnDemo').click();
   ok('demo opens game',document.getElementById('scr-game').classList.contains('on')&&!!G);
   ok('3d running or honest 2d fallback',mode3d===true||document.getElementById('game').style.display!=='none');
-  if(mode3d){ok('3d chars built',!!T.player3d&&!!T.partner3d&&T.player3d.children.length>=3);
+  if(mode3d){ok('3d chars built',!!T.player3d&&!!T.partner3d&&T.player3d.children.length>=2);
    ok('constellation stars = memories',T.constel.stars.length===G.memories.length);
    ok('lanterns 3d built',T.lant3d.length===3&&T.mem3d.length===G.memories.length);}
   ok('world has memories/hearts/lanterns',G.memories.length===4&&G.hearts.length===5&&G.lanterns.length===3);
@@ -1845,7 +1829,7 @@ if(location.search.includes('test=1')){
   ok('share link generated',document.getElementById('shareLink').textContent.includes('#g='));
   const code=document.getElementById('shareLink').textContent.split('#g=')[1];
   ok('share link decodes to story',decodeStory(code).b===story.b&&decodeStory(code).ending==='proposal');
-  /* 64-bit characters + transformation engine */
+  /* pixel-art characters + transformation engine */
   ok('demo genders m/f',demoStory().charA.gender==='m'&&demoStory().charB.gender==='f');
   ok('transform prompt stored verbatim',TRANSFORM_PROMPT.includes('STRICTLY preserving the original face identity')&&TRANSFORM_PROMPT.includes('Disney/Pixar 3D style'));
   ok('prompt shown in creator',document.getElementById('aiPrompt').value===TRANSFORM_PROMPT);
@@ -1863,9 +1847,21 @@ if(location.search.includes('test=1')){
    ok('photo engine reads skin',r.skin==='#f7c9a0');
    ok('photo engine reads hair',r.hair==='#5a3a22');
    ok('photo engine reads outfit',r.outfit==='#7a2436');})();
-  if(mode3d){ok('64-bit chars detailed',T.player3d.userData.disney.meshes>55&&T.partner3d.userData.disney.meshes>55);
-   ok('64-bit low-poly flat-shaded human chars',[T.player3d,T.partner3d].every(ch=>{let boxes=0,flat=0,tot=0;ch.traverse(o=>{if(o.geometry&&o.geometry.type==='BoxGeometry')boxes++;if(o.material&&o.material.flatShading!==undefined){tot++;if(o.material.flatShading)flat++;}});return boxes===0&&ch.userData.disney.human===true&&ch.userData.style64===true&&flat===tot;}));
-   ok('64-bit genders in 3d',T.player3d.userData.disney.gender==='m'&&T.partner3d.userData.disney.gender==='f');}
+  (function(){const cols=cv=>{const d=cv.getContext('2d').getImageData(0,0,cv.width,cv.height).data;
+    const set=new Set();let filled=0;
+    for(let i=0;i<d.length;i+=4){if(d[i+3]>0){filled++;set.add(d[i]+','+d[i+1]+','+d[i+2]);}}
+    return{filled,colors:set.size};};
+   const f=cols(spriteCanvas(story.charB,'front',0)),b=cols(spriteCanvas(story.charB,'back',0)),
+     sd=cols(spriteCanvas(story.charA,'side',1)),po=cols(portraitCanvas(story.charB));
+   ok('pixel sprite detailed (colors+fill)',f.colors>24&&f.filled>900);
+   ok('pixel back/side views built',b.filled>900&&sd.filled>700);
+   ok('pixel portrait detailed',po.colors>30&&po.filled>2000);
+   ok('pixel views differ',spriteCanvas(story.charB,'front',0).toDataURL()!==spriteCanvas(story.charB,'back',0).toDataURL());
+   ok('walk frames differ',spriteCanvas(story.charA,'side',1).toDataURL()!==spriteCanvas(story.charA,'side',2).toDataURL());})();
+  if(mode3d){ok('pixel chars in 3d island',T.player3d.userData.stylePixel===true&&T.partner3d.userData.stylePixel===true);
+   ok('pixel genders in 3d',T.player3d.userData.pixel.gender==='m'&&T.partner3d.userData.pixel.gender==='f');
+   ok('pixel textures nearest + frames',T.player3d.userData.pixel.frames===12&&
+    T.player3d.userData.pixel.plane.material.map.magFilter===THREE.NearestFilter);}
  }catch(e){R.push('FAIL exception '+e.message);}
  const el=document.getElementById('test-results');
  el.style.display='block';el.textContent=R.join('\n')+'\nTOTAL '+R.filter(r=>r.startsWith('PASS')).length+'/'+R.length;
