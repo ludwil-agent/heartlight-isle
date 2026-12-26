@@ -1,8 +1,8 @@
 # Heartlight Isle 💡💗
 
-**Turn your love story into a 3D island game.**
+**Turn your love story into a 64-bit island game.**
 
-Send your photos, tell your story, and the one you love explores a sunset island in 3D, finds your memories hidden at glowing spots under a growing constellation, collects hearts, solves the lanterns’ order — and reads your letter at the top of the lighthouse.
+Send your photos, tell your story, and the one you love explores a sunset island in rich 64-bit style, finds your memories hidden at glowing spots under a growing constellation, collects hearts, solves the lanterns’ order — and reads your letter at the top of the lighthouse.
 
 ▶ **Play / create:** https://ludwil-agent.github.io/heartlight-isle/
 
@@ -12,7 +12,7 @@ Send your photos, tell your story, and the one you love explores a sunset island
 ## How it works
 
 1. **The couple** — names and the day the story began (the ending shows your days together).
-2. **Disney-style 3D characters** — confirm female or male, upload a photo, and the **transformation engine** reads its skin, hair and outfit colors in your browser, dressing a Disney-style 3D character right beside your photo: big expressive eyes with sparkles and lashes, rosy cheeks, voluminous wavy hair, detailed outfits (off-shoulder sweater dress with gold hoops / sweater over a plaid collar with necklaces and a watch). Fine-tune skin, hair, eye color and outfit anytime. Nothing is uploaded anywhere.
+2. **64-bit characters** — confirm female or male, upload a photo, and the **transformation engine** reads its skin, hair and outfit colors in your browser, dressing a 64-bit character right beside your photo: late-80s/64-bit low-poly with human proportions and a realistic aspect, painted textures and rich colors (long wavy hair and cream off-shoulder sweater dress with gold hoops / burgundy sweater over a plaid collar with necklaces). Fine-tune skin, hair, eye color and outfit anytime. Nothing is uploaded anywhere.
 3. **Memories** — up to 8 milestones, each with photo, date and story, hidden at glowing spots on the island.
 4. **The lighthouse letter** — the final treasure, delivered when the island is complete. Choose the ending: the letter, a proposal 💍, or vows renewed 💞.
 
@@ -20,8 +20,8 @@ The whole story travels **inside the gift link** (photos are compressed in the b
 
 ## The game
 
-- Explorable 3D island (Three.js, original scene in code): sunset that deepens into a starry dusk as you progress, animated sea, lighthouse with a rotating beam, blossom trees, fireflies and falling petals
-- Adult, romantic Disney-style characters with walk animation; your partner waits by the lighthouse, waving
+- Explorable 64-bit island (Three.js, original scene in code): faceted low-poly island with rich colors, sunset that deepens into a starry dusk as you progress, deep animated sea, striped lighthouse with a rotating beam, blossom trees, a pier with a little boat, distant islands, fireflies and falling petals
+- Adult, romantic 64-bit characters (~6 heads tall, flat-shaded, painted textures) with walk animation; your partner waits by the lighthouse, waving
 - Move with WASD / arrow keys or the touch joystick; interact with `E` or the 💗 button
 - Quests with a little challenge: find every memory 📸 (each lights a star in your heart-shaped constellation ✨), collect 5 hearts 💗, light the 3 lanterns 🏮 in the fireflies’ order (the clue stone 🌙 → ⭐ → 💗 helps)
 - A lookout telescope 🔭 to revisit found memories, petal rain on big moments, and a chosen ending: letter, proposal or renewed vows
@@ -45,12 +45,12 @@ The engine's specification, stored verbatim in the code (`TRANSFORM_PROMPT`) and
 ## Honest limits
 
 - Photos make the link longer; very photo-heavy stories can exceed what some chat apps accept — the app warns you, and removing a photo or two fixes it. The QR code is generated in the browser for links up to a safe size.
-- The transformation engine today runs **free in the browser**: it reads the photo's colors and dresses the Disney-style character — similar in style and colors, not an identical AI portrait. The owner's exact transformation prompt is stored in the code and shown in the creator; with the owner's own image-AI key (optional field, off by default, nothing sent anywhere today) that prompt can run for real in a future version.
+- The transformation engine today runs **free in the browser**: it reads the photo's colors and dresses the 64-bit character — similar in style and colors, not an identical AI portrait. The owner's exact transformation prompt is stored in the code and shown in the creator; with the owner's own image-AI key (optional field, off by default, nothing sent anywhere today) that prompt can run for real in a future version.
 - Everything runs locally in the browser; whoever has the link can play that island, so send it only to your person. 💌
 
 ## Tech
 
-`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (43 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link, plus Disney characters and the photo transformation engine reading a synthetic portrait's skin/hair/outfit colors; `?test=1&mode=2d` covers the 2D fallback, 37 checks).
+`index.html` plus vendored `three.min.js` (Three.js r128, MIT) and `qrcode.min.js` — no CDN dependency, so the gift link keeps working. WebAudio music, story encoded in the URL hash. Self-test with `?test=1` (43 checks: i18n parity, link/ending roundtrip, simulated clicks through demo → clue stone → lookout → memory/star → heart → lantern order puzzle → lighthouse → letter → proposal ending → share link, plus 64-bit low-poly flat-shaded human characters and the photo transformation engine reading a synthetic portrait's skin/hair/outfit colors; `?test=1&mode=2d` covers the 2D fallback, 37 checks).
 
 ## License & brand
 

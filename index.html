@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Heartlight Isle — turn your love story into a 3D island game</title>
-<meta name="description" content="Create a romantic 3D island game from your love story: photos, memories, a lighthouse and a letter. Send it by link or QR code. Free, in your browser.">
+<title>Heartlight Isle — turn your love story into a 64-bit island game</title>
+<meta name="description" content="Create a romantic 64-bit island game from your love story: photos, memories, a lighthouse and a letter. Send it by link or QR code. Free, in your browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 <script src="qrcode.min.js"></script>
@@ -254,9 +254,9 @@ footer{text-align:center;color:#fff;font-weight:800;padding:24px;text-shadow:0 1
 'use strict';
 /* ===== i18n ===== */
 const I18N={
-en:{hero1:'Your love story,',hero2:'as a 3D island game',heroSub:'Send your photos, tell your story, and the one you love explores a sunset island in 3D, finds your memories under a growing constellation, and reads your letter at the top of the lighthouse.',create:'💌 Create our island',demo:'▶ Play the demo',freeNote:'Free · in your browser · send by link or QR code · no account',c1t:'Your photos become memories',c1p:'Each photo and milestone hides somewhere on the island — and lights a star in your constellation.',c2t:'Disney-style 3D characters',c2p:'Upload a photo and the transformation engine reads its colors to dress a Disney-style 3D character — big expressive eyes, wavy hair, detailed outfit.',c3t:'A letter at the lighthouse',c3p:"Collect hearts, solve the lanterns' order, unlock the lighthouse and deliver your letter.",c4t:'One link is the gift',c4p:'The whole story travels inside the link — or print the QR code on a card.',crTitle:'1 · The couple',yourName:'Your name',partnerName:'Their name',startDate:'The day your story began',chTitle:'2 · The characters',chHint:'Upload a photo and the transformation engine reads its skin, hair and outfit colors, dressing a Disney-style 3D character right beside your photo. Confirm female or male, then fine-tune anything you like.',memTitle:'3 · Memories on the island',memHint:"Each memory hides at a glowing spot: a photo, a date and the story of that day — and each one lights a star in the couple's constellation. Three to six memories make a lovely island.",addMem:'+ Add a memory',letTitle:'4 · The lighthouse letter',letHint:'The final treasure. Write what you would say at the top of the lighthouse, under the stars.',endingQ:'How does the island end?',endLetter:'💌 With the letter',endProposal:'💍 With a proposal',endRenewal:'💞 With vows renewed',preview:'▶ Preview the game',makeLink:'💌 Make my gift link',back:'← Back',restart:'↺ Restart island',controls:'Move with WASD / arrow keys or the joystick · press E or 💗 to interact',shareTitle:'Your gift is ready 💌',shareHint:'Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…',copy:'📋 Copy link',playMine:'▶ Play it myself',editMore:'✏️ Keep editing',keep:'Keep exploring 💗',again:'↺ Play again',makeMine:'💌 Make one for someone',foot:'a tiny gift, made with love',skin:'Skin tone',hair:'Hair',hairColor:'Hair color',outfit:'Outfit',photoRef:'📷 Photo reference',memT:'Memory title',memD:'Date',memTxt:'What happened that day?',memPhoto:'📷 Photo of this memory',remove:'Remove',questMem:'Find the glowing memories 📸',questHeart:'Collect the hearts 💗',questLant:'Light the lanterns in the fireflies’ order 🏮✨',questLight:'Go to the lighthouse 💡',promptMem:'💗 Open this memory',promptLant:'🏮 Light this lantern',promptLight:'💡 Enter the lighthouse',promptClue:'🪨 Read the clue stone',promptLook:'🔭 Look through the telescope',locked:'The lighthouse is waiting… finish the island first 💗',copied:'Link copied! 💌',longWarn:'This link is long because of the photos. It still works, but if a chat app cuts it, remove a photo or two and generate again.',days:'days of us',since:'together since',letterFor:'A letter for you,',needNames:'Give the couple their names first 💗',needMem:'Add at least one memory 📸',needLetter:'Write the lighthouse letter 💌',madeFor:'💌 Someone made this island for you',heartGot:'💗 Heart collected!',lantLit:'🏮 Lantern lit!',lantWrong:'✨ The fireflies gather elsewhere… follow their order',clueText:'🪨 Carved in the stone: 🌙 → ⭐ → 💗 — light the lanterns in this order.',allDone:'✨ The lighthouse door glows open…',starLit:'✨ A star lit up in your constellation',lookTitle:'The lookout',lookNext:'Next memory →',lookEmpty:'Through the telescope you see the whole island… find a memory and it will shine from here. 🔭',lookOf:'Memory',of:'of',endProposalTxt:'💍 And then, under the lighthouse light and your constellation, came the question that changes everything…',endRenewalTxt:'💞 And there, under your constellation, the promise was made all over again — deeper than the first time.',gender:'Character',female:'♀ Female',male:'♂ Male',eyeColor:'Eye color',transform:'✨ Transform from photo',transforming:'✨ Reading your photo…',transformed:'✨ Transformed! Colors read from your photo — fine-tune anything.',aiTitle:'✨ Transformation engine — the Disney-style prompt',aiHint:"Today the engine runs free in your browser: it reads the photo's skin, hair and outfit colors and dresses the 3D Disney-style character beside your photo. With the owner's own image-AI key, this exact prompt will run for real in a future version — the field below stays off and nothing is sent anywhere.",aiKey:"Owner's image-AI key (optional, off)",aiPrompt:'The transformation prompt',fallback:'This device could not run the 3D island, so here is the gentle 2D version 💗'},
-pt:{hero1:'A história de vocês,',hero2:'num jogo de ilha em 3D',heroSub:'Mande as fotos, conte a história, e quem você ama explora uma ilha ao pôr do sol em 3D, encontra as lembranças sob uma constelação que cresce e lê sua carta no alto do farol.',create:'💌 Criar nossa ilha',demo:'▶ Jogar a demonstração',freeNote:'Grátis · no navegador · envie por link ou QR Code · sem conta',c1t:'Suas fotos viram lembranças',c1p:'Cada foto e cada marco se esconde num cantinho da ilha — e acende uma estrela na constelação de vocês.',c2t:'Personagens 3D estilo Disney',c2p:'Suba uma foto e o motor de transformação lê as cores dela para vestir um personagem 3D estilo Disney — olhos grandes e expressivos, cabelo ondulado, roupa detalhada.',c3t:'Uma carta no farol',c3p:'Colete corações, descubra a ordem das lanternas, abra o farol e entregue sua carta.',c4t:'Um link é o presente',c4p:'A história inteira viaja dentro do link — ou imprima o QR Code num cartão.',crTitle:'1 · O casal',yourName:'Seu nome',partnerName:'Nome dela/dele',startDate:'O dia em que a história começou',chTitle:'2 · Os personagens',chHint:'Suba uma foto e o motor de transformação lê as cores de pele, cabelo e roupa dela, vestindo um personagem 3D estilo Disney bem ao lado da sua foto. Confirme feminino ou masculino e ajuste o que quiser.',memTitle:'3 · Lembranças na ilha',memHint:'Cada lembrança se esconde num ponto brilhante: foto, data e a história daquele dia — e cada uma acende uma estrela na constelação do casal. De três a seis lembranças fazem uma ilha linda.',addMem:'+ Adicionar lembrança',letTitle:'4 · A carta do farol',letHint:'O tesouro final. Escreva o que você diria no alto do farol, sob as estrelas.',endingQ:'Como a ilha termina?',endLetter:'💌 Com a carta',endProposal:'💍 Com um pedido',endRenewal:'💞 Com renovação de votos',preview:'▶ Testar o jogo',makeLink:'💌 Gerar meu link presente',back:'← Voltar',restart:'↺ Reiniciar a ilha',controls:'Ande com WASD / setas ou o joystick · aperte E ou 💗 para interagir',shareTitle:'Seu presente está pronto 💌',shareHint:'Mande este link para quem você ama — a ilha inteira viaja dentro dele. Ou imprima o QR Code num cartão, numa tábua, numa caneca…',copy:'📋 Copiar link',playMine:'▶ Jogar eu mesmo',editMore:'✏️ Continuar editando',keep:'Continuar explorando 💗',again:'↺ Jogar de novo',makeMine:'💌 Fazer um para alguém',foot:'um presentinho, feito com amor',skin:'Tom de pele',hair:'Cabelo',hairColor:'Cor do cabelo',outfit:'Roupa',photoRef:'📷 Foto de referência',memT:'Título da lembrança',memD:'Data',memTxt:'O que aconteceu naquele dia?',memPhoto:'📷 Foto desta lembrança',remove:'Remover',questMem:'Encontre as lembranças brilhantes 📸',questHeart:'Colete os corações 💗',questLant:'Acenda as lanternas na ordem dos vaga-lumes 🏮✨',questLight:'Vá até o farol 💡',promptMem:'💗 Abrir esta lembrança',promptLant:'🏮 Acender esta lanterna',promptLight:'💡 Entrar no farol',promptClue:'🪨 Ler a pedra da pista',promptLook:'🔭 Olhar pelo telescópio',locked:'O farol está esperando… termine a ilha primeiro 💗',copied:'Link copiado! 💌',longWarn:'Este link ficou longo por causa das fotos. Funciona, mas se o aplicativo cortar, tire uma foto ou duas e gere de novo.',days:'dias de nós',since:'juntos desde',letterFor:'Uma carta para você,',needNames:'Dê os nomes do casal primeiro 💗',needMem:'Adicione pelo menos uma lembrança 📸',needLetter:'Escreva a carta do farol 💌',madeFor:'💌 Alguém fez esta ilha para você',heartGot:'💗 Coração coletado!',lantLit:'🏮 Lanterna acesa!',lantWrong:'✨ Os vaga-lumes se juntam em outro lugar… siga a ordem deles',clueText:'🪨 Esculpido na pedra: 🌙 → ⭐ → 💗 — acenda as lanternas nesta ordem.',allDone:'✨ A porta do farol se abre brilhando…',starLit:'✨ Uma estrela acendeu na constelação de vocês',lookTitle:'O mirante',lookNext:'Próxima lembrança →',lookEmpty:'Pelo telescópio você vê a ilha inteira… encontre uma lembrança e ela vai brilhar daqui. 🔭',lookOf:'Lembrança',of:'de',endProposalTxt:'💍 E então, sob a luz do farol e a constelação de vocês, veio a pergunta que muda tudo…',endRenewalTxt:'💞 E ali, sob a constelação de vocês, a promessa foi feita de novo — mais profunda que a primeira vez.',gender:'Personagem',female:'♀ Feminino',male:'♂ Masculino',eyeColor:'Cor dos olhos',transform:'✨ Transformar da foto',transforming:'✨ Lendo sua foto…',transformed:'✨ Transformado! Cores lidas da sua foto — ajuste o que quiser.',aiTitle:'✨ Motor de transformação — o prompt estilo Disney',aiHint:'Hoje o motor roda grátis no seu navegador: lê as cores de pele, cabelo e roupa da foto e veste o personagem 3D estilo Disney ao lado da sua foto. Com a chave de IA de imagem do dono, este prompt exato vai rodar de verdade numa versão futura — o campo abaixo fica desligado e nada é enviado para lugar nenhum.',aiKey:'Chave de IA de imagem do dono (opcional, desligada)',aiPrompt:'O prompt de transformação',fallback:'Este aparelho não conseguiu rodar a ilha em 3D, então aqui está a versão 2D 💗'},
-es:{hero1:'Su historia de amor,',hero2:'en un juego de isla en 3D',heroSub:'Envía tus fotos, cuenta tu historia, y la persona que amas explora una isla al atardecer en 3D, encuentra tus recuerdos bajo una constelación que crece y lee tu carta en lo alto del faro.',create:'💌 Crear nuestra isla',demo:'▶ Jugar la demo',freeNote:'Gratis · en tu navegador · envía por enlace o código QR · sin cuenta',c1t:'Tus fotos se vuelven recuerdos',c1p:'Cada foto y cada momento se esconde en un rincón de la isla — y enciende una estrella en su constelación.',c2t:'Personajes 3D estilo Disney',c2p:'Sube una foto y el motor de transformación lee sus colores para vestir un personaje 3D estilo Disney — ojos grandes y expresivos, pelo ondulado, ropa detallada.',c3t:'Una carta en el faro',c3p:'Colecciona corazones, descubre el orden de las linternas, abre el faro y entrega tu carta.',c4t:'Un enlace es el regalo',c4p:'Toda la historia viaja dentro del enlace — o imprime el QR en una tarjeta.',crTitle:'1 · La pareja',yourName:'Tu nombre',partnerName:'Su nombre',startDate:'El día en que empezó su historia',chTitle:'2 · Los personajes',chHint:'Sube una foto y el motor de transformación lee los colores de piel, pelo y ropa, vistiendo un personaje 3D estilo Disney justo al lado de tu foto. Confirma femenino o masculino y ajusta lo que quieras.',memTitle:'3 · Recuerdos en la isla',memHint:'Cada recuerdo se esconde en un punto brillante: foto, fecha y la historia de ese día — y cada uno enciende una estrella en la constelación de la pareja. De tres a seis recuerdos hacen una isla hermosa.',addMem:'+ Añadir un recuerdo',letTitle:'4 · La carta del faro',letHint:'El tesoro final. Escribe lo que dirías en lo alto del faro, bajo las estrellas.',endingQ:'¿Cómo termina la isla?',endLetter:'💌 Con la carta',endProposal:'💍 Con una propuesta',endRenewal:'💞 Con votos renovados',preview:'▶ Probar el juego',makeLink:'💌 Crear mi enlace regalo',back:'← Volver',restart:'↺ Reiniciar la isla',controls:'Muévete con WASD / flechas o el joystick · pulsa E o 💗 para interactuar',shareTitle:'Tu regalo está listo 💌',shareHint:'Envía este enlace a quien amas — toda la isla viaja dentro. O imprime el QR en una tarjeta, una tabla, una taza…',copy:'📋 Copiar enlace',playMine:'▶ Jugarlo yo',editMore:'✏️ Seguir editando',keep:'Seguir explorando 💗',again:'↺ Jugar otra vez',makeMine:'💌 Hacer uno para alguien',foot:'un regalito, hecho con amor',skin:'Tono de piel',hair:'Pelo',hairColor:'Color del pelo',outfit:'Ropa',photoRef:'📷 Foto de referencia',memT:'Título del recuerdo',memD:'Fecha',memTxt:'¿Qué pasó ese día?',memPhoto:'📷 Foto de este recuerdo',remove:'Quitar',questMem:'Encuentra los recuerdos brillantes 📸',questHeart:'Colecciona los corazones 💗',questLant:'Enciende las linternas en el orden de las luciérnagas 🏮✨',questLight:'Ve al faro 💡',promptMem:'💗 Abrir este recuerdo',promptLant:'🏮 Encender esta linterna',promptLight:'💡 Entrar al faro',promptClue:'🪨 Leer la piedra de la pista',promptLook:'🔭 Mirar por el telescopio',locked:'El faro está esperando… termina la isla primero 💗',copied:'¡Enlace copiado! 💌',longWarn:'Este enlace es largo por las fotos. Funciona, pero si la app lo corta, quita una foto o dos y genera de nuevo.',days:'días de nosotros',since:'juntos desde',letterFor:'Una carta para ti,',needNames:'Primero pon los nombres de la pareja 💗',needMem:'Añade al menos un recuerdo 📸',needLetter:'Escribe la carta del faro 💌',madeFor:'💌 Alguien hizo esta isla para ti',heartGot:'💗 ¡Corazón coleccionado!',lantLit:'🏮 ¡Linterna encendida!',lantWrong:'✨ Las luciérnagas se juntan en otro lugar… sigue su orden',clueText:'🪨 Tallado en la piedra: 🌙 → ⭐ → 💗 — enciende las linternas en este orden.',allDone:'✨ La puerta del faro se abre brillando…',starLit:'✨ Una estrella se encendió en su constelación',lookTitle:'El mirador',lookNext:'Siguiente recuerdo →',lookEmpty:'Por el telescopio ves toda la isla… encuentra un recuerdo y brillará desde aquí. 🔭',lookOf:'Recuerdo',of:'de',endProposalTxt:'💍 Y entonces, bajo la luz del faro y su constelación, llegó la pregunta que lo cambia todo…',endRenewalTxt:'💞 Y allí, bajo su constelación, la promesa se hizo de nuevo — más profunda que la primera vez.',gender:'Personaje',female:'♀ Femenino',male:'♂ Masculino',eyeColor:'Color de ojos',transform:'✨ Transformar desde la foto',transforming:'✨ Leyendo tu foto…',transformed:'✨ ¡Transformado! Colores leídos de tu foto — ajusta lo que quieras.',aiTitle:'✨ Motor de transformación — el prompt estilo Disney',aiHint:'Hoy el motor corre gratis en tu navegador: lee los colores de piel, pelo y ropa de la foto y viste el personaje 3D estilo Disney junto a tu foto. Con la clave de IA de imagen del dueño, este prompt exacto correrá de verdad en una versión futura — el campo de abajo queda apagado y nada se envía a ningún lugar.',aiKey:'Clave de IA de imagen del dueño (opcional, apagada)',aiPrompt:'El prompt de transformación',fallback:'Este dispositivo no pudo correr la isla en 3D, así que aquí está la versión 2D 💗'}};
+en:{hero1:'Your love story,',hero2:'as a 64-bit island game',heroSub:'Send your photos, tell your story, and the one you love explores a sunset island in 64-bit 3D, finds your memories under a growing constellation, and reads your letter at the top of the lighthouse.',create:'💌 Create our island',demo:'▶ Play the demo',freeNote:'Free · in your browser · send by link or QR code · no account',c1t:'Your photos become memories',c1p:'Each photo and milestone hides somewhere on the island — and lights a star in your constellation.',c2t:'64-bit characters, realistic aspect',c2p:'Upload a photo and the transformation engine reads its colors to dress a 64-bit character with a realistic aspect — human proportions, painted textures, wavy hair, detailed outfit.',c3t:'A letter at the lighthouse',c3p:"Collect hearts, solve the lanterns' order, unlock the lighthouse and deliver your letter.",c4t:'One link is the gift',c4p:'The whole story travels inside the link — or print the QR code on a card.',crTitle:'1 · The couple',yourName:'Your name',partnerName:'Their name',startDate:'The day your story began',chTitle:'2 · The characters',chHint:'Upload a photo and the transformation engine reads its skin, hair and outfit colors, dressing a 64-bit character right beside your photo. Confirm female or male, then fine-tune anything you like.',memTitle:'3 · Memories on the island',memHint:"Each memory hides at a glowing spot: a photo, a date and the story of that day — and each one lights a star in the couple's constellation. Three to six memories make a lovely island.",addMem:'+ Add a memory',letTitle:'4 · The lighthouse letter',letHint:'The final treasure. Write what you would say at the top of the lighthouse, under the stars.',endingQ:'How does the island end?',endLetter:'💌 With the letter',endProposal:'💍 With a proposal',endRenewal:'💞 With vows renewed',preview:'▶ Preview the game',makeLink:'💌 Make my gift link',back:'← Back',restart:'↺ Restart island',controls:'Move with WASD / arrow keys or the joystick · press E or 💗 to interact',shareTitle:'Your gift is ready 💌',shareHint:'Send this link to the one you love — the whole island travels inside it. Or print the QR code on a card, a board, a mug…',copy:'📋 Copy link',playMine:'▶ Play it myself',editMore:'✏️ Keep editing',keep:'Keep exploring 💗',again:'↺ Play again',makeMine:'💌 Make one for someone',foot:'a tiny gift, made with love',skin:'Skin tone',hair:'Hair',hairColor:'Hair color',outfit:'Outfit',photoRef:'📷 Photo reference',memT:'Memory title',memD:'Date',memTxt:'What happened that day?',memPhoto:'📷 Photo of this memory',remove:'Remove',questMem:'Find the glowing memories 📸',questHeart:'Collect the hearts 💗',questLant:'Light the lanterns in the fireflies’ order 🏮✨',questLight:'Go to the lighthouse 💡',promptMem:'💗 Open this memory',promptLant:'🏮 Light this lantern',promptLight:'💡 Enter the lighthouse',promptClue:'🪨 Read the clue stone',promptLook:'🔭 Look through the telescope',locked:'The lighthouse is waiting… finish the island first 💗',copied:'Link copied! 💌',longWarn:'This link is long because of the photos. It still works, but if a chat app cuts it, remove a photo or two and generate again.',days:'days of us',since:'together since',letterFor:'A letter for you,',needNames:'Give the couple their names first 💗',needMem:'Add at least one memory 📸',needLetter:'Write the lighthouse letter 💌',madeFor:'💌 Someone made this island for you',heartGot:'💗 Heart collected!',lantLit:'🏮 Lantern lit!',lantWrong:'✨ The fireflies gather elsewhere… follow their order',clueText:'🪨 Carved in the stone: 🌙 → ⭐ → 💗 — light the lanterns in this order.',allDone:'✨ The lighthouse door glows open…',starLit:'✨ A star lit up in your constellation',lookTitle:'The lookout',lookNext:'Next memory →',lookEmpty:'Through the telescope you see the whole island… find a memory and it will shine from here. 🔭',lookOf:'Memory',of:'of',endProposalTxt:'💍 And then, under the lighthouse light and your constellation, came the question that changes everything…',endRenewalTxt:'💞 And there, under your constellation, the promise was made all over again — deeper than the first time.',gender:'Character',female:'♀ Female',male:'♂ Male',eyeColor:'Eye color',transform:'✨ Transform from photo',transforming:'✨ Reading your photo…',transformed:'✨ Transformed! Colors read from your photo — fine-tune anything.',aiTitle:'✨ Transformation engine — the transformation prompt',aiHint:"Today the engine runs free in your browser: it reads the photo's skin, hair and outfit colors and dresses the 64-bit character beside your photo. With the owner's own image-AI key, this exact prompt will run for real in a future version — the field below stays off and nothing is sent anywhere.",aiKey:"Owner's image-AI key (optional, off)",aiPrompt:'The transformation prompt',fallback:'This device could not run the 3D island, so here is the gentle 2D version 💗'},
+pt:{hero1:'A história de vocês,',hero2:'num jogo de ilha 64 bits',heroSub:'Mande as fotos, conte a história, e quem você ama explora uma ilha ao pôr do sol em 3D, encontra as lembranças sob uma constelação que cresce e lê sua carta no alto do farol.',create:'💌 Criar nossa ilha',demo:'▶ Jogar a demonstração',freeNote:'Grátis · no navegador · envie por link ou QR Code · sem conta',c1t:'Suas fotos viram lembranças',c1p:'Cada foto e cada marco se esconde num cantinho da ilha — e acende uma estrela na constelação de vocês.',c2t:'Personagens 64 bits, aspecto realista',c2p:'Suba uma foto e o motor de transformação lê as cores dela para vestir um personagem 64 bits — olhos grandes e expressivos, cabelo ondulado, roupa detalhada.',c3t:'Uma carta no farol',c3p:'Colete corações, descubra a ordem das lanternas, abra o farol e entregue sua carta.',c4t:'Um link é o presente',c4p:'A história inteira viaja dentro do link — ou imprima o QR Code num cartão.',crTitle:'1 · O casal',yourName:'Seu nome',partnerName:'Nome dela/dele',startDate:'O dia em que a história começou',chTitle:'2 · Os personagens',chHint:'Suba uma foto e o motor de transformação lê as cores de pele, cabelo e roupa dela, vestindo um personagem 64 bits bem ao lado da sua foto. Confirme feminino ou masculino e ajuste o que quiser.',memTitle:'3 · Lembranças na ilha',memHint:'Cada lembrança se esconde num ponto brilhante: foto, data e a história daquele dia — e cada uma acende uma estrela na constelação do casal. De três a seis lembranças fazem uma ilha linda.',addMem:'+ Adicionar lembrança',letTitle:'4 · A carta do farol',letHint:'O tesouro final. Escreva o que você diria no alto do farol, sob as estrelas.',endingQ:'Como a ilha termina?',endLetter:'💌 Com a carta',endProposal:'💍 Com um pedido',endRenewal:'💞 Com renovação de votos',preview:'▶ Testar o jogo',makeLink:'💌 Gerar meu link presente',back:'← Voltar',restart:'↺ Reiniciar a ilha',controls:'Ande com WASD / setas ou o joystick · aperte E ou 💗 para interagir',shareTitle:'Seu presente está pronto 💌',shareHint:'Mande este link para quem você ama — a ilha inteira viaja dentro dele. Ou imprima o QR Code num cartão, numa tábua, numa caneca…',copy:'📋 Copiar link',playMine:'▶ Jogar eu mesmo',editMore:'✏️ Continuar editando',keep:'Continuar explorando 💗',again:'↺ Jogar de novo',makeMine:'💌 Fazer um para alguém',foot:'um presentinho, feito com amor',skin:'Tom de pele',hair:'Cabelo',hairColor:'Cor do cabelo',outfit:'Roupa',photoRef:'📷 Foto de referência',memT:'Título da lembrança',memD:'Data',memTxt:'O que aconteceu naquele dia?',memPhoto:'📷 Foto desta lembrança',remove:'Remover',questMem:'Encontre as lembranças brilhantes 📸',questHeart:'Colete os corações 💗',questLant:'Acenda as lanternas na ordem dos vaga-lumes 🏮✨',questLight:'Vá até o farol 💡',promptMem:'💗 Abrir esta lembrança',promptLant:'🏮 Acender esta lanterna',promptLight:'💡 Entrar no farol',promptClue:'🪨 Ler a pedra da pista',promptLook:'🔭 Olhar pelo telescópio',locked:'O farol está esperando… termine a ilha primeiro 💗',copied:'Link copiado! 💌',longWarn:'Este link ficou longo por causa das fotos. Funciona, mas se o aplicativo cortar, tire uma foto ou duas e gere de novo.',days:'dias de nós',since:'juntos desde',letterFor:'Uma carta para você,',needNames:'Dê os nomes do casal primeiro 💗',needMem:'Adicione pelo menos uma lembrança 📸',needLetter:'Escreva a carta do farol 💌',madeFor:'💌 Alguém fez esta ilha para você',heartGot:'💗 Coração coletado!',lantLit:'🏮 Lanterna acesa!',lantWrong:'✨ Os vaga-lumes se juntam em outro lugar… siga a ordem deles',clueText:'🪨 Esculpido na pedra: 🌙 → ⭐ → 💗 — acenda as lanternas nesta ordem.',allDone:'✨ A porta do farol se abre brilhando…',starLit:'✨ Uma estrela acendeu na constelação de vocês',lookTitle:'O mirante',lookNext:'Próxima lembrança →',lookEmpty:'Pelo telescópio você vê a ilha inteira… encontre uma lembrança e ela vai brilhar daqui. 🔭',lookOf:'Lembrança',of:'de',endProposalTxt:'💍 E então, sob a luz do farol e a constelação de vocês, veio a pergunta que muda tudo…',endRenewalTxt:'💞 E ali, sob a constelação de vocês, a promessa foi feita de novo — mais profunda que a primeira vez.',gender:'Personagem',female:'♀ Feminino',male:'♂ Masculino',eyeColor:'Cor dos olhos',transform:'✨ Transformar da foto',transforming:'✨ Lendo sua foto…',transformed:'✨ Transformado! Cores lidas da sua foto — ajuste o que quiser.',aiTitle:'✨ Motor de transformação — o prompt de transformação',aiHint:'Hoje o motor roda grátis no seu navegador: lê as cores de pele, cabelo e roupa da foto e veste o personagem 64 bits ao lado da sua foto. Com a chave de IA de imagem do dono, este prompt exato vai rodar de verdade numa versão futura — o campo abaixo fica desligado e nada é enviado para lugar nenhum.',aiKey:'Chave de IA de imagem do dono (opcional, desligada)',aiPrompt:'O prompt de transformação',fallback:'Este aparelho não conseguiu rodar a ilha em 3D, então aqui está a versão 2D 💗'},
+es:{hero1:'Su historia de amor,',hero2:'en un juego de isla de 64 bits',heroSub:'Envía tus fotos, cuenta tu historia, y la persona que amas explora una isla al atardecer en 3D, encuentra tus recuerdos bajo una constelación que crece y lee tu carta en lo alto del faro.',create:'💌 Crear nuestra isla',demo:'▶ Jugar la demo',freeNote:'Gratis · en tu navegador · envía por enlace o código QR · sin cuenta',c1t:'Tus fotos se vuelven recuerdos',c1p:'Cada foto y cada momento se esconde en un rincón de la isla — y enciende una estrella en su constelación.',c2t:'Personajes de 64 bits, aspecto realista',c2p:'Sube una foto y el motor de transformación lee sus colores para vestir un personaje de 64 bits — ojos grandes y expresivos, pelo ondulado, ropa detallada.',c3t:'Una carta en el faro',c3p:'Colecciona corazones, descubre el orden de las linternas, abre el faro y entrega tu carta.',c4t:'Un enlace es el regalo',c4p:'Toda la historia viaja dentro del enlace — o imprime el QR en una tarjeta.',crTitle:'1 · La pareja',yourName:'Tu nombre',partnerName:'Su nombre',startDate:'El día en que empezó su historia',chTitle:'2 · Los personajes',chHint:'Sube una foto y el motor de transformación lee los colores de piel, pelo y ropa, vistiendo un personaje de 64 bits justo al lado de tu foto. Confirma femenino o masculino y ajusta lo que quieras.',memTitle:'3 · Recuerdos en la isla',memHint:'Cada recuerdo se esconde en un punto brillante: foto, fecha y la historia de ese día — y cada uno enciende una estrella en la constelación de la pareja. De tres a seis recuerdos hacen una isla hermosa.',addMem:'+ Añadir un recuerdo',letTitle:'4 · La carta del faro',letHint:'El tesoro final. Escribe lo que dirías en lo alto del faro, bajo las estrellas.',endingQ:'¿Cómo termina la isla?',endLetter:'💌 Con la carta',endProposal:'💍 Con una propuesta',endRenewal:'💞 Con votos renovados',preview:'▶ Probar el juego',makeLink:'💌 Crear mi enlace regalo',back:'← Volver',restart:'↺ Reiniciar la isla',controls:'Muévete con WASD / flechas o el joystick · pulsa E o 💗 para interactuar',shareTitle:'Tu regalo está listo 💌',shareHint:'Envía este enlace a quien amas — toda la isla viaja dentro. O imprime el QR en una tarjeta, una tabla, una taza…',copy:'📋 Copiar enlace',playMine:'▶ Jugarlo yo',editMore:'✏️ Seguir editando',keep:'Seguir explorando 💗',again:'↺ Jugar otra vez',makeMine:'💌 Hacer uno para alguien',foot:'un regalito, hecho con amor',skin:'Tono de piel',hair:'Pelo',hairColor:'Color del pelo',outfit:'Ropa',photoRef:'📷 Foto de referencia',memT:'Título del recuerdo',memD:'Fecha',memTxt:'¿Qué pasó ese día?',memPhoto:'📷 Foto de este recuerdo',remove:'Quitar',questMem:'Encuentra los recuerdos brillantes 📸',questHeart:'Colecciona los corazones 💗',questLant:'Enciende las linternas en el orden de las luciérnagas 🏮✨',questLight:'Ve al faro 💡',promptMem:'💗 Abrir este recuerdo',promptLant:'🏮 Encender esta linterna',promptLight:'💡 Entrar al faro',promptClue:'🪨 Leer la piedra de la pista',promptLook:'🔭 Mirar por el telescopio',locked:'El faro está esperando… termina la isla primero 💗',copied:'¡Enlace copiado! 💌',longWarn:'Este enlace es largo por las fotos. Funciona, pero si la app lo corta, quita una foto o dos y genera de nuevo.',days:'días de nosotros',since:'juntos desde',letterFor:'Una carta para ti,',needNames:'Primero pon los nombres de la pareja 💗',needMem:'Añade al menos un recuerdo 📸',needLetter:'Escribe la carta del faro 💌',madeFor:'💌 Alguien hizo esta isla para ti',heartGot:'💗 ¡Corazón coleccionado!',lantLit:'🏮 ¡Linterna encendida!',lantWrong:'✨ Las luciérnagas se juntan en otro lugar… sigue su orden',clueText:'🪨 Tallado en la piedra: 🌙 → ⭐ → 💗 — enciende las linternas en este orden.',allDone:'✨ La puerta del faro se abre brillando…',starLit:'✨ Una estrella se encendió en su constelación',lookTitle:'El mirador',lookNext:'Siguiente recuerdo →',lookEmpty:'Por el telescopio ves toda la isla… encuentra un recuerdo y brillará desde aquí. 🔭',lookOf:'Recuerdo',of:'de',endProposalTxt:'💍 Y entonces, bajo la luz del faro y su constelación, llegó la pregunta que lo cambia todo…',endRenewalTxt:'💞 Y allí, bajo su constelación, la promesa se hizo de nuevo — más profunda que la primera vez.',gender:'Personaje',female:'♀ Femenino',male:'♂ Masculino',eyeColor:'Color de ojos',transform:'✨ Transformar desde la foto',transforming:'✨ Leyendo tu foto…',transformed:'✨ ¡Transformado! Colores leídos de tu foto — ajusta lo que quieras.',aiTitle:'✨ Motor de transformación — el prompt de transformación',aiHint:'Hoy el motor corre gratis en tu navegador: lee los colores de piel, pelo y ropa de la foto y viste el personaje de 64 bits junto a tu foto. Con la clave de IA de imagen del dueño, este prompt exacto correrá de verdad en una versión futura — el campo de abajo queda apagado y nada se envía a ningún lugar.',aiKey:'Clave de IA de imagen del dueño (opcional, apagada)',aiPrompt:'El prompt de transformación',fallback:'Este dispositivo no pudo correr la isla en 3D, así que aquí está la versión 2D 💗'}};
 let LANG='en';
 const t=k=>(I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;
 function setLang(l){LANG=l;document.documentElement.lang=l==='pt'?'pt-BR':l;
@@ -318,7 +318,7 @@ let toastTimer=null;
 function toast(msg){const e=document.getElementById('toast');e.textContent=msg;e.classList.add('on');
  clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('on'),3600);}
 
-/* ===== smooth 2D character (creator preview + hero + 2D fallback) ===== */
+/* ===== 64-bit 2D character (creator preview + hero + 2D fallback) ===== */
 function heartPath(ctx,x,y,s,col){ctx.fillStyle=col;ctx.beginPath();
  ctx.moveTo(x,y+s*0.35);ctx.bezierCurveTo(x,y,x-s*0.55,y-s*0.1,x-s*0.55,y+s*0.28);
  ctx.bezierCurveTo(x-s*0.55,y+s*0.62,x,y+s*0.85,x,y+s);
@@ -327,10 +327,10 @@ function heartPath(ctx,x,y,s,col){ctx.fillStyle=col;ctx.beginPath();
 function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);
  ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
 function drawChar(ctx,x,y,s,c,dir,bob){
- /* Human Disney-style character in smooth curves, ~21 units tall:
-    sculpted face, huge expressive eyes, wavy strand hair, waist/chest/
-    hips, tapered arms and legs. Female: off-shoulder knit dress + gold
-    hoops. Male: sweater over plaid collar/cuffs, necklaces, watch. */
+ /* 64-bit character with realistic aspect, ~21 units tall: human
+    proportions, faceted polygon shading, expressive eyes, wavy hair,
+    waist/chest/hips. Female: off-shoulder knit dress + gold hoops.
+    Male: sweater over plaid collar/cuffs, necklaces, watch. */
  const skin=skinOf(c),hair=hairOf(c),out=outfitOf(c),eyeC=eyeOf(c),fem=genderOf(c)==='f';
  const u=s;ctx.save();ctx.translate(x,y+bob*u);ctx.lineCap='round';ctx.lineJoin='round';
  const shade2=(hex,f)=>{const n=parseInt(hex.slice(1),16);
@@ -492,6 +492,17 @@ function drawChar(ctx,x,y,s,c,dir,bob){
   for(let i=0;i<6;i++){const xx=5.7+i*.92;
    strand([[xx,2.15],[xx+.35,.95],[xx+.95,.75]],.92,i%2?hairL:hair);}
   [-1,1].forEach(sg=>strand([[8+sg*3.0,2.5],[8+sg*3.18,4.1],[8+sg*2.95,5.3]],.95,hairD));}
+ /* 64-bit facets: flat polygon shading over the whole figure */
+ const facet=(pts,col)=>{ctx.fillStyle=col;ctx.beginPath();
+  ctx.moveTo(pts[0][0]*u,pts[0][1]*u);pts.slice(1).forEach(q=>ctx.lineTo(q[0]*u,q[1]*u));
+  ctx.closePath();ctx.fill();};
+ facet([[8,1.2],[11.2,3.4],[9.6,6.6],[8,5.2]],'rgba(255,255,255,.10)');
+ facet([[4.8,3.6],[8,5.2],[6.2,8.2],[5.1,7.6]],'rgba(43,24,54,.10)');
+ facet([[8,7.6],[11,8.4],[10.2,12.4],[8,11.4]],'rgba(255,255,255,.12)');
+ facet([[5,8.4],[8,11.4],[6.4,15.8],[4.5,15.9]],'rgba(43,24,54,.12)');
+ facet([[8,11.4],[10.2,12.4],[11.4,15.9],[8.6,15.9]],'rgba(255,190,140,.14)');
+ facet([[4.6,12.8],[6.4,15.8],[5.2,19.6],[4.4,16.4]],'rgba(43,24,54,.10)');
+ facet([[9.6,12.8],[11.4,15.9],[11.2,19.6],[9.8,15.8]],'rgba(255,255,255,.08)');
  ctx.restore();
 }
 
@@ -499,9 +510,8 @@ function drawChar(ctx,x,y,s,c,dir,bob){
 function drawHero(){
  const cv=document.getElementById('heroCanvas'),ctx=cv.getContext('2d');
  const W=cv.width,H=cv.height,tt=Date.now()/1000;
- const sky=ctx.createLinearGradient(0,0,0,H);
- sky.addColorStop(0,'#5b3a8e');sky.addColorStop(.45,'#c95d8f');sky.addColorStop(.75,'#ffb38a');sky.addColorStop(1,'#ffd9a0');
- ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+ const bands=['#3d2350','#5b3a8e','#8e4a7a','#c95d8f','#e87a8a','#ff9e8a','#ffb38a','#ffd9a0'];
+ bands.forEach((b,i)=>{ctx.fillStyle=b;ctx.fillRect(0,H*i/bands.length,W,H/bands.length+1);});
  ctx.fillStyle='rgba(255,246,236,.9)';
  for(let i=0;i<50;i++){const sx=(i*173)%W,sy=(i*67)%(H*.4);ctx.globalAlpha=.35+.5*Math.abs(Math.sin(tt+i));ctx.fillRect(sx,sy,2.4,2.4);}
  ctx.globalAlpha=1;
@@ -515,12 +525,16 @@ function drawHero(){
  ctx.fillStyle=sea;ctx.fillRect(0,H*.7,W,H*.3);
  ctx.fillStyle='rgba(255,220,170,.55)';
  for(let i=0;i<22;i++){const wx=(i*97+tt*26)%W;ctx.fillRect(wx,H*.72+(i%4)*24,40,3);}
- ctx.fillStyle='#f2d5a4';ctx.beginPath();ctx.ellipse(W/2,H*.82,W*.44,H*.21,0,0,7);ctx.fill();
- const gr=ctx.createLinearGradient(0,H*.55,0,H*.95);gr.addColorStop(0,'#8fd07e');gr.addColorStop(1,'#4e9e57');
- ctx.fillStyle=gr;ctx.beginPath();ctx.ellipse(W/2,H*.78,W*.38,H*.185,0,0,7);ctx.fill();
+ const poly=(pts,col)=>{ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);
+  pts.slice(1).forEach(q=>ctx.lineTo(q[0],q[1]));ctx.closePath();ctx.fill();};
+ poly([[W*.06,H*.86],[W*.2,H*.68],[W*.42,H*.60],[W*.66,H*.62],[W*.86,H*.72],[W*.94,H*.88],[W*.7,H*.99],[W*.3,H*.99]],'#f2d5a4');
+ poly([[W*.13,H*.84],[W*.26,H*.67],[W*.45,H*.60],[W*.65,H*.62],[W*.82,H*.72],[W*.87,H*.85],[W*.62,H*.95],[W*.34,H*.95]],'#67b455');
+ poly([[W*.26,H*.67],[W*.45,H*.60],[W*.5,H*.78],[W*.34,H*.95],[W*.13,H*.84]],'#79bd6b');
+ poly([[W*.5,H*.78],[W*.65,H*.62],[W*.82,H*.72],[W*.87,H*.85],[W*.62,H*.95]],'#4c9448');
  [[.22,.63],[.31,.69],[.65,.65],[.58,.71]].forEach(p=>{const x=W*p[0],y=H*p[1];
   ctx.fillStyle='#6e4525';rr(ctx,x-4,y,8,30,3);ctx.fill();
-  ctx.fillStyle='#3f8e4d';ctx.beginPath();ctx.arc(x,y-16,27,0,7);ctx.arc(x-19,y-4,19,0,7);ctx.arc(x+19,y-4,19,0,7);ctx.fill();
+  ctx.fillStyle='#357a41';ctx.beginPath();ctx.moveTo(x,y-46);ctx.lineTo(x+28,y-18);ctx.lineTo(x+18,y+8);ctx.lineTo(x-16,y+8);ctx.lineTo(x-28,y-16);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#4ca355';ctx.beginPath();ctx.moveTo(x,y-46);ctx.lineTo(x+28,y-18);ctx.lineTo(x+2,y-12);ctx.closePath();ctx.fill();
   ctx.fillStyle='#ff9ec0';[[x-14,y-22],[x+12,y-30],[x+2,y-8]].forEach(q=>{ctx.beginPath();ctx.arc(q[0],q[1],4.5,0,7);ctx.fill();});});
  const lx=W*.815,ly=H*.74;
  ctx.fillStyle='#fff6ec';ctx.beginPath();ctx.moveTo(lx-21,ly);ctx.lineTo(lx-15,ly-158);ctx.lineTo(lx+15,ly-158);ctx.lineTo(lx+21,ly);ctx.closePath();ctx.fill();
@@ -882,8 +896,10 @@ function draw2D(){
   if(tx<0||ty<0||tx>=MW||ty>=MH)continue;
   const k=G.tiles[ty][tx],sx=tx*TILE-camX,sy=ty*TILE-camY;
   if(k==='water')continue;
-  ctx.fillStyle=k==='sand'?'#f2d5a4':k==='path'?'#dfb98c':((tx*7+ty*13)%5===0?'#79bd6b':'#8fd07e');
+  ctx.fillStyle=k==='sand'?'#eccd96':k==='path'?'#d3a878':((tx*7+ty*13)%5===0?'#57a047':'#67b455');
   ctx.fillRect(sx,sy,TILE,TILE);
+  ctx.fillStyle=(tx+ty)%2?'rgba(255,255,255,.07)':'rgba(43,24,54,.07)';
+  ctx.beginPath();ctx.moveTo(sx,sy+TILE);ctx.lineTo(sx+TILE,sy);ctx.lineTo(sx+TILE,sy+TILE);ctx.closePath();ctx.fill();
  }
  const wash=ctx.createLinearGradient(0,0,0,H);
  wash.addColorStop(0,'rgba(255,150,120,'+(0.12-pr*0.05)+')');
@@ -894,7 +910,8 @@ function draw2D(){
  const P=(x,y)=>[x-camX,y-camY];
  [...G.deco].sort((a,b)=>a.y-b.y).forEach(d=>{const[sx,sy]=P(d.x*TILE,d.y*TILE);
   if(d.kind==='tree'){ctx.fillStyle='#6e4525';rr(ctx,sx+12,sy+14,8,18,3);ctx.fill();
-   ctx.fillStyle='#3f8e4d';ctx.beginPath();ctx.arc(sx+16,sy+2,19,0,7);ctx.arc(sx+4,sy+10,13,0,7);ctx.arc(sx+28,sy+10,13,0,7);ctx.fill();
+   ctx.fillStyle=d.v>.72?'#dd7ba4':'#357a41';ctx.beginPath();ctx.moveTo(sx+16,sy-20);ctx.lineTo(sx+34,sy+2);ctx.lineTo(sx+26,sy+20);ctx.lineTo(sx+6,sy+20);ctx.lineTo(sx-2,sy+2);ctx.closePath();ctx.fill();
+   ctx.fillStyle='rgba(255,255,255,.16)';ctx.beginPath();ctx.moveTo(sx+16,sy-20);ctx.lineTo(sx+34,sy+2);ctx.lineTo(sx+16,sy+4);ctx.closePath();ctx.fill();
    ctx.fillStyle='#ff9ec0';ctx.beginPath();ctx.arc(sx+8,sy-4,3.4,0,7);ctx.arc(sx+24,sy+4,3.4,0,7);ctx.fill();}
   else if(d.kind==='flower'){ctx.fillStyle=['#ff7aa2','#ffd166','#fff'][Math.floor(d.v*3)];
    ctx.beginPath();ctx.arc(sx+10,sy+16,4,0,7);ctx.arc(sx+22,sy+22,4,0,7);ctx.fill();}
@@ -947,7 +964,8 @@ let T=null; /* {renderer,scene,camera,sun,hemi,sky,water,stars,constel,dyn,chars
 const W3=(px,py)=>({x:px/TILE-MW/2,z:py/TILE-MH/2});
 function groundH(x,z){const r2=(x/21.8)*(x/21.8)+(z/14.9)*(z/14.9);
  return r2>=1?-0.4:0.85*Math.pow(1-r2,0.75);}
-function mat(col,opts){return new THREE.MeshStandardMaterial(Object.assign({color:col,roughness:.85,metalness:0},opts||{}));}
+function mat(col,opts){const c=typeof col==='string'?new THREE.Color(col).convertSRGBToLinear():col;
+ return new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.85,metalness:0,flatShading:true},opts||{}));}
 function glowTexture(){const cv=document.createElement('canvas');cv.width=cv.height=128;
  const x=cv.getContext('2d');const g=x.createRadialGradient(64,64,2,64,64,64);
  g.addColorStop(0,'rgba(255,240,200,1)');g.addColorStop(.4,'rgba(255,200,120,.55)');g.addColorStop(1,'rgba(255,180,100,0)');
@@ -960,7 +978,7 @@ function textSprite(txt,size){const cv=document.createElement('canvas');cv.width
 function heartMesh(scale,col){const s=new THREE.Shape();
  s.moveTo(0,.35);s.bezierCurveTo(0,.62,-.55,.62,-.55,.28);s.bezierCurveTo(-.55,-.05,0,-.28,0,-.62);
  s.bezierCurveTo(0,-.28,.55,-.05,.55,.28);s.bezierCurveTo(.55,.62,0,.62,0,.35);
- const geo=new THREE.ExtrudeGeometry(s,{depth:.3,bevelEnabled:true,bevelThickness:.08,bevelSize:.08,bevelSegments:2,curveSegments:18});
+ const geo=new THREE.ExtrudeGeometry(s,{depth:.3,bevelEnabled:true,bevelThickness:.07,bevelSize:.07,bevelSegments:1,curveSegments:7});
  geo.center();
  const m=new THREE.Mesh(geo,mat(col,{roughness:.35,emissive:col,emissiveIntensity:.35}));
  m.scale.setScalar(scale);m.castShadow=true;return m;}
@@ -1001,53 +1019,134 @@ function shade(hex,dl,ds){const c=new THREE.Color(hex);
  const hsl={};c.getHSL(hsl);c.setHSL(hsl.h,Math.max(0,Math.min(1,hsl.s+(ds||0))),
  Math.max(0,Math.min(1,hsl.l+dl)));return c;}
 
+function faceTexture(c){
+ /* Painted 64-bit face texture: soft shading, sockets, nose, lips and
+    blush baked into a small canvas, wrapped on the low-poly head.
+    The eyes themselves stay as geometry so they can blink. */
+ const fem=genderOf(c)==='f',skin=skinOf(c);
+ const cv=document.createElement('canvas');cv.width=256;cv.height=128;
+ const x=cv.getContext('2d');
+ const sh=(hex,f)=>{const n=parseInt(hex.slice(1),16);
+  return 'rgb('+Math.min(255,((n>>16)&255)*f|0)+','+Math.min(255,((n>>8)&255)*f|0)+','+Math.min(255,(n&255)*f|0)+')';};
+ const g=x.createLinearGradient(0,0,0,128);
+ g.addColorStop(0,sh(skin,1.08));g.addColorStop(.55,skin);g.addColorStop(1,sh(skin,.86));
+ x.fillStyle=g;x.fillRect(0,0,256,128);
+ /* warm side shading + forehead light (front of sphere is u=0.25) */
+ const rg=x.createRadialGradient(64,44,6,64,58,72);
+ rg.addColorStop(0,'rgba(255,240,220,.34)');rg.addColorStop(.6,'rgba(255,220,190,.08)');
+ rg.addColorStop(1,'rgba(120,60,50,.20)');
+ x.fillStyle=rg;x.fillRect(0,0,256,128);
+ /* eye sockets */
+ [-1,1].forEach(s=>{const eg=x.createRadialGradient(64+s*17,56,2,64+s*17,56,15);
+  eg.addColorStop(0,'rgba(140,80,70,.20)');eg.addColorStop(1,'rgba(140,80,70,0)');
+  x.fillStyle=eg;x.beginPath();x.ellipse(64+s*17,56,15,11,0,0,7);x.fill();});
+ /* nose shading */
+ x.fillStyle='rgba(150,85,65,.28)';
+ x.beginPath();x.moveTo(64,58);x.lineTo(69,74);x.lineTo(59,74);x.closePath();x.fill();
+ x.fillStyle='rgba(255,238,220,.35)';
+ x.beginPath();x.moveTo(62,58);x.lineTo(64,72);x.lineTo(60,72);x.closePath();x.fill();
+ /* blush */
+ if(fem)[-1,1].forEach(s=>{const bg=x.createRadialGradient(64+s*27,76,2,64+s*27,76,14);
+  bg.addColorStop(0,'rgba(255,110,150,.42)');bg.addColorStop(1,'rgba(255,110,150,0)');
+  x.fillStyle=bg;x.beginPath();x.ellipse(64+s*27,76,14,9,0,0,7);x.fill();});
+ /* lips */
+ x.fillStyle=fem?'#c94f78':'#a85a6e';
+ x.beginPath();x.ellipse(64,88,fem?9:8,fem?4:3,0,0,7);x.fill();
+ x.fillStyle='rgba(255,220,225,.5)';
+ x.beginPath();x.ellipse(61,86.6,3.4,1.3,-.3,0,7);x.fill();
+ /* jaw / neck shadow at the bottom */
+ const jg=x.createLinearGradient(0,96,0,128);
+ jg.addColorStop(0,'rgba(120,60,50,0)');jg.addColorStop(1,'rgba(120,60,50,.30)');
+ x.fillStyle=jg;x.fillRect(0,96,256,32);
+ const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;return tex;}
+function paintedTexture(kind){
+ /* small hand-painted style textures, 64-bit era: rich color, soft
+    blotches and shading baked in, bilinear-filtered like the N64 */
+ const cv=document.createElement('canvas');cv.width=cv.height=128;
+ const x=cv.getContext('2d');let s=987654321;
+ const rnd=()=>{s=(s*1103515245+12345)%2147483648;return (s>>8)/8388608;};
+ if(kind==='grass'){x.fillStyle='#57a047';x.fillRect(0,0,128,128);
+  for(let i=0;i<260;i++){x.fillStyle=['#4c9448','#67b455','#79bd6b','#3f8e4d'][i%4];
+   x.beginPath();x.ellipse(rnd()*128,rnd()*128,3+rnd()*9,2+rnd()*5,rnd()*3,0,7);x.fill();}
+  x.strokeStyle='rgba(230,255,190,.35)';x.lineWidth=1.4;
+  for(let i=0;i<130;i++){const px=rnd()*128,py=rnd()*128;
+   x.beginPath();x.moveTo(px,py);x.lineTo(px+2-rnd()*4,py-4-rnd()*4);x.stroke();}}
+ else if(kind==='sand'){x.fillStyle='#eccd96';x.fillRect(0,0,128,128);
+  for(let i=0;i<200;i++){x.fillStyle=i%2?'rgba(255,244,214,.5)':'rgba(196,152,96,.35)';
+   x.beginPath();x.ellipse(rnd()*128,rnd()*128,2+rnd()*7,1.5+rnd()*3,rnd()*3,0,7);x.fill();}}
+ else if(kind==='wood'){x.fillStyle='#8a5a33';x.fillRect(0,0,128,128);
+  for(let i=0;i<4;i++){x.fillStyle=i%2?'#96653c':'#7d4f2c';x.fillRect(0,i*32,128,32);
+   x.fillStyle='rgba(50,28,14,.55)';x.fillRect(0,i*32,128,2.5);}
+  x.strokeStyle='rgba(60,34,16,.35)';x.lineWidth=1.6;
+  for(let i=0;i<26;i++){const py=rnd()*128;x.beginPath();x.moveTo(0,py);
+   x.bezierCurveTo(40,py+3-rnd()*6,90,py-3+rnd()*6,128,py);x.stroke();}}
+ else if(kind==='stone'){x.fillStyle='#9a8ab0';x.fillRect(0,0,128,128);
+  for(let i=0;i<60;i++){x.fillStyle=['#8a7aa2','#aa9abe','#7d6c96','#b8a8c8'][i%4];
+   x.beginPath();const px=rnd()*128,py=rnd()*128,r=6+rnd()*16;
+   x.moveTo(px-r,py);x.lineTo(px,py-r*.7);x.lineTo(px+r,py-r*.2);x.lineTo(px+r*.5,py+r*.7);
+   x.lineTo(px-r*.6,py+r*.6);x.closePath();x.fill();}}
+ else if(kind==='leaf'){x.fillStyle='#3f8e4d';x.fillRect(0,0,128,128);
+  for(let i=0;i<170;i++){x.fillStyle=['#357a41','#4ca355','#5da855','#2e6b38'][i%4];
+   x.beginPath();x.ellipse(rnd()*128,rnd()*128,4+rnd()*8,3+rnd()*5,rnd()*3,0,7);x.fill();}}
+ else if(kind==='pinkleaf'){x.fillStyle='#dd7ba4';x.fillRect(0,0,128,128);
+  for(let i=0;i<170;i++){x.fillStyle=['#cf6a96','#e98fb4','#f2a7c3','#c25a86'][i%4];
+   x.beginPath();x.ellipse(rnd()*128,rnd()*128,4+rnd()*8,3+rnd()*5,rnd()*3,0,7);x.fill();}}
+ const tex=new THREE.CanvasTexture(cv);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
+ tex.encoding=THREE.sRGBEncoding;return tex;}
+
 function makeChar3D(c){
- /* Human Disney-style character, modelled smooth in code: lathe-profile
-    torso with waist/chest/hips, tapered swept limbs with knees, elbows,
-    hands and fingers, sculpted face with huge expressive eyes, and
-    voluminous wavy hair made of tapered strands. Female: off-shoulder
-    knit sweater dress + gold hoops. Male: knit sweater over plaid
-    collar/cuffs, necklaces and a watch. No boxes anywhere. */
+ /* 64-bit era character, realistic aspect: low-poly human proportions
+    (~6 heads tall), flat-shaded facets, painted textures (face, knit,
+    plaid, hair strands), rich colors and warm light. Female: long wavy
+    brown hair, cream off-shoulder sweater dress, gold hoops. Male:
+    wavy hair, burgundy sweater over plaid, necklaces, watch. */
  const fem=genderOf(c)==='f';
  const skinC=skinOf(c),hairC=hairOf(c),outC=outfitOf(c);
- const knit=knitTexture(),hairTex=hairTexture();
  const col=h=>new THREE.Color(h).convertSRGBToLinear();
- const skin=new THREE.MeshPhysicalMaterial({color:col(skinC),roughness:.56,clearcoat:.08,clearcoatRoughness:.7});
- const skinShade=new THREE.MeshPhysicalMaterial({color:shade(skinC,-.07).convertSRGBToLinear(),roughness:.52,clearcoat:.18});
- const hairM=new THREE.MeshPhysicalMaterial({map:hairTex,color:col(hairC),roughness:.55,clearcoat:.14,clearcoatRoughness:.55});
- const hairLight=new THREE.MeshPhysicalMaterial({map:hairTex,color:shade(hairC,.10).convertSRGBToLinear(),roughness:.52,clearcoat:.16});
- const hairDark=new THREE.MeshPhysicalMaterial({map:hairTex,color:shade(hairC,-.08).convertSRGBToLinear(),roughness:.58,clearcoat:.10});
- const outM=new THREE.MeshStandardMaterial({map:knit,bumpMap:knit,bumpScale:.012,color:col(outC),roughness:.92});
- const outDark=new THREE.MeshStandardMaterial({map:knit,bumpMap:knit,bumpScale:.012,color:shade(outC,-.07).convertSRGBToLinear(),roughness:.92});
- const jeans=new THREE.MeshStandardMaterial({color:col('#33415e'),roughness:.9});
- const jeansLight=new THREE.MeshStandardMaterial({color:col('#4a5a7d'),roughness:.9});
- const shoeM=new THREE.MeshStandardMaterial({color:col(fem?'#6e3348':'#2b2135'),roughness:.45});
- const soleM=mat('#fff3e2',{roughness:.7});
- const gold=mat('#e8b45a',{roughness:.28,metalness:.7});
- const plaid=new THREE.MeshStandardMaterial({map:plaidTexture(),roughness:.88});
+ const M=(opts)=>new THREE.MeshStandardMaterial(Object.assign(
+  {roughness:.82,metalness:0,flatShading:true},opts||{}));
+ const skin=M({map:faceTexture(c),roughness:.62});
+ const skinPlain=M({color:col(skinC),roughness:.62});
+ const skinShade=M({color:shade(skinC,-.08).convertSRGBToLinear(),roughness:.66});
+ const hairTex=hairTexture();
+ const hairM=M({map:hairTex,color:col(hairC),roughness:.58});
+ const hairLight=M({map:hairTex,color:shade(hairC,.11).convertSRGBToLinear(),roughness:.55});
+ const hairDark=M({map:hairTex,color:shade(hairC,-.09).convertSRGBToLinear(),roughness:.62});
+ const knit=knitTexture();
+ const outM=M({map:knit,color:col(outC),roughness:.94});
+ const outDark=M({map:knit,color:shade(outC,-.08).convertSRGBToLinear(),roughness:.94});
+ const jeans=M({color:col('#33415e'),roughness:.92});
+ const jeansLight=M({color:col('#4a5a7d'),roughness:.92});
+ const shoeM=M({color:col(fem?'#6e3348':'#2b2135'),roughness:.5});
+ const soleM=M({color:col('#fff3e2'),roughness:.75});
+ const gold=M({color:col('#e8b45a'),roughness:.3,metalness:.65});
+ const plaid=M({map:plaidTexture(),roughness:.9});
  const g=new THREE.Group();const parts={};let meshCount=0;
  const add=(parent,mesh,x,y,z)=>{mesh.position.set(x||0,y||0,z||0);
   mesh.castShadow=true;parent.add(mesh);meshCount++;return mesh;};
  const ell=(parent,m,x,y,z,rx,ry,rz)=>{const b=new THREE.Mesh(
-   new THREE.SphereGeometry(1,30,22),m);b.scale.set(rx,ry,rz);
+   new THREE.SphereGeometry(1,10,8),m);b.scale.set(rx,ry,rz);
    return add(parent,b,x,y,z);};
- /* smooth lathe body profile (radius,height) pairs, elliptical in z */
+ const ico=(parent,m,x,y,z,rx,ry,rz)=>{const b=new THREE.Mesh(
+   new THREE.IcosahedronGeometry(1,0),m);b.scale.set(rx,ry,rz);
+   return add(parent,b,x,y,z);};
+ const cyl=(parent,m,x,y,z,rT,rB,h,seg)=>{const b=new THREE.Mesh(
+   new THREE.CylinderGeometry(rT,rB,h,seg||8),m);return add(parent,b,x,y,z);};
+ const cone=(parent,m,x,y,z,r,h,seg)=>{const b=new THREE.Mesh(
+   new THREE.ConeGeometry(r,h,seg||8),m);return add(parent,b,x,y,z);};
  const lathe=(parent,m,profile,zScale)=>{
-  const curve=new THREE.SplineCurve(profile.map(p=>new THREE.Vector2(Math.max(.012,p[0]),p[1])));
-  const pts=curve.getPoints(42).map(p=>new THREE.Vector2(Math.max(.012,p.x),p.y));
-  const mesh=new THREE.Mesh(new THREE.LatheGeometry(pts,40),m);
-  mesh.scale.z=zScale||.76;return add(parent,mesh,0,0,0);};
- /* tapered tube swept along a curve: limbs, hair strands, brows, chains */
- const sweep=(parent,m,points,r0,r1,seg,rad)=>{
-  seg=seg||22;rad=rad||12;
+  const pts=profile.map(p=>new THREE.Vector2(Math.max(.012,p[0]),p[1]));
+  const mesh=new THREE.Mesh(new THREE.LatheGeometry(pts,12),m);
+  mesh.scale.z=zScale||.74;return add(parent,mesh,0,0,0);};
+ const sweep=(parent,m,points,r0,r1)=>{
   const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(p[0],p[1],p[2])));
-  const pos=[],uv=[],idx=[];
+  const seg=9,rad=7,pos=[],uv=[],idx=[];
   let normal=new THREE.Vector3(0,0,1);
   for(let i=0;i<=seg;i++){const t=i/seg,pt=curve.getPoint(t),tan=curve.getTangent(t).normalize();
    if(Math.abs(tan.dot(normal))>.92)normal=new THREE.Vector3(1,0,0);
    normal=normal.clone().sub(tan.clone().multiplyScalar(normal.dot(tan))).normalize();
    const bin=new THREE.Vector3().crossVectors(tan,normal);
-   const r=r0+(r1-r0)*(t*t*(3-2*t));
+   const r=r0+(r1-r0)*t;
    for(let j=0;j<rad;j++){const a=j/rad*Math.PI*2;
     const off=normal.clone().multiplyScalar(Math.cos(a)*r).add(bin.clone().multiplyScalar(Math.sin(a)*r));
     pos.push(pt.x+off.x,pt.y+off.y,pt.z+off.z);uv.push(j/rad*2,t*3);}}
@@ -1058,207 +1157,174 @@ function makeChar3D(c){
   geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
   geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
   geo.setIndex(idx);geo.computeVertexNormals();
-  const mesh=new THREE.Mesh(geo,m);return add(parent,mesh,0,0,0);};
+  return add(parent,new THREE.Mesh(geo,m),0,0,0);};
  const ring=(parent,m,x,y,z,r,tube,zScale)=>{
-  const mesh=new THREE.Mesh(new THREE.TorusGeometry(r,tube,12,36),m);
-  mesh.rotation.x=Math.PI/2;mesh.scale.set(1,zScale||.76,1);
+  const mesh=new THREE.Mesh(new THREE.TorusGeometry(r,tube,7,16),m);
+  mesh.rotation.x=Math.PI/2;mesh.scale.set(1,zScale||.74,1);
   return add(parent,mesh,x,y,z);};
 
  /* ===== legs: thigh, knee, calf, ankle, shoe ===== */
  ['legL','legR'].forEach((k,i)=>{const sgn=i?1:-1;
-  const hip=new THREE.Group();hip.position.set(sgn*(fem?.105:.115),1.04,0);g.add(hip);
-  const legM=fem?skin:jeans;
-  sweep(hip,legM,[[0,.04,0],[sgn*.008,-.24,.012],[0,-.50,0]],
-    fem?.096:.106,fem?.062:.076);
-    const knee=new THREE.Group();knee.position.set(0,-.50,0);hip.add(knee);
-  sweep(knee,legM,[[0,.02,0],[0,-.20,-.022],[0,-.40,-.006],[0,-.485,0]],
-    fem?.072:.082,fem?.042:.054);
-  if(!fem)ring(knee,jeansLight,0,-.435,0,.056,.020,1);          /* jeans cuff */
-  ell(knee,skin,0,-.50,0,.038,.045,.040);                        /* ankle */
-  ell(knee,soleM,0,-.535,.052,.066,.026,.145);                   /* sole */
-  ell(knee,shoeM,0,-.505,.038,.062,.052,.132);                   /* shoe upper */
-  ell(knee,shoeM,0,-.515,.145,.055,.040,.055);                   /* toe */
-  if(fem)ell(knee,shoeM,0,-.535,-.062,.045,.030,.040);           /* little heel */
-  else ell(knee,mat('#e8437c',{roughness:.6}),0,-.478,.10,.058,.020,.060); /* sneaker stripe */
+  const hip=new THREE.Group();hip.position.set(sgn*(fem?.095:.105),1.04,0);g.add(hip);
+  const legM=fem?skinPlain:jeans;
+  sweep(hip,legM,[[0,.05,0],[sgn*.01,-.26,.015],[0,-.52,0]],fem?.088:.098,fem?.058:.070);
+  const knee=new THREE.Group();knee.position.set(0,-.52,0);hip.add(knee);
+  ell(knee,legM,0,0,.01,fem?.060:.072,fem?.062:.074,fem?.062:.074);
+  sweep(knee,legM,[[0,.02,-.005],[0,-.22,-.028],[0,-.42,-.008]],fem?.064:.074,fem?.038:.050);
+  if(!fem)ring(knee,jeansLight,0,-.40,0,.052,.018,1);
+  ell(knee,skinPlain,0,-.46,0,.034,.040,.036);
+  ell(knee,soleM,0,-.505,.055,.062,.024,.140);
+  ell(knee,shoeM,0,-.475,.040,.058,.048,.126);
+  ell(knee,shoeM,0,-.485,.142,.052,.036,.052);
+  if(fem)ell(knee,shoeM,0,-.51,-.058,.040,.028,.036);
+  else ell(knee,M({color:col('#e8437c'),roughness:.6}),0,-.45,.10,.054,.018,.056);
   parts[k]={hip:hip,knee:knee};});
 
  /* ===== torso: hips, waist, chest, shoulders ===== */
  const torso=new THREE.Group();torso.position.y=1.04;g.add(torso);parts.torso=torso;
  if(fem){
-  lathe(torso,outM,[[.318,-.42],[.308,-.30],[.272,-.14],[.218,.04],[.174,.22],
-   [.202,.36],[.242,.47],[.230,.56],[.205,.64]],.74);            /* sweater dress */
-  ring(torso,outDark,0,-.405,0,.308,.026,.74);                   /* dress hem */
-  ring(torso,outDark,0,.625,0,.208,.038,.74);                    /* off-shoulder band */
-  [-1,1].forEach(s=>{ell(torso,skin,s*.226,.672,0,.096,.072,.084);}); /* bare shoulders */
-  lathe(torso,skin,[[.192,.60],[.192,.68],[.158,.76],[.108,.845],[.082,.88]],.70);
+  lathe(torso,outM,[[.308,-.40],[.298,-.28],[.262,-.12],[.202,.05],[.152,.22],
+   [.188,.35],[.236,.46],[.220,.55],[.192,.63]],.72);          /* sweater dress */
+  ring(torso,outDark,0,-.385,0,.292,.024,.72);
+  ring(torso,outDark,0,.615,0,.196,.034,.72);                   /* off-shoulder band */
+  [-1,1].forEach(s=>ell(torso,skinPlain,s*.215,.66,0,.090,.066,.078)); /* bare shoulders */
+  lathe(torso,skinPlain,[[.180,.58],[.178,.66],[.145,.74],[.098,.82]],.68);
  }else{
-  lathe(torso,jeans,[[.232,-.20],[.244,-.10],[.240,.02]],.78);   /* pelvis */
-  lathe(torso,outM,[[.258,-.10],[.252,.02],[.238,.18],[.252,.34],[.288,.48],
-   [.282,.58],[.225,.68],[.135,.735]],.76);                      /* sweater */
-  ring(torso,outDark,0,-.085,0,.254,.034,.76);                   /* ribbed hem */
-    /* plaid shirt collar, placket and buttons */
-  ring(torso,plaid,0,.705,.01,.118,.034,.82);
-  [-1,1].forEach(s=>{sweep(torso,plaid,[[s*.105,.715,.085],[s*.082,.625,.175],
-    [s*.028,.555,.202]],.042,.024,12,8);});
-  const pl=ell(torso,plaid,0,.565,.208,.036,.120,.018);pl.rotation.x=-.10;
-  [.615,.545,.475].forEach(y=>ell(torso,mat('#e8e0d0'),0,y,.222,.010,.010,.008));
-  /* necklaces with pendants */
-  [[.705,.475,.0055],[.705,.385,.005]].forEach(([top,bot,r],i)=>{
-   sweep(torso,new THREE.MeshStandardMaterial({color:col('#3a2a4a'),roughness:.35,metalness:.55}),
-    [[-.105,top,.105],[-.135,(top+bot)/2,.195],[0,bot,.232],
-     [.135,(top+bot)/2,.195],[.105,top,.105]],r,r,26,7);
-   ell(torso,gold,0,bot-.022,.224,i?.028:.021,i?.036:.027,.016);
-   ell(torso,mat('#8a4a3a',{roughness:.3}),0,bot-.022,.238,i?.014:.010,i?.019:.014,.008);});
+  lathe(torso,jeans,[[.222,-.20],[.234,-.09],[.230,.02]],.76);
+  lathe(torso,outM,[[.248,-.10],[.242,.02],[.228,.18],[.242,.34],[.276,.47],
+   [.270,.57],[.215,.67],[.128,.725]],.74);                     /* sweater */
+  ring(torso,outDark,0,-.082,0,.244,.032,.74);
+  ring(torso,plaid,0,.695,.01,.112,.032,.8);                    /* plaid collar */
+  [-1,1].forEach(s=>{const v=cone(torso,plaid,s*.062,.60,.175,.052,.20,6);
+   v.rotation.x=Math.PI;v.rotation.z=s*.35;v.scale.z=.38;});    /* collar V */
+  [.60,.53,.46].forEach(y=>ell(torso,M({color:col('#e8e0d0')}),0,y,.205,.010,.010,.008));
+  [[.69,.46],[.69,.375]].forEach(([top,bot],i)=>{               /* necklaces */
+   sweep(torso,M({color:col('#3a2a4a'),roughness:.35,metalness:.5}),
+    [[-.10,top,.10],[-.13,(top+bot)/2,.185],[0,bot,.22],
+     [.13,(top+bot)/2,.185],[.10,top,.10]],.005,.005);
+   ell(torso,gold,0,bot-.024,.212,i?.027:.020,i?.035:.026,.015);
+   ell(torso,M({color:col('#8a4a3a'),roughness:.3}),0,bot-.024,.226,i?.013:.010,i?.018:.013,.008);});
  }
- /* neck + trapezius */
- sweep(torso,skin,[[0,.66,-.01],[0,.78,0],[0,.90,.012]],.082,.068);
+ sweep(torso,skinPlain,[[0,.64,-.01],[0,.76,0],[0,.87,.012]],.076,.062); /* neck */
 
- /* ===== arms: shoulder, upper arm, elbow, forearm, hand + fingers ===== */
+ /* ===== arms ===== */
  ['armL','armR'].forEach((k,i)=>{const sgn=i?1:-1;
-  const sh=new THREE.Group();sh.position.set(sgn*(fem?.252:.272),.60,0);
-  const baseZ=sgn*(fem?.13:.10);sh.rotation.z=baseZ;torso.add(sh);
-  ell(sh,outM,-sgn*.018,.012,0,fem?.090:.098,fem?.096:.104,fem?.090:.098); /* sleeve cap */
-  sweep(sh,outM,[[0,.03,0],[sgn*.028,-.17,.012],[sgn*.042,-.345,.022]],
-    fem?.082:.090,fem?.086:.072);                                 /* upper arm sleeve */
-  const el=new THREE.Group();el.position.set(sgn*.042,-.345,.022);
-  el.rotation.x=fem?-.38:-.30;sh.add(el);
-    if(fem){sweep(el,outM,[[0,.02,0],[sgn*.012,-.16,.018],[sgn*.016,-.30,.030]],
-     .084,.064);                                                 /* wide knit sleeve */
-   ring(el,outDark,sgn*.016,-.295,.030,.062,.022,1);}            /* cuff */
-  else{sweep(el,plaid,[[0,.03,0],[sgn*.008,-.075,.010]],.078,.072,8,12); /* rolled plaid cuff */
-   sweep(el,skin,[[sgn*.008,-.06,.010],[sgn*.014,-.19,.024],[sgn*.016,-.305,.034]],
-     .056,.042);}                                                /* bare forearm */
-  if(!fem&&i===0){/* watch on his left wrist */
-   ring(el,mat('#5a3a22',{roughness:.5}),sgn*.016,-.272,.032,.046,.016,1);
-   const face=new THREE.Mesh(new THREE.CylinderGeometry(.034,.034,.018,24),gold);
-   face.rotation.x=Math.PI/2;add(el,face,sgn*.016,-.272,.082);
-   const dial=new THREE.Mesh(new THREE.CylinderGeometry(.027,.027,.020,24),mat('#fff8ec'));
-   dial.rotation.x=Math.PI/2;add(el,dial,sgn*.016,-.272,.084);}
-  /* hand: palm, four fingers, thumb */
-  const hand=new THREE.Group();hand.position.set(sgn*.016,-.315,.032);el.add(hand);
-  ell(hand,skin,0,-.052,0,.050,.074,.030);
-  [-.030,-.010,.010,.030].forEach((fx,fi)=>{
-   const len=[.052,.066,.070,.056][fi];
-   sweep(hand,skin,[[fx,-.105,.004],[fx*1.08,-.105-len*.55,.012],
-    [fx*1.12,-.105-len,.026]],.0135,.0095,10,8);});
-  sweep(hand,skin,[[-sgn*.040,-.045,.010],[-sgn*.058,-.085,.024],
-   [-sgn*.052,-.118,.034]],.013,.009,10,8);                      /* thumb */
+  const sh=new THREE.Group();sh.position.set(sgn*(fem?.24:.26),.59,0);
+  const baseZ=sgn*(fem?.14:.11);sh.rotation.z=baseZ;torso.add(sh);
+  ell(sh,outM,-sgn*.015,.015,0,fem?.084:.092,fem?.090:.098,fem?.084:.092);
+  sweep(sh,outM,[[0,.03,0],[sgn*.026,-.17,.012],[sgn*.04,-.34,.022]],
+   fem?.082:.092,fem?.086:.074);
+  const el=new THREE.Group();el.position.set(sgn*.04,-.34,.022);
+  el.rotation.x=fem?-.40:-.32;sh.add(el);
+  ell(el,outM,0,0,0,.062,.062,.062);
+  if(fem){sweep(el,outM,[[0,.02,0],[sgn*.012,-.16,.018],[sgn*.016,-.295,.030]],.078,.060);
+   ring(el,outDark,sgn*.016,-.29,.030,.058,.020,1);}
+  else{sweep(el,plaid,[[0,.03,0],[sgn*.008,-.07,.010]],.072,.066);
+   sweep(el,skinPlain,[[sgn*.008,-.055,.010],[sgn*.014,-.19,.024],[sgn*.016,-.30,.034]],.052,.039);}
+  if(!fem&&i===0){ring(el,M({color:col('#5a3a22'),roughness:.5}),sgn*.016,-.268,.032,.043,.015,1);
+   const face=cyl(el,gold,sgn*.016,-.268,.078,.032,.032,.017,10);face.rotation.x=Math.PI/2;
+   const dial=cyl(el,M({color:col('#fff8ec')}),sgn*.016,-.268,.082,.025,.025,.018,10);
+   dial.rotation.x=Math.PI/2;}
+  const hand=new THREE.Group();hand.position.set(sgn*.016,-.31,.032);el.add(hand);
+  ell(hand,skinPlain,0,-.055,0,.046,.072,.028);                 /* palm+fingers mass */
+  ell(hand,skinPlain,0,-.125,.006,.040,.030,.024);              /* fingertips */
+  sweep(hand,skinPlain,[[-sgn*.038,-.045,.010],[-sgn*.056,-.085,.024]],.012,.009); /* thumb */
   parts[k]={sh:sh,el:el,baseZ:baseZ};});
 
- /* ===== head: sculpted face ===== */
- const head=new THREE.Group();head.position.y=.86;torso.add(head);parts.head=head;
- ell(head,skin,0,.325,-.012,fem?.238:.226,fem?.278:.272,fem?.232:.228); /* cranium */
- ell(head,skin,0,.165,.035,fem?.200:.190,fem?.225:.218,fem?.190:.184);  /* cheeks/face */
- [-1,1].forEach(s=>{ell(head,skin,s*(fem?.220:.208),.245,-.005,.033,.064,.049); /* ears */
-  ell(head,skinShade,s*(fem?.240:.228),.245,.012,.014,.037,.027);});    /* inner ear */
+ /* ===== head: low-poly sculpted face, painted texture ===== */
+ const head=new THREE.Group();head.position.y=.84;torso.add(head);parts.head=head;
+ ell(head,skin,0,.30,-.01,fem?.205:.196,fem?.238:.232,fem?.200:.196);   /* cranium+face */
+ ell(head,skinPlain,0,.115,.028,fem?.158:.150,fem?.150:.146,fem?.150:.144); /* jaw/cheeks */
+ ell(head,skinPlain,0,.015,.055,.070,.052,.062);                        /* chin */
+ [-1,1].forEach(s=>{ell(head,skinPlain,s*(fem?.192:.184),.215,-.005,.030,.056,.044);
+  ell(head,skinShade,s*(fem?.210:.202),.215,.010,.013,.032,.024);});
  if(fem)[-1,1].forEach(s=>{const hoop=new THREE.Mesh(
-   new THREE.TorusGeometry(.046,.0095,10,28),gold);
-  hoop.rotation.y=Math.PI/2;add(head,hoop,s*.230,.135,0);});            /* gold hoops */
- /* rosy blush */
- [-1,1].forEach(s=>{const b=ell(head,
-   new THREE.MeshStandardMaterial({color:col('#ff7d9c'),roughness:1,transparent:true,opacity:.20}),
-   s*.132,.150,.160,.082,.052,.028);b.rotation.y=s*-.55;
-  const b2=ell(head,new THREE.MeshStandardMaterial({color:col('#ff5f8f'),roughness:1,transparent:true,opacity:.10}),
-   s*.128,.148,.172,.042,.028,.020);b2.rotation.y=s*-.55;});
- /* huge expressive eyes */
- const eyeM=new THREE.MeshPhysicalMaterial({color:col(eyeOf(c)),roughness:.16,clearcoat:.7});
- const darkM=new THREE.MeshStandardMaterial({color:col('#241430'),roughness:.3});
- const whiteM=new THREE.MeshPhysicalMaterial({color:'#ffffff',roughness:.14,clearcoat:.6});
+   new THREE.TorusGeometry(.042,.009,7,16),gold);
+  hoop.rotation.y=Math.PI/2;add(head,hoop,s*.202,.115,0);});
+ const eyeM=M({color:col(eyeOf(c)),roughness:.18});
+ const darkM=M({color:col('#241430'),roughness:.35});
+ const whiteM=M({color:col('#ffffff'),roughness:.2});
  parts.eyes=[];
  [-1,1].forEach(s=>{const eye=new THREE.Group();
-  eye.position.set(s*(fem?.096:.089),fem?.258:.270,0);head.add(eye);parts.eyes.push(eye);
-  ell(eye,whiteM,0,0,.166,fem?.071:.059,fem?.095:.074,.044);            /* eye white */
-  ell(eye,eyeM,0,-.008,.198,fem?.050:.041,fem?.068:.054,.032);          /* iris */
-  ell(eye,darkM,0,-.010,.222,fem?.027:.022,fem?.039:.032,.019);         /* pupil */
-  ell(eye,whiteM,-.018,.028,.232,.0145,.0145,.008);                      /* sparkles */
-  ell(eye,whiteM,.020,-.034,.232,.008,.008,.006);
-  const lid=new THREE.Mesh(new THREE.TorusGeometry(fem?.073:.061,.0085,10,30,Math.PI),darkM);
-  lid.position.set(0,.012,.182);lid.scale.y=fem?1.32:1.22;lid.rotation.x=-.18;
-  add(eye,lid,0,.012,.182);                                              /* upper lash line */
-  const low=new THREE.Mesh(new THREE.TorusGeometry(fem?.060:.051,.005,8,26,Math.PI),skinShade);
-  low.rotation.z=Math.PI;low.scale.y=1.25;add(eye,low,0,-.010,.180);   /* lower lid */
-  if(fem)for(let i=0;i<3;i++){const a=i/2;                              /* lashes */
-   sweep(eye,darkM,[[s*(.038+a*.028),.062-a*.048,.196],
-    [s*(.070+a*.032),.098-a*.050,.198],
-    [s*(.088+a*.036),.118-a*.052,.190 ]],.0055,.0025,8,6);}
-  /* brows */
-  sweep(head,new THREE.MeshStandardMaterial({color:col(shade(hairC,-.05)),roughness:.6}),[[s*.028,fem?.392:.410,.190],[s*.088,fem?.424:.432,.204],
-   [s*.152,fem?.400:.412,.178]],fem?.015:.019,fem?.009:.012,14,8);});
- /* nose + lips */
- ell(head,skin,0,.168,.238,.032,.027,.029);
- [-1,1].forEach(s=>ell(head,skinShade,s*.019,.152,.232,.010,.007,.008));
- const lipM=new THREE.MeshPhysicalMaterial({color:col(fem?'#d95f8a':'#b06a7a'),roughness:.5,clearcoat:.12});
- sweep(head,lipM,[[-.064,.090,.192],[-.032,.066,.222],[0,.062,.230],
-  [.032,.066,.222],[.064,.090,.192]],.0095,.0095,18,8);                  /* smile line */
- ell(head,lipM,0,.046,.200,fem?.038:.031,fem?.015:.011,.017);            /* lower lip */
- [-1,1].forEach(s=>ell(head,lipM,s*.020,.082,.212,.024,.013,.014));     /* upper lip */
+  eye.position.set(s*(fem?.082:.077),fem?.235:.245,0);head.add(eye);parts.eyes.push(eye);
+  ell(eye,whiteM,0,0,.158,fem?.058:.050,fem?.072:.061,.036);           /* almond white */
+  ell(eye,eyeM,0,-.004,.184,fem?.041:.035,fem?.053:.045,.027);         /* iris */
+  ell(eye,darkM,0,-.005,.202,fem?.022:.018,fem?.030:.026,.016);        /* pupil */
+  ell(eye,whiteM,-.013,.020,.208,.010,.010,.006);
+  ell(eye,whiteM,.015,-.026,.208,.006,.006,.005);
+  const lid=new THREE.Mesh(new THREE.TorusGeometry(fem?.054:.047,.0075,6,12,Math.PI),darkM);
+  lid.scale.y=1.18;lid.rotation.x=-.16;add(eye,lid,0,.010,.168);       /* lash line */
+  if(fem)for(let i=0;i<3;i++){const a=i/2;
+   sweep(eye,darkM,[[s*(.030+a*.020),.048-a*.036,.180],
+    [s*(.056+a*.024),.074-a*.038,.182]],.005,.0025);}
+  sweep(head,M({color:shade(hairC,-.05).convertSRGBToLinear(),roughness:.6}),
+   [[s*.024,fem?.345:.358,.172],[s*.076,fem?.372:.380,.184],
+    [s*.130,fem?.352:.362,.160]],fem?.013:.017,fem?.008:.011);});      /* brows */
+ const nose=cone(head,skinPlain,0,.145,.205,.026,.075,7);              /* nose */
+ nose.rotation.x=Math.PI/2+.35;nose.scale.x=.78;
+ const lipM=M({color:col(fem?'#c94f78':'#a85a6e'),roughness:.5});
+ ell(head,lipM,0,.062,.178,fem?.042:.036,fem?.016:.012,.020);           /* lips */
+ ell(head,lipM,0,.040,.172,fem?.032:.027,fem?.013:.010,.017);
 
- /* ===== voluminous wavy hair: tapered strands in layers ===== */
+ /* ===== hair: faceted sculpted masses with strand texture ===== */
  const hair=new THREE.Group();head.add(hair);parts.hair=hair;
- const strand=(pts,r0,r1,m)=>sweep(hair,m||hairM,pts,r0,Math.min(r1,.014),26,14);
  const style=c.hair||(fem?'long':'short');
  if(style!=='bald'){
-  ell(hair,hairM,0,.425,-.085,fem?.262:.242,fem?.262:.244,fem?.248:.238); /* scalp volume */
-  ell(hair,hairDark,0,.335,-.115,fem?.248:.230,fem?.250:.232,fem?.210:.205);
+  ell(hair,hairM,0,.395,-.075,fem?.228:.212,fem?.225:.210,fem?.216:.208); /* scalp cap */
+  ell(hair,hairDark,0,.315,-.105,fem?.216:.200,fem?.215:.200,fem?.185:.180);
  }
  if(style==='long'){
-  /* center-part fringe sweeping to both sides */
-  [-1,1].forEach(s=>{const sw=ell(hair,hairM,s*.128,.555,.045,.155,.082,.140);
-   sw.rotation.z=s*-.42;sw.rotation.y=s*.25;
-});
+  [-1,1].forEach(s=>{const sw=ell(hair,hairLight,s*.108,.505,.040,.135,.070,.122);
+   sw.rotation.z=s*-.45;sw.rotation.y=s*.25;});                          /* swept fringe */
+  ell(hair,hairDark,0,-.18,-.175,.262,.50,.145);                         /* back cascade */
   [-1,1].forEach(s=>{
-   strand([[s*.008,.600,.070],[s*.120,.575,.145],[s*.212,.478,.142],[s*.242,.345,.100]],.062,.038,hairLight);
-   strand([[s*.026,.615,.030],[s*.155,.588,.095],[s*.236,.462,.078],[s*.256,.320,.040]],.056,.034);
-   /* cascading side waves down past the waist */
-   for(let i=0;i<9;i++){const z=.125-i*.040,x0=s*(.200+((i%3)*.020));
-    const sway=(i%2?1:-1)*.055,len=.78+((i*37)%5)*.11;
-    strand([[x0,.52-i*.022,z],[s*.288,.22,z-.01],[s*(.258+sway),-.08,z-.02],
-     [s*(.292-sway),-.38,z-.03],[s*.264,.52-len,z-.035]],
-     .072,.022,i%3===0?hairLight:(i%3===1?hairM:hairDark));}
-   /* front strands over the shoulders */
-   strand([[s*.185,.42,.145],[s*.255,.16,.172],[s*.224,-.14,.182],[s*.250,-.42,.162]],.060,.026,hairLight);
-   strand([[s*.155,.46,.160],[s*.208,.20,.192],[s*.192,-.12,.198]],.042,.020);});
-  /* back cascade */
-  ell(hair,hairDark,0,-.12,-.195,.295,.54,.160);
-  for(let i=0;i<8;i++){const x=-.21+i*.06,sway=(i%2?1:-1)*.04;
-   strand([[x,.52,-.17],[x+sway,.18,-.255],[x-sway,-.20,-.265],[x+sway*.6,-.62-((i*29)%4)*.09,-.235]],
-    .064,.020,i%2?hairM:hairLight);}
+   for(let i=0;i<4;i++){const y=.34-i*.30,z=.055-i*.045;
+    const lock=ell(hair,i%2?hairM:hairLight,s*(.225+((i%2)*.018)),y,z,
+     .082,.185,.078);lock.rotation.z=s*(i%2?.10:-.07);}                  /* wavy side locks */
+   const front=ell(hair,hairLight,s*.205,-.02,.125,.062,.30,.060);
+   front.rotation.z=s*.06;                                               /* front strand */
+   const tip=cone(hair,hairM,s*.235,-.62,-.06,.075,.34,7);
+   tip.rotation.x=Math.PI;});                                            /* cascade tip */
+  for(let i=0;i<5;i++){const x=-.16+i*.08;
+   const tip=cone(hair,i%2?hairM:hairDark,x,-.70-((i*29)%3)*.07,-.19,.070,.36,7);
+   tip.rotation.x=Math.PI;}
  }else if(style==='curly'){
-  for(let i=0;i<26;i++){const a=(i/25)*Math.PI*2,r=.205+((i*31)%4)*.018;
-   ell(hair,i%3?hairM:hairLight,Math.sin(a)*r,.50-Math.abs(Math.cos(a))*.10-((i*17)%3)*.035,
-    Math.cos(a)*r*.92-.045,.082,.082,.082);}
-  for(let i=0;i<12;i++){const a=(i/11-.5)*2.5;
-   ell(hair,i%2?hairLight:hairM,Math.sin(a)*.16,.635-Math.abs(a)*.05,Math.cos(a)*.13-.04,.078,.078,.078);}
-  if(fem)[-1,1].forEach(s=>{for(let i=0;i<6;i++)
-   ell(hair,i%2?hairM:hairDark,s*(.255+Math.sin(i*1.7)*.025),.24-i*.19,-.03,.088,.095,.088);});
+  for(let i=0;i<20;i++){const a=(i/19)*Math.PI*2,r=.185+((i*31)%4)*.016;
+   ico(hair,i%3?hairM:hairLight,Math.sin(a)*r,.46-Math.abs(Math.cos(a))*.09-((i*17)%3)*.03,
+    Math.cos(a)*r*.92-.04,.075,.075,.075);}
+  for(let i=0;i<10;i++){const a=(i/9-.5)*2.5;
+   ico(hair,i%2?hairLight:hairM,Math.sin(a)*.145,.585-Math.abs(a)*.045,
+    Math.cos(a)*.12-.035,.070,.070,.070);}
+  if(fem)[-1,1].forEach(s=>{for(let i=0;i<5;i++)
+   ico(hair,i%2?hairM:hairDark,s*(.228+Math.sin(i*1.7)*.022),.20-i*.18,-.03,.080,.086,.080);});
  }else if(style==='bun'){
-  strand([[-.20,.50,.10],[-.10,.60,.14],[.06,.615,.13],[.20,.52,.09]],.045,.032,hairLight);
-  ell(hair,hairM,0,.665,-.14,.145,.135,.145);
-  ell(hair,hairLight,-.05,.71,-.11,.085,.075,.085);
-  [-1,1].forEach(s=>strand([[s*.21,.44,.06],[s*.24,.28,.07],[s*.225,.14,.05]],.030,.013));
+  const sw=ell(hair,hairLight,0,.545,.055,.175,.062,.125);sw.rotation.x=-.25;
+  ico(hair,hairM,0,.615,-.13,.132,.124,.132);
+  ico(hair,hairLight,-.045,.655,-.10,.078,.070,.078);
+  [-1,1].forEach(s=>sweep(hair,hairM,[[s*.185,.42,.05],[s*.21,.27,.06],[s*.20,.15,.04]],.027,.012));
  }else if(style==='mohawk'){
-  for(let i=0;i<7;i++){const z=.17-i*.065;
-   strand([[0,.52,z],[0,.74-Math.abs(i-3)*.025,z-.02],[0,.60,z-.055]],.052,.030,i%2?hairLight:hairM);}
-  [-1,1].forEach(s=>ell(hair,hairDark,s*.205,.36,-.03,.055,.16,.19));
- }else{ /* short wavy quiff, swept up and back */
-  for(let i=0;i<9;i++){const x=-.175+i*.044,lift=.625-Math.abs(i-4)*.014;
-   strand([[x,.50,.155],[x*1.06,lift,.055],[x*1.10,lift-.055,-.085],[x*1.05,.50,-.185]],
-    .056,.032,i%3===0?hairLight:hairM);}
-  strand([[-.205,.47,.12],[-.10,.545,.175],[.045,.535,.185],[.185,.465,.13]],.040,.026,hairLight);
+  for(let i=0;i<7;i++){const z=.15-i*.058;
+   const spike=cone(hair,i%2?hairLight:hairM,0,.62-Math.abs(i-3)*.022,z,.055,.30,7);
+   spike.rotation.x=-.28;spike.scale.x=.55;}
+  [-1,1].forEach(s=>ell(hair,hairDark,s*.182,.34,-.03,.048,.145,.172));
+ }else{ /* short wavy quiff */
+  for(let i=0;i<7;i++){const x=-.15+i*.05;
+   const tuft=ell(hair,i%3===0?hairLight:hairM,x,.565-Math.abs(i-3)*.014,.045,
+    .062,.088,.155);tuft.rotation.x=-.42;tuft.rotation.z=(i-3)*.07;}
+  const fringe=ell(hair,hairLight,0,.50,.125,.175,.058,.085);fringe.rotation.x=-.3;
   [-1,1].forEach(s=>{
-   strand([[s*.225,.48,.05],[s*.248,.32,.035],[s*.232,.185,.02]],.042,.024); /* sides */
-   strand([[s*.20,.52,-.10],[s*.235,.34,-.13],[s*.215,.20,-.10]],.044,.026,hairDark);
-   });
-  ell(hair,hairDark,0,.42,-.165,.215,.205,.135);                        /* back volume */
-  const quiff=ell(hair,hairM,0,.575,-.02,.205,.105,.205);quiff.rotation.x=-.18;
+   ell(hair,hairM,s*.202,.36,.02,.052,.150,.120);                        /* sides */
+   ell(hair,hairDark,s*.19,.34,-.10,.052,.140,.095);});
+  ell(hair,hairDark,0,.40,-.15,.192,.185,.122);                          /* back volume */
  }
- /* warm cinematic key light that travels with the character */
- const key=new THREE.PointLight(0xffe2c4,.42,4.6);
- key.position.set(.7,2.55,1.15);g.add(key);
- const rim=new THREE.PointLight(0xffb7c9,.30,4.2);
- rim.position.set(-.85,2.35,-.9);g.add(rim);
+ /* warm key + rim light travelling with the character */
+ const key=new THREE.PointLight(0xffe2c4,.40,4.6);
+ key.position.set(.7,2.45,1.15);g.add(key);
+ const rim=new THREE.PointLight(0xffb7c9,.28,4.2);
+ rim.position.set(-.85,2.25,-.9);g.add(rim);
  g.userData.parts=parts;
- g.userData.disney={gender:fem?'f':'m',meshes:meshCount,human:true,boxes:0};
+ g.userData.disney={gender:fem?'f':'m',meshes:meshCount,human:true,boxes:0,style:'64bit'};
+ g.userData.style64=true;
  return g;
 }
 function animateChar(ch,moving,phase,tt,wave){
@@ -1297,7 +1363,7 @@ function animateChar(ch,moving,phase,tt,wave){
 function buildIsland3D(){
  const scene=T.scene;
  /* sky dome */
- T.sky=new THREE.Mesh(new THREE.SphereGeometry(220,24,16),new THREE.ShaderMaterial({
+ T.sky=new THREE.Mesh(new THREE.SphereGeometry(220,18,12),new THREE.ShaderMaterial({
   side:THREE.BackSide,depthWrite:false,fog:false,
   uniforms:{pr:{value:0}},
   vertexShader:'varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
@@ -1306,13 +1372,14 @@ function buildIsland3D(){
     vec3 top=mix(vec3(.30,.17,.50),vec3(.07,.05,.22),pr);
     vec3 mid=mix(vec3(.72,.34,.48),vec3(.42,.20,.45),pr);
     vec3 hor=mix(vec3(1.,.72,.50),vec3(.98,.55,.42),pr);
-    vec3 col=h<.62?mix(hor,mid,smoothstep(.30,.62,h)):mix(mid,top,smoothstep(.62,.92,h));
+    float hb=floor(h*16.0)/16.0; /* banded 64-bit sky */
+    vec3 col=hb<.62?mix(hor,mid,smoothstep(.30,.62,hb)):mix(mid,top,smoothstep(.62,.92,hb));
     gl_FragColor=vec4(col,1.0);}`}));
  scene.add(T.sky);
- scene.fog=new THREE.Fog(0xd98a8a,72,195);
+ scene.fog=new THREE.Fog(0xc97a8a,85,210);
  /* lights */
- T.hemi=new THREE.HemisphereLight(0xffd9c0,0x2a7a74,.52);scene.add(T.hemi);
- T.sun=new THREE.DirectionalLight(0xffbe82,1.02);
+ T.hemi=new THREE.HemisphereLight(0xffe0c8,0x2a7a74,.58);scene.add(T.hemi);
+ T.sun=new THREE.DirectionalLight(0xffbe82,1.12);
  T.sun.position.set(-34,20,-26);T.sun.castShadow=true;
  T.sun.shadow.mapSize.set(1024,1024);
  T.sun.shadow.camera.left=-30;T.sun.shadow.camera.right=30;
@@ -1328,76 +1395,147 @@ function buildIsland3D(){
   T.stars=new THREE.Points(geo,new THREE.PointsMaterial({color:0xfff6ec,size:1.7,sizeAttenuation:false,transparent:true,opacity:0,fog:false,depthWrite:false}));
   scene.add(T.stars);})();
  /* water */
- (function(){const geo=new THREE.PlaneGeometry(340,340,44,44);geo.rotateX(-Math.PI/2);
-  T.water=new THREE.Mesh(geo,new THREE.MeshPhongMaterial({color:0x0f7d8c,transparent:true,opacity:.96,shininess:140,specular:0xffc9a0}));
+ (function(){const geo=new THREE.PlaneGeometry(340,340,30,30);geo.rotateX(-Math.PI/2);
+  T.water=new THREE.Mesh(geo,new THREE.MeshPhongMaterial({color:new THREE.Color(0x0a6d8c).convertSRGBToLinear(),transparent:true,opacity:.96,shininess:90,specular:0xffc9a0,flatShading:true}));
   T.water.position.y=-.34;T.waterBase=geo.attributes.position.array.slice();scene.add(T.water);
-  const foam=new THREE.Mesh(new THREE.RingGeometry(.965,1.0,72),
+  const foam=new THREE.Mesh(new THREE.RingGeometry(.965,1.0,40),
    new THREE.MeshBasicMaterial({color:0xfff6ec,transparent:true,opacity:.5,side:THREE.DoubleSide}));
   foam.rotation.x=-Math.PI/2;foam.scale.set(22.4,15.4,1);foam.position.y=-.2;scene.add(foam);T.foam=foam;})();
  /* island ground from logic tiles */
  (function(){const world=buildWorld();const pos=[],col=[],idx=[];
-  const colors={grass:new THREE.Color('#4c9448'),grass2:new THREE.Color('#5da855'),
-   sand:new THREE.Color('#eac88f'),path:new THREE.Color('#d3a878')};
+  const colors={grass:new THREE.Color('#4c9448').convertSRGBToLinear(),grass2:new THREE.Color('#57a047').convertSRGBToLinear(),
+   sand:new THREE.Color('#eccd96').convertSRGBToLinear(),path:new THREE.Color('#d3a878').convertSRGBToLinear()};
+  const jitter=(tx,ty,k)=>{const v=((tx*31+ty*17+k*13)%7-3)*.013;return v;};
   let vi=0;
   for(let ty=0;ty<MH;ty++)for(let tx=0;tx<MW;tx++){
    const k=world.tiles[ty][tx];if(k==='water')continue;
    const x0=tx-MW/2,x1=x0+1,z0=ty-MH/2,z1=z0+1;
-   [[x0,z0],[x1,z0],[x1,z1],[x0,z1]].forEach(p=>{pos.push(p[0],groundH(p[0],p[1]),p[1]);
-    const c=k==='grass'&&((tx*7+ty*13)%5===0)?colors.grass:colors[k==='grass'?'grass2':k];
+   [[x0,z0],[x1,z0],[x1,z1],[x0,z1]].forEach((p,pi)=>{pos.push(p[0],groundH(p[0],p[1]),p[1]);
+    const c=(k==='grass'&&((tx*7+ty*13)%5===0)?colors.grass:colors[k==='grass'?'grass2':k]).clone();
+    const j=jitter(tx,ty,pi);c.offsetHSL(0,0,j);
     col.push(c.r,c.g,c.b);});
    idx.push(vi,vi+2,vi+1,vi,vi+3,vi+2);vi+=4;}
   const geo=new THREE.BufferGeometry();
   geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
   geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));
   geo.setIndex(idx);geo.computeVertexNormals();
-  const ground=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.95}));
+  const ground=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.95,flatShading:true}));
   ground.receiveShadow=true;scene.add(ground);
-  const skirt=new THREE.Mesh(new THREE.CylinderGeometry(1,.52,3.4,64,1,true),mat('#c99a68'));
+  const skirt=new THREE.Mesh(new THREE.CylinderGeometry(1,.52,3.4,36,1,true),mat('#c99a68'));
   skirt.scale.set(21.9,1,15);skirt.position.y=-1.75;scene.add(skirt);
   /* decoration */
   world.deco.forEach(d=>{const x=d.x-MW/2+.5,z=d.y-MH/2+.5,y=groundH(x,z);
    if(d.kind==='tree'){const tr=new THREE.Group();
-    const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.13,.19,1.15,10),mat('#6e4525'));
-    trunk.position.y=.57;trunk.castShadow=true;tr.add(trunk);
-    const pink=d.v>.72;
-    [[0,1.65,0,.92],[-.55,1.25,.1,.62],[.55,1.3,-.08,.66]].forEach(s=>{
-     const fol=new THREE.Mesh(new THREE.SphereGeometry(s[3],16,12),
-      mat(pink?'#dd7ba4':'#357a41',{roughness:.9}));
-     fol.position.set(s[0],s[1],s[2]);fol.castShadow=true;tr.add(fol);});
-    tr.position.set(x,y,z);tr.rotation.y=d.v*6.28;scene.add(tr);}
+    const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.11,.20,1.25,7),mat('#6e4525'));
+    trunk.position.y=.62;trunk.rotation.z=(d.v-.5)*.14;trunk.castShadow=true;tr.add(trunk);
+    [[-.28,.95,.05,.5],[.3,1.05,-.04,-.55]].forEach(br=>{
+     const branch=new THREE.Mesh(new THREE.CylinderGeometry(.045,.075,.75,6),mat('#6e4525'));
+     branch.position.set(br[0],br[1],br[2]);branch.rotation.z=br[3];branch.castShadow=true;tr.add(branch);});
+    const pink=d.v>.82;
+    const leafTex=paintedTexture(pink?'pinkleaf':'leaf');
+    [[0,1.85,0,.95],[-.58,1.38,.12,.64],[.58,1.44,-.1,.68],[.05,1.30,.42,.55]].forEach((s,si)=>{
+     const fol=new THREE.Mesh(new THREE.IcosahedronGeometry(s[3],0),
+      mat(pink?'#e98fb4':'#4ca355',{roughness:.92,map:leafTex}));
+     fol.position.set(s[0],s[1],s[2]);fol.rotation.set(si*1.3,si*2.1,si*.7);
+     fol.scale.y=.88;fol.castShadow=true;tr.add(fol);});
+    if(pink)for(let i=0;i<6;i++){const bl=new THREE.Mesh(new THREE.IcosahedronGeometry(.09,0),
+      mat('#ffd9e8',{roughness:.7}));
+     bl.position.set(Math.sin(i*2.4)*.75,1.45+((i*37)%4)*.22,Math.cos(i*2.4)*.75);tr.add(bl);}
+    tr.position.set(x,y,z);tr.rotation.y=d.v*6.28;
+    const sc=.9+d.v*.45;tr.scale.set(sc,sc,sc);scene.add(tr);}
    else if(d.kind==='flower'){const fl=new THREE.Group();
-    const stem=new THREE.Mesh(new THREE.CylinderGeometry(.02,.02,.34,6),mat('#3f8e4d'));
-    stem.position.y=.17;fl.add(stem);
-    const head=new THREE.Mesh(new THREE.SphereGeometry(.1,10,8),
-     mat(['#ff7aa2','#ffd166','#ffffff'][Math.floor(d.v*3)],{roughness:.6}));
-    head.position.y=.38;head.scale.y=.7;fl.add(head);
+    for(let i=0;i<3;i++){const fx=(i-1)*.22,fz=((i*37)%3-1)*.16;
+     const stem=new THREE.Mesh(new THREE.CylinderGeometry(.018,.024,.36,5),mat('#3f8e4d'));
+     stem.position.set(fx,.18,fz);fl.add(stem);
+     const petal=new THREE.Mesh(new THREE.ConeGeometry(.11,.16,6),
+      mat(['#ff7aa2','#ffd166','#ffffff'][Math.floor(d.v*3)],{roughness:.6}));
+     petal.position.set(fx,.42,fz);petal.rotation.x=Math.PI;fl.add(petal);
+     const core=new THREE.Mesh(new THREE.IcosahedronGeometry(.05,0),mat('#ff9e4f'));
+     core.position.set(fx,.46,fz);fl.add(core);}
     fl.position.set(x,y,z);scene.add(fl);}
-   else{const rock=new THREE.Mesh(new THREE.DodecahedronGeometry(.34,0),mat('#a894bc'));
+   else{const rock=new THREE.Mesh(new THREE.DodecahedronGeometry(.34,0),mat('#a894bc',{map:paintedTexture('stone')}));
     rock.position.set(x,y+.16,z);rock.rotation.set(d.v*3,d.v*5,0);rock.castShadow=true;scene.add(rock);}});
+  /* grass tufts, bushes and stepping stones: 64-bit ground detail */
+  const rnd2=seeded();
+  for(let i=0;i<170;i++){const x=(rnd2()-.5)*39,z=(rnd2()-.5)*25;
+   if(groundH(x,z)<.12)continue;
+   const tuft=new THREE.Mesh(new THREE.ConeGeometry(.13,.34,5),
+    mat(i%3?'#57a047':'#79bd6b',{roughness:.95}));
+   tuft.position.set(x,groundH(x,z)+.15,z);tuft.rotation.y=rnd2()*6.28;
+   tuft.rotation.z=(rnd2()-.5)*.25;scene.add(tuft);}
+  for(let i=0;i<26;i++){const x=(rnd2()-.5)*37,z=(rnd2()-.5)*23;
+   if(groundH(x,z)<.15)continue;
+   const bush=new THREE.Mesh(new THREE.IcosahedronGeometry(.34+rnd2()*.3,0),
+    mat(i%6?'#4ca355':'#dd7ba4',{roughness:.92,map:paintedTexture(i%6?'leaf':'pinkleaf')}));
+   bush.position.set(x,groundH(x,z)+.26,z);bush.scale.y=.72;
+   bush.rotation.y=rnd2()*6.28;bush.castShadow=true;scene.add(bush);}
+  for(let i=0;i<15;i++){const x=-11.5+i*1.62,z=9.5-i*1.02;
+   const st=new THREE.Mesh(new THREE.CylinderGeometry(.34,.42,.10,7),
+    mat('#b8a8c8',{map:paintedTexture('stone'),roughness:.95}));
+   st.position.set(x,groundH(x,z)+.05,z);st.rotation.y=i*1.7;
+   st.receiveShadow=true;scene.add(st);}
+  /* little wooden dock + boat on the south shore */
+  const dock=new THREE.Group();const wood=mat('#96653c',{map:paintedTexture('wood')});
+  for(let i=0;i<6;i++){const plank=new THREE.Mesh(new THREE.BoxGeometry(1.5,.12,.62),wood);
+   plank.position.set(0,.32,i*.66);plank.castShadow=true;dock.add(plank);}
+  [[-.65,.2],[.65,.2],[-.65,3.4],[.65,3.4]].forEach(p=>{
+   const post=new THREE.Mesh(new THREE.CylinderGeometry(.09,.11,.95,6),mat('#6e4525'));
+   post.position.set(p[0],0,p[1]);dock.add(post);});
+  const boat=new THREE.Group();
+  const hull=new THREE.Mesh(new THREE.CylinderGeometry(.62,.30,2.3,7,1),mat('#e8437c',{roughness:.7}));
+  hull.rotation.z=Math.PI/2;hull.scale.set(1,1,.62);hull.castShadow=true;boat.add(hull);
+  const mast=new THREE.Mesh(new THREE.CylinderGeometry(.045,.055,1.9,6),mat('#6e4525'));
+  mast.position.y=.95;boat.add(mast);
+  const sailGeo=new THREE.BufferGeometry();
+  sailGeo.setAttribute('position',new THREE.Float32BufferAttribute(
+   [0,1.82,0, 0,.28,0, .95,.34,0],3));
+  sailGeo.setIndex([0,1,2]);sailGeo.computeVertexNormals();
+  const sail=new THREE.Mesh(sailGeo,new THREE.MeshStandardMaterial(
+   {color:0xfff6ec,side:THREE.DoubleSide,flatShading:true,roughness:.9}));
+  boat.add(sail);
+  const bHeart=heartMesh(.22,'#ff4f86');bHeart.position.set(.34,1.0,.02);boat.add(bHeart);
+  boat.position.set(1.75,.02,3.1);boat.rotation.y=.5;dock.add(boat);
+  dock.position.set(-6.5,-.18,12.6);dock.rotation.y=.18;scene.add(dock);
+  /* distant low-poly islands on the horizon */
+  [[-78,-64,16],[64,-88,20],[96,18,13],[-96,26,15]].forEach(isl=>{
+   const m=new THREE.Mesh(new THREE.ConeGeometry(isl[2],isl[2]*.34,8),
+    mat('#7a5a9e',{roughness:1}));
+   m.position.set(isl[0],-.4,isl[1]);scene.add(m);
+   const cap=new THREE.Mesh(new THREE.ConeGeometry(isl[2]*.42,isl[2]*.2,8),
+    mat('#4ca355',{roughness:1}));
+   cap.position.set(isl[0],isl[2]*.2,isl[1]);scene.add(cap);});
  })();
  /* clouds */
  T.clouds=[];
  for(let i=0;i<7;i++){const cl=new THREE.Group();
   const cm=mat('#ffe9e2',{roughness:1,transparent:true,opacity:.88});
-  [[0,0,0,3.2],[2.6,-.3,.4,2.2],[-2.6,-.4,-.3,2.4]].forEach(s=>{
-   const puff=new THREE.Mesh(new THREE.SphereGeometry(s[3],14,10),cm);
+  [[0,0,0,3.2],[2.6,-.3,.4,2.2],[-2.6,-.4,-.3,2.4],[1.2,.5,-.6,1.8]].forEach(s=>{
+   const puff=new THREE.Mesh(new THREE.IcosahedronGeometry(s[3],0),cm);
    puff.position.set(s[0],s[1],s[2]);puff.scale.y=.42;cl.add(puff);});
   cl.position.set(-70+i*22,26+(i%3)*5,-58-(i%2)*22);scene.add(cl);T.clouds.push(cl);}
  /* lighthouse */
  (function(){const p=W3(G?G.lighthouse.x:38*TILE,G?G.lighthouse.y:4*TILE);
   const lh=new THREE.Group();const baseY=groundH(p.x+.5,p.z+2);
-  const stripes=['#fff6ec','#e8437c','#fff6ec','#e8437c','#fff6ec','#e8437c'];
+  const stripes=['#fff6ec','#d92f68','#fff6ec','#d92f68','#fff6ec','#d92f68'];
   stripes.forEach((c,i)=>{const seg=new THREE.Mesh(
-    new THREE.CylinderGeometry(1.02-i*.075,1.1-i*.075,1.05,22),mat(c,{roughness:.6}));
+    new THREE.CylinderGeometry(1.02-i*.075,1.1-i*.075,1.05,12),mat(c,{roughness:.6}));
    seg.position.y=.52+i*1.05;seg.castShadow=true;lh.add(seg);});
-  const gallery=new THREE.Mesh(new THREE.CylinderGeometry(.86,.86,.18,22),mat('#2b1836'));
+  const gallery=new THREE.Mesh(new THREE.CylinderGeometry(.86,.86,.18,12),mat('#2b1836'));
+  for(let i=0;i<10;i++){const a=i/10*Math.PI*2;const rail=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.42,5),mat('#2b1836'));rail.position.set(Math.sin(a)*.8,6.68,Math.cos(a)*.8);lh.add(rail);}
   gallery.position.y=6.4;lh.add(gallery);
   T.lampMat=mat('#b8a8c8',{emissive:0xffe66d,emissiveIntensity:.12,roughness:.3});
-  const lamp=new THREE.Mesh(new THREE.CylinderGeometry(.52,.52,.78,14),T.lampMat);
+  const lamp=new THREE.Mesh(new THREE.CylinderGeometry(.52,.52,.78,10),T.lampMat);
   lamp.position.y=6.9;lh.add(lamp);
-  const roof=new THREE.Mesh(new THREE.ConeGeometry(.85,.85,22),mat('#2b1836'));
+  const roof=new THREE.Mesh(new THREE.ConeGeometry(.85,.85,12),mat('#2b1836'));
   roof.position.y=7.7;roof.castShadow=true;lh.add(roof);
-  const door=new THREE.Mesh(new THREE.BoxGeometry(.62,1.15,.12),mat('#5a3a22'));
+  const lhBase=new THREE.Mesh(new THREE.CylinderGeometry(1.45,1.7,.55,10),
+   mat('#9a8ab0',{map:paintedTexture('stone')}));
+  lhBase.position.y=.1;lhBase.castShadow=true;lh.add(lhBase);
+  [[1.9,.95],[3.6,.82],[5.2,.7]].forEach(w=>{const win=new THREE.Mesh(
+   new THREE.BoxGeometry(.3,.42,.1),mat('#ffd166',{emissive:0xffc95e,emissiveIntensity:.55}));
+   win.position.set(0,w[0],w[1]);lh.add(win);});
+  const door=new THREE.Mesh(new THREE.BoxGeometry(.62,1.15,.12),
+   mat('#7d4f2c',{map:paintedTexture('wood')}));
   door.position.set(0,.58,1.06);lh.add(door);
   const dHeart=heartMesh(.3,'#ff7aa2');dHeart.position.set(0,.72,1.16);lh.add(dHeart);T.doorHeart=dHeart;
   const beamGeo=new THREE.ConeGeometry(2.6,26,20,1,true);beamGeo.translate(0,-13,0);beamGeo.rotateX(-Math.PI/2);
@@ -1415,7 +1553,7 @@ function buildIsland3D(){
   const sym=textSprite('🌙⭐💗',1.5);sym.position.set(c.x+.5,groundH(c.x+.5,c.z+.5)+1.75,c.z+.5);scene.add(sym);
   const l=W3(G?G.lookout.x:24*TILE,G?G.lookout.y:5*TILE);
   const look=new THREE.Group();const ly=groundH(l.x+.5,l.z+.5);
-  const deck=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.6,.22,20),mat('#8a5a33'));
+  const deck=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.6,.22,12),mat('#96653c',{map:paintedTexture('wood')}));
   deck.position.y=.11;deck.receiveShadow=true;look.add(deck);
   [[-1.1,-1.1],[1.1,-1.1],[-1.1,1.1],[1.1,1.1]].forEach(p=>{
    const post=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.85,8),mat('#6e4525'));
@@ -1464,11 +1602,11 @@ function buildDynamic3D(){
  const pp=W3(G.partner.x,G.partner.y);
  T.partner3d.position.set(pp.x+.5,groundH(pp.x+.5,pp.z+.5),pp.z+.5);
  T.partner3d.rotation.y=.25;
- const pHeart=heartMesh(.3,'#ff7aa2');pHeart.position.y=2.78;T.partner3d.add(pHeart);T.partnerHeart=pHeart;
+ const pHeart=heartMesh(.3,'#ff7aa2');pHeart.position.y=2.48;T.partner3d.add(pHeart);T.partnerHeart=pHeart;
  /* memories: pedestal + floating photo frame + light pillar */
  T.mem3d=G.memories.map(m=>{const p=W3(m.x,m.y),x=p.x+.5,z=p.z+.5,y=groundH(x,z);
   const grp=new THREE.Group();
-  const ped=new THREE.Mesh(new THREE.CylinderGeometry(.42,.55,.8,14),mat('#9a8ab0'));
+  const ped=new THREE.Mesh(new THREE.CylinderGeometry(.42,.55,.8,10),mat('#9a8ab0',{map:paintedTexture('stone')}));
   ped.position.y=.4;ped.castShadow=true;grp.add(ped);
   const frame=new THREE.Group();
   const border=new THREE.Mesh(new THREE.BoxGeometry(1.24,.98,.07),mat('#e8b45a',{metalness:.4,roughness:.4}));
@@ -1477,7 +1615,7 @@ function buildDynamic3D(){
    new THREE.MeshBasicMaterial({map:memoryTexture(m.m)}));
   photo.position.z=.045;frame.add(photo);
   frame.position.y=1.75;grp.add(frame);
-  const pillar=new THREE.Mesh(new THREE.CylinderGeometry(.3,.5,7,14,1,true),
+  const pillar=new THREE.Mesh(new THREE.CylinderGeometry(.3,.5,7,10,1,true),
    new THREE.MeshBasicMaterial({color:0xffe68c,transparent:true,opacity:.1,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}));
   pillar.position.y=3.5;grp.add(pillar);
   const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTexture(),transparent:true,opacity:.8,depthWrite:false}));
@@ -1491,7 +1629,7 @@ function buildDynamic3D(){
  /* lanterns */
  T.lant3d=G.lanterns.map(l=>{const p=W3(l.x,l.y),x=p.x+.5,z=p.z+.5,y=groundH(x,z);
   const grp=new THREE.Group();
-  const post=new THREE.Mesh(new THREE.CylinderGeometry(.06,.08,1.7,10),mat('#5a3a22'));
+  const post=new THREE.Mesh(new THREE.CylinderGeometry(.06,.08,1.7,7),mat('#5a3a22'));
   post.position.y=.85;post.castShadow=true;grp.add(post);
   const capTop=new THREE.Mesh(new THREE.ConeGeometry(.42,.34,4),mat('#2b1836'));
   capTop.position.y=2.12;capTop.rotation.y=Math.PI/4;grp.add(capTop);
@@ -1517,7 +1655,7 @@ function buildDynamic3D(){
    dyn.add(T.constel.line);}})();
  /* snap camera behind player */
  const p=W3(G.player.x,G.player.y);
- T.camPos.set(p.x,groundH(p.x,p.z)+6.7,p.z+9.8);
+ T.camPos.set(p.x,groundH(p.x,p.z)+5.7,p.z+8.4);
 }
 function init3D(){
  if(location.search.includes('mode=2d'))return false;
@@ -1525,10 +1663,10 @@ function init3D(){
  try{
   const holder=document.getElementById('game3d');
   const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5)); /* 64-bit crispness */
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;
   renderer.outputEncoding=THREE.sRGBEncoding;
-  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.07;
   holder.appendChild(renderer.domElement);
   const scene=new THREE.Scene();
   const camera=new THREE.PerspectiveCamera(50,16/9,.1,460);
@@ -1553,7 +1691,7 @@ function render3D(){
  T.sun.position.set(-34,20-pr*13,-26);
  T.sun.color.setHSL(.07-pr*.025,.85,.72-pr*.14);
  T.hemi.intensity=.52-pr*.22;
- T.scene.fog.color.setHSL(.05-pr*.03,.72,.72-pr*.34);
+ T.scene.fog.color.setHSL(.05-pr*.03,.62,.58-pr*.30);
  T.sunSprite.position.y=17-pr*11;T.sunSprite.material.opacity=1-pr*.75;
  /* water + foam + clouds */
  (function(){const pos=T.water.geometry.attributes.position,base=T.waterBase;
@@ -1573,12 +1711,12 @@ function render3D(){
  animateChar(T.player3d,G.player.moving,walkPhase,tt,false);
  animateChar(T.partner3d,false,0,tt+2,pr>.35);
  T.partnerHeart.rotation.y=tt*2.2;
- T.partnerHeart.position.y=2.78+Math.sin(tt*2.4)*.09;
+ T.partnerHeart.position.y=2.48+Math.sin(tt*2.4)*.09;
  /* camera follow */
- const camTarget=new THREE.Vector3(px,py+6.7,pz+9.8);
+ const camTarget=new THREE.Vector3(px,py+5.7,pz+8.4);
  T.camPos.lerp(camTarget,1-Math.pow(.0018,dt));
  T.camera.position.copy(T.camPos);
- T.camera.lookAt(px,py+1.35,pz-1.7);
+ T.camera.lookAt(px,py+1.2,pz-1.5);
  T.sun.target.position.set(px,0,pz);
  /* memories / hearts / lanterns sync */
  T.mem3d.forEach((o,i)=>{const m=G.memories[i];
@@ -1707,7 +1845,7 @@ if(location.search.includes('test=1')){
   ok('share link generated',document.getElementById('shareLink').textContent.includes('#g='));
   const code=document.getElementById('shareLink').textContent.split('#g=')[1];
   ok('share link decodes to story',decodeStory(code).b===story.b&&decodeStory(code).ending==='proposal');
-  /* Disney characters + transformation engine */
+  /* 64-bit characters + transformation engine */
   ok('demo genders m/f',demoStory().charA.gender==='m'&&demoStory().charB.gender==='f');
   ok('transform prompt stored verbatim',TRANSFORM_PROMPT.includes('STRICTLY preserving the original face identity')&&TRANSFORM_PROMPT.includes('Disney/Pixar 3D style'));
   ok('prompt shown in creator',document.getElementById('aiPrompt').value===TRANSFORM_PROMPT);
@@ -1725,9 +1863,9 @@ if(location.search.includes('test=1')){
    ok('photo engine reads skin',r.skin==='#f7c9a0');
    ok('photo engine reads hair',r.hair==='#5a3a22');
    ok('photo engine reads outfit',r.outfit==='#7a2436');})();
-  if(mode3d){ok('disney chars detailed',T.player3d.userData.disney.meshes>90&&T.partner3d.userData.disney.meshes>90);
-   ok('human chars, no boxes',[T.player3d,T.partner3d].every(ch=>{let boxes=0;ch.traverse(o=>{if(o.geometry&&o.geometry.type==='BoxGeometry')boxes++;});return boxes===0&&ch.userData.disney.human===true;}));
-   ok('disney genders in 3d',T.player3d.userData.disney.gender==='m'&&T.partner3d.userData.disney.gender==='f');}
+  if(mode3d){ok('64-bit chars detailed',T.player3d.userData.disney.meshes>55&&T.partner3d.userData.disney.meshes>55);
+   ok('64-bit low-poly flat-shaded human chars',[T.player3d,T.partner3d].every(ch=>{let boxes=0,flat=0,tot=0;ch.traverse(o=>{if(o.geometry&&o.geometry.type==='BoxGeometry')boxes++;if(o.material&&o.material.flatShading!==undefined){tot++;if(o.material.flatShading)flat++;}});return boxes===0&&ch.userData.disney.human===true&&ch.userData.style64===true&&flat===tot;}));
+   ok('64-bit genders in 3d',T.player3d.userData.disney.gender==='m'&&T.partner3d.userData.disney.gender==='f');}
  }catch(e){R.push('FAIL exception '+e.message);}
  const el=document.getElementById('test-results');
  el.style.display='block';el.textContent=R.join('\n')+'\nTOTAL '+R.filter(r=>r.startsWith('PASS')).length+'/'+R.length;
