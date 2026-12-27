@@ -50,3 +50,9 @@
 - Cenário combinando em HD-2D: sprites pixel como billboards crisp (nearest-neighbor) na ilha 3D, renderização chunky pixelada e texturas nearest — ilha, farol, árvores e mar no mesmo grau retrô. Home refeita com o casal pixel se olhando. Demo Alex & Maya nas roupas das referências (moletom verde / raglan cinza).
 - Mantido: motor de foto (cores + ♀/♂ vestindo o sprite e o retrato), missões, constelação, lanternas, mirante, carta/finais, link+QR, EN/PT/ES, PolyForm+NOTICE, fallback 2D com os mesmos sprites. Textos trocados de "64 bits" para "pixel art"; prompt do Wilson continua verbatim.
 - Testes: `?test=1` 48/48 (inclui sprite/retrato detalhados por contagem de cores/preenchimento, vistas e quadros de andar diferentes, texturas nearest no 3D) e `?test=1&mode=2d` 42/42; capturas conferidas da folha de sprites/retratos, da home e do jogo na ilha. Vitrine continua **não publicada**, aguardando ok do Wilson.
+
+## 2026-12-27 — Ideia guardada: cartão impresso com QR (Ryan Allis)
+Ryan sugeriu cobrar por uma versão impressa do cartão com QR para entregar o
+jogo num casamento ou jantar de aniversário. Wilson decidiu em 26/12/2026:
+"Não agora, deixa a ideia guardada." NÃO construir nem precificar por enquanto;
+o jogo segue grátis por link/QR. Retomar só se o Wilson pedir.
