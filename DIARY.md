@@ -56,3 +56,5 @@ Ryan sugeriu cobrar por uma versão impressa do cartão com QR para entregar o
 jogo num casamento ou jantar de aniversário. Wilson decidiu em 26/12/2026:
 "Não agora, deixa a ideia guardada." NÃO construir nem precificar por enquanto;
 o jogo segue grátis por link/QR. Retomar só se o Wilson pedir.
+
+- 2026-12-30: Added discreet "💚 Support the creator" button linking to https://ko-fi.com/ludwilunity (approved by Wilson; voluntary support, PayPal via Ko-fi).
